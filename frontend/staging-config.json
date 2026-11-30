@@ -643,7 +643,8 @@
       "KESSES CONSULTATION",
       "Consultation A",
       "Consultation B"
-    ]
+    ],
+    "mpesaPaymentModeUuid": "6abe1031-f43b-4437-b48a-decc93cff0af"
   },
   "@ampath/esm-hie-registry-manager-app": {
     "hieBaseUrl": "/hie",
