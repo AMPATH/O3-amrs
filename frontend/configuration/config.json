@@ -320,7 +320,19 @@
     "orderTypes": [
       {
         "orderTypeUuid": "58ea528c-8f62-45f0-86a2-f7d1327b8c56",
-        "orderableConceptSets": ["c6f16618-d618-49dc-9a5a-b5aef140d02c"]
+        "orderableConceptSets": ["c6f16618-d618-49dc-9a5a-b5aef140d02c"],
+        "label": "Medical supply orders",
+        "icon": "omrs-icon-material-order",
+        "accentColor": "orange"
+      },
+      {
+        "orderTypeUuid": "a965e782-4aec-4d2a-bd29-4051dc132725",
+        "restType": "commodityorder",
+        "quantityUnitsConceptUuid": "bf789584-24fd-4f40-875c-1d83868cefc6",
+        "orderableConceptSets": ["19ce5b39-7e96-4a64-b463-87b06d302fdb"],
+        "label": "Nutrition orders",
+        "icon": "omrs-icon-inventory-management",
+        "accentColor": "green"
       }
     ],
     "showReferenceNumberField": false,
