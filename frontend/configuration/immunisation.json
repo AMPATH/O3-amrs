@@ -7,6 +7,33 @@
           "encounter-list": {
             "tabDefinitions": [
               {
+                "tabName": "pediatricNutrition",
+                "hasFilter": false,
+                "headerTitle": "pediatricNutrition",
+                "displayText": "pediatricNutrition",
+                "encounterType": "9ab77035-e1ac-4251-b55d-fdb5fa391272",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "formName": "POC Pediatric Nutrition Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Pediatric Nutrition Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {"displayText": "add"},
+                "formList": [{"uuid": "ee73e0e8-9f91-3efd-aa2b-73189c2bf75a"}]
+              },
+              {
                 "tabName": "immunisation",
                 "hasFilter": false,
                 "headerTitle": "immunisation",
@@ -24,6 +51,25 @@
                 ],
                 "launchOptions": {"displayText": "add"},
                 "formList": [{"uuid": "dc26e567-bfd4-3ee9-b4b4-9c8edcef4def"}]
+              },
+              {
+                "tabName": "newbornInfantReview",
+                "hasFilter": false,
+                "headerTitle": "newbornInfantReview",
+                "displayText": "newbornInfantReview",
+                "encounterType": "ef31b666-1886-4ad5-b953-c2b4a41c3c31",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {"formName": "POC Newborn and Infant Review Form v1.0", "label": "viewDetails", "mode": "view"},
+                      {"formName": "POC Newborn and Infant Review Form v1.0", "label": "editForm", "mode": "edit"}
+                    ]
+                  }
+                ],
+                "launchOptions": {"displayText": "add"},
+                "formList": [{"uuid": "396c2884-e2c7-3625-9630-d2e476342e13"}]
               },
               {
                 "tabName": "exposedInfant",
@@ -45,7 +91,14 @@
                 "formList": [{"uuid": "6bd3c74a-686e-30ac-aa2a-f2ab1d9952d2"}]
               }
             ],
-            "Translation overrides": {"en": {"immunisation": "Immunization", "exposedInfant": "Exposed Infant"}}
+            "Translation overrides": {
+              "en": {
+                "pediatricNutrition": "Pediatric Nutrition",
+                "immunisation": "Immunization",
+                "newbornInfantReview": "Newborn and Infant Review",
+                "exposedInfant": "Exposed Infant"
+              }
+            }
           }
         }
       }
