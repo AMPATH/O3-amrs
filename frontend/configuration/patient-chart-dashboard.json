@@ -358,17 +358,17 @@
         "add": [
           "dashboard#anc",
           "dashboard#pnc",
+          "dashboard#mnch-clinical",
           "dashboard#nutrition",
           "dashboard#immunisation",
-          "dashboard#cwc-nutrition",
           "dashboard#family-planning"
         ],
         "order": [
           "dashboard#anc",
           "dashboard#pnc",
+          "dashboard#mnch-clinical",
           "dashboard#nutrition",
           "dashboard#immunisation",
-          "dashboard#cwc-nutrition",
           "dashboard#family-planning"
         ],
         "configure": {
@@ -402,6 +402,19 @@
               }
             }
           },
+          "dashboard#mnch-clinical": {
+            "Display conditions": {
+              "privileges": ["O3 View ANC Patient Chart Section Details"]
+            },
+            "title": "mnchClinical",
+            "path": "mnch-clinical",
+            "slot": "mnch-clinical-dashboard-slot",
+            "Translation overrides": {
+              "en": {
+                "mnchClinical": "MNCH Clinical Encounter"
+              }
+            }
+          },
           "dashboard#nutrition": {
             "Display conditions": {
               "privileges": [
@@ -417,46 +430,18 @@
               }
             }
           },
-          "dashboard#mnch-clinical": {
-            "Display conditions": {
-              "privileges": ["O3 View ANC Patient Chart Section Details"]
-            },
-            "title": "mnchClinical",
-            "path": "mnch-clinical",
-            "slot": "mnch-clinical-dashboard-slot",
-            "Translation overrides": {
-              "en": {
-                "mnchClinical": "MNCH Clinical Encounter"
-              }
-            }
-          },
           "dashboard#immunisation": {
             "Display conditions": {
               "privileges": [
                 "O3 View CWC Immunisation Patient Chart Section Details"
               ]
             },
-            "title": "cwcImmunization",
+            "title": "cwc",
             "path": "immunisation",
             "slot": "immunisation-dashboard-slot",
             "Translation overrides": {
               "en": {
-                "cwcImmunization": "CWC"
-              }
-            }
-          },
-          "dashboard#cwc-nutrition": {
-            "Display conditions": {
-              "privileges": [
-                "O3 View CWC Nutrition Patient Chart Section Details"
-              ]
-            },
-            "title": "cwcNutrition",
-            "path": "cwc-nutrition",
-            "slot": "cwc-nutrition-dashboard-slot",
-            "Translation overrides": {
-              "en": {
-                "cwcNutrition": "CWC Nutrition"
+                "cwc": "CWC"
               }
             }
           },

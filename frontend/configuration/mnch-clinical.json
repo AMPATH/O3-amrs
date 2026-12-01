@@ -7,23 +7,23 @@
           "encounter-list": {
             "tabDefinitions": [
               {
-                "tabName": "ancInitial",
+                "tabName": "anc",
                 "hasFilter": false,
-                "headerTitle": "ancInitial",
-                "displayText": "ancInitial",
-                "encounterType": "f5702679-6a16-43bd-8629-4b44c7a78ff1",
+                "headerTitle": "anc",
+                "displayText": "anc",
+                "encounterType": "e01721d1-abf5-4146-9a0f-783438756b16",
                 "columns": [
                   {
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
                       {
-                        "formName": "POC ANC Initial Encounter Form v 1.0",
+                        "formName": "POC ANC Clinical Encounter Form v1.0",
                         "label": "viewDetails",
                         "mode": "view"
                       },
                       {
-                        "formName": "POC ANC Initial Encounter Form v 1.0",
+                        "formName": "POC ANC Clinical Encounter Form v1.0",
                         "label": "editForm",
                         "mode": "edit"
                       }
@@ -31,12 +31,40 @@
                   }
                 ],
                 "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "b75bfd1d-3513-3001-9886-fa875eb8b862" }]
+                "formList": [{ "uuid": "c7c7bd99-966e-3041-8c12-6a31b85147b3" }]
+              },
+              {
+                "tabName": "pnc",
+                "hasFilter": false,
+                "headerTitle": "pnc",
+                "displayText": "pnc",
+                "encounterType": "df555b62-1350-11df-a1f1-0026b9348838",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "formName": "POC PNC Clinical Encounter Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC PNC Clinical Encounter Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "2da14dbc-4eab-35b1-b043-83c5f70d7343" }]
               }
             ],
             "Translation overrides": {
               "en": {
-                "mnchClinicalEncounter": "MNCH Clinical Encounter"
+                "anc": "ANC",
+                "pnc": "PNC"
               }
             }
           }
