@@ -196,13 +196,13 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Postnatal Mother review (0-48 Hours) Visit Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Postnatal Mother review (0-48 Hours) Visit Form v1.0", "label": "editForm", "mode": "edit"}
+                      {"formName": "POC Postnatal Mother review (0-48 Hours) Form v1.2", "label": "viewDetails", "mode": "view"},
+                      {"formName": "POC Postnatal Mother review (0-48 Hours) Form v1.2", "label": "editForm", "mode": "edit"}
                     ]
                   }
                 ],
                 "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "c8641603-b910-477f-9113-1b0492bff29f"}]
+                "formList": [{"name": "POC Postnatal Mother review (0-48 Hours) Form v1.2", "uuid": "77054de3-16fc-3c79-85b4-2f26ddf5d13a"}]
               },
               {
                 "tabName": "neonate048",
