@@ -14,6 +14,16 @@
                 "encounterType": "df555b62-1350-11df-a1f1-0026b9348838",
                 "columns": [
                   {
+                    "id": "encounterDate",
+                    "title": "encounterDateTitle",
+                    "type": "encounterDatetime"
+                  },
+                  {
+                    "id": "provider",
+                    "title": "providerTitle",
+                    "type": "provider"
+                  },
+                  {
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
@@ -31,11 +41,20 @@
                   }
                 ],
                 "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "2da14dbc-4eab-35b1-b043-83c5f70d7343" }]
+                "formList": [
+                  {
+                    "name": "POC PNC Clinical Encounter Form v1.0",
+                    "uuid": "2da14dbc-4eab-35b1-b043-83c5f70d7343"
+                  }
+                ]
               }
             ],
             "Translation overrides": {
-              "en": { "pnc": "PNC" }
+              "en": {
+                "pnc": "PNC",
+                "encounterDateTitle": "Encounter Date",
+                "providerTitle": "Provider"
+              }
             }
           }
         }

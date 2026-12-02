@@ -375,30 +375,30 @@
           "dashboard#anc": {
             "Display conditions": {
               "privileges": [
-                "O3 View MNCH Nutrition Patient Chart Section Details"
+                "O3 View ANC Patient Chart Section Details"
               ]
             },
-            "title": "ANC",
+            "title": "anc",
             "path": "anc",
             "slot": "anc-dashboard-slot",
             "Translation overrides": {
               "en": {
-                "nutrition": "ANC"
+                "anc": "ANC"
               }
             }
           },
           "dashboard#pnc": {
             "Display conditions": {
               "privileges": [
-                "O3 View MNCH Nutrition Patient Chart Section Details"
+                "O3 View PNC Patient Chart Section Details"
               ]
             },
-            "title": "PNC",
+            "title": "pnc",
             "path": "pnc",
             "slot": "pnc-dashboard-slot",
             "Translation overrides": {
               "en": {
-                "nutrition": "PNC"
+                "pnc": "PNC"
               }
             }
           },

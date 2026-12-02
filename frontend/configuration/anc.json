@@ -14,6 +14,16 @@
                 "encounterType": "e01721d1-abf5-4146-9a0f-783438756b16",
                 "columns": [
                   {
+                    "id": "encounterDate",
+                    "title": "encounterDateTitle",
+                    "type": "encounterDatetime"
+                  },
+                  {
+                    "id": "provider",
+                    "title": "providerTitle",
+                    "type": "provider"
+                  },
+                  {
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
@@ -31,11 +41,20 @@
                   }
                 ],
                 "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "c7c7bd99-966e-3041-8c12-6a31b85147b3" }]
+                "formList": [
+                  {
+                    "name": "POC ANC Clinical Encounter Form v1.0",
+                    "uuid": "c7c7bd99-966e-3041-8c12-6a31b85147b3"
+                  }
+                ]
               }
             ],
             "Translation overrides": {
-              "en": { "anc": "ANC" }
+              "en": {
+                "anc": "ANC",
+                "encounterDateTitle": "Encounter Date",
+                "providerTitle": "Provider"
+              }
             }
           }
         }

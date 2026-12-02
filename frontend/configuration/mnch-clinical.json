@@ -31,7 +31,12 @@
                   }
                 ],
                 "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "c7c7bd99-966e-3041-8c12-6a31b85147b3" }]
+                "formList": [
+                  {
+                    "name": "POC ANC Clinical Encounter Form v1.0",
+                    "uuid": "c7c7bd99-966e-3041-8c12-6a31b85147b3"
+                  }
+                ]
               },
               {
                 "tabName": "pnc",
@@ -58,7 +63,12 @@
                   }
                 ],
                 "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "2da14dbc-4eab-35b1-b043-83c5f70d7343" }]
+                "formList": [
+                  {
+                    "name": "POC PNC Clinical Encounter Form v1.0",
+                    "uuid": "2da14dbc-4eab-35b1-b043-83c5f70d7343"
+                  }
+                ]
               }
             ],
             "Translation overrides": {
