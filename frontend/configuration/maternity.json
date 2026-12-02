@@ -56,44 +56,6 @@
                 "formList": [{"uuid": "b639c572-19da-3f00-a796-35e6a870310d"}]
               },
               {
-                "tabName": "neonate048",
-                "hasFilter": false,
-                "headerTitle": "neonate048",
-                "displayText": "neonate048",
-                "encounterType": "dedf08e0-7cd9-4b04-9369-53af53fb8993",
-                "columns": [
-                  {
-                    "id": "actions",
-                    "title": "actionsTitle",
-                    "actionOptions": [
-                      {"formName": "POC Neonate 0-48hrs clinical form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Neonate 0-48hrs clinical form v1.0", "label": "editForm", "mode": "edit"}
-                    ]
-                  }
-                ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "0bb03bde-79f1-39b5-b999-497d96225bad"}]
-              },
-              {
-                "tabName": "postnatalMother048",
-                "hasFilter": false,
-                "headerTitle": "postnatalMother048",
-                "displayText": "postnatalMother048",
-                "encounterType": "802b225e-87dd-4e6f-9b21-0cde68f0620d",
-                "columns": [
-                  {
-                    "id": "actions",
-                    "title": "actionsTitle",
-                    "actionOptions": [
-                      {"formName": "POC Postnatal Mother review (0-48 Hours) Visit Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Postnatal Mother review (0-48 Hours) Visit Form v1.0", "label": "editForm", "mode": "edit"}
-                    ]
-                  }
-                ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "c8641603-b910-477f-9113-1b0492bff29f"}]
-              },
-              {
                 "tabName": "doctorsReviewNotes",
                 "hasFilter": false,
                 "headerTitle": "doctorsReviewNotes",
@@ -222,6 +184,44 @@
                 ],
                 "launchOptions": {"displayText": "add"},
                 "formList": [{"uuid": "35931188-f2d7-30bb-9c64-17d9f5932d8d"}]
+              },
+              {
+                "tabName": "postnatalMother048",
+                "hasFilter": false,
+                "headerTitle": "postnatalMother048",
+                "displayText": "postnatalMother048",
+                "encounterType": "802b225e-87dd-4e6f-9b21-0cde68f0620d",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {"formName": "POC Postnatal Mother review (0-48 Hours) Visit Form v1.0", "label": "viewDetails", "mode": "view"},
+                      {"formName": "POC Postnatal Mother review (0-48 Hours) Visit Form v1.0", "label": "editForm", "mode": "edit"}
+                    ]
+                  }
+                ],
+                "launchOptions": {"displayText": "add"},
+                "formList": [{"uuid": "c8641603-b910-477f-9113-1b0492bff29f"}]
+              },
+              {
+                "tabName": "neonate048",
+                "hasFilter": false,
+                "headerTitle": "neonate048",
+                "displayText": "neonate048",
+                "encounterType": "dedf08e0-7cd9-4b04-9369-53af53fb8993",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {"formName": "POC Neonate 0-48hrs clinical form v1.0", "label": "viewDetails", "mode": "view"},
+                      {"formName": "POC Neonate 0-48hrs clinical form v1.0", "label": "editForm", "mode": "edit"}
+                    ]
+                  }
+                ],
+                "launchOptions": {"displayText": "add"},
+                "formList": [{"uuid": "0bb03bde-79f1-39b5-b999-497d96225bad"}]
               },
               {
                 "tabName": "maternityDischarge",
