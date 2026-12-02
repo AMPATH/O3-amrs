@@ -331,7 +331,7 @@
         "quantityUnitsConceptUuid": "bf789584-24fd-4f40-875c-1d83868cefc6",
         "orderableConceptSets": ["19ce5b39-7e96-4a64-b463-87b06d302fdb"],
         "label": "Nutrition orders",
-        "icon": "omrs-icon-inventory-management",
+        "icon": "Apple",
         "accentColor": "green"
       }
     ],
