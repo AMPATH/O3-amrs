@@ -645,12 +645,12 @@
       "Consultation B"
     ],
     "mpesaPaymentModeUuid": "6abe1031-f43b-4437-b48a-decc93cff0af",
-    "shaPaymentModeUuid": [
-      "1be55f87-2931-41e0-89c8-8f5652c7c303",
-      "482b9515-489c-4d62-9a83-60404afb92fb",
-      "5609ff17-3fbe-4a76-a5eb-89ad3e8fa759",
-      "aa5bb2ad-7f9b-416a-9902-8945a33f5261"
-    ]
+    "shaPaymentModes": {
+      "sha": "1be55f87-2931-41e0-89c8-8f5652c7c303",
+      "phcUhc": "482b9515-489c-4d62-9a83-60404afb92fb",
+      "shif": "5609ff17-3fbe-4a76-a5eb-89ad3e8fa759",
+      "pomsf": "aa5bb2ad-7f9b-416a-9902-8945a33f5261"
+    }
   },
   "@ampath/esm-hie-registry-manager-app": {
     "hieBaseUrl": "/hie",
