@@ -328,8 +328,8 @@
       {
         "orderTypeUuid": "a965e782-4aec-4d2a-bd29-4051dc132725",
         "restType": "commodityorder",
-        "quantityUnitsConceptUuid": "bf789584-24fd-4f40-875c-1d83868cefc6",
-        "orderableConceptSets": ["19ce5b39-7e96-4a64-b463-87b06d302fdb"],
+        "quantityUnitsConceptUuid": "b86ebf22-4ddd-4330-849e-dd717fc31e2c",
+        "orderableConceptSets": ["e5fe4c8f-1609-4e23-a399-2ec365bb8bfa"],
         "label": "Nutrition orders",
         "icon": "Apple",
         "accentColor": "green"
