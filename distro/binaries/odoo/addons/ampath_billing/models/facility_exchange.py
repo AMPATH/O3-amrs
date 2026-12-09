@@ -31,8 +31,8 @@ class AmpathFacilityExchange(models.Model):
     )
     exchange_type = fields.Selection(
         [
-            ('receipt', 'Receipt from other facility (E)'),
-            ('issue', 'Issue to other facility (F)'),
+            ('receipt', 'Positive adjustment — from other facility (E)'),
+            ('issue', 'Negative adjustment — to other facility (F)'),
         ],
         required=True,
     )

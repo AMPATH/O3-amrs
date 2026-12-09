@@ -89,7 +89,7 @@
 
     <menuitem id="menu_ampath_vaccine_picking"
               name="Vaccine Pickings"
-              parent="menu_ampath_stock_vouchers"
+              parent="stock.menu_stock_adjustments"
               action="action_ampath_vaccine_picking"
               sequence="40"/>
 </odoo>

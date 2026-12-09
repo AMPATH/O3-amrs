@@ -1,0 +1,413 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "OmiPalU4t06",
+  "displayName": "MOH 734 Integrated Facility Consumption Data Report And Request For Nutrition Commodities Revised 2023",
+  "name": "MOH 734 Integrated Facility Consumption Data Report And Request For Nutrition Commodities Revised 2023",
+  "periodType": "Monthly",
+  "version": 48,
+  "sectionCount": 0,
+  "dataElementCount": 50,
+  "sections": [],
+  "dataElements": [
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "eFmboK6yNwK",
+      "displayName": "MOH 734 Rev 2023_ LNS-MQ paste 255kcal/50g (MAM<5)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Z9ME0ozwAHO",
+      "displayName": "MOH 734 Rev 2023_ Ready to use therapeutic food (RUTF) paste 500kcal/92g (SAM<5)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VPRADvTZbJA",
+      "displayName": "MOH 734 Rev 2023_ Ready to use therapeutic food (RUTF) paste 500kcal/92g (HIV)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_16",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Wn6YfSl275I",
+      "displayName": "MOH 734 Rev 2023_ Ready to use therapeutic food (RUTF) paste 500kcal/92g ( TB)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_5",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Jl767pwilRA",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 435kcal/100g ( HIV) [for Adults and Adolescents (10-17 years)]",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "PzTtEScY9Cp",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic Vitamin A 200,000  IU",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Loddvyt33ip",
+      "displayName": "MOH 734 Rev 2023_ Resomal",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "OHTuci0N88D",
+      "displayName": "MOH 734 Rev 2023_Combined Iron (6mg) Folic Acid (4μg)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VJfEnBhG8WC",
+      "displayName": "MOH 734 Rev 2023_ Ready to use supplemental food (RUSF) LNS-LQ paste 510kcal/100g (HIV)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_15",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "RHhKDlWlDDJ",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic Vitamin A 50,000  IU_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_8",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "jiWrhhS8TB6",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal(CSB+)  376 kcal/100g (1.5Kg packet) - BSFP_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_9",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "LqeVIah6N1q",
+      "displayName": "MOH 734 Rev 2023_ Micronutrient powder_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_11",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "tPYgOIdlUox",
+      "displayName": "MOH 734 Rev 2023_Therapeutic diet milk (F-100) 100kcal/100ml_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_7",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "QEFAkYj42ZM",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 435kcal/100g ( HIV) [for Adults and Adolescents (10-17 years)]_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_3",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "z1QeJwslKVd",
+      "displayName": "MOH 734 Rev 2023_ Fortified Corn Soya Blend(Unimix)25kgs 1000kcal/250g",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "RknpHnat4ai",
+      "displayName": "MOH 734 Rev 2023_ LNS-MQ paste 255kcal/50g (MAM<5)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_10",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "L6xHGXwjWHh",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic Vitamin A 50,000  IU",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wZeL9LKfy8z",
+      "displayName": "MOH 734 Rev 2023_ Ready to use therapeutic food (RUTF) paste 500kcal/92g (SAM<5)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_13",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hSX6VslkLMv",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal(CSB+)  940 kcal/250g (1.5Kg packet) (MAM PLWs)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "o33cbITcSuB",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal Plus (CSB++)  1,025 Kcal/250g (1.5Kg packet) (MAM PLWs)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "E32psKkbYGg",
+      "displayName": "MOH 734 Rev 2023_ Multiple Vitamin and Mineral mix (tablets/capsules)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_14",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "zT9QuCd9VYY",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 435kcal/100g  [for Adults and Adolescents (10-17 years)] (TB)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_4",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YDsDf8hFdRi",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 450kcal/100g  [for Pregnant Women and Post-partum mothers]",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CFpGgUvqVAr",
+      "displayName": "MOH 734 Rev 2023_ Ready to use therapeutic food (RUTF) paste 500kcal/92g ( TB)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "dXEkgAxhTYq",
+      "displayName": "MOH 734 Rev 2023_ Ready to use therapeutic food (RUTF) paste 500kcal/92g (HIV)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qVjMa0af8rY",
+      "displayName": "MOH 734 Rev 2023_ Ready to use supplemental food (RUSF) LNS-LQ paste 510kcal/100g (MAM <5)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_2",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "eYws22F5MnV",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal(CSB+)  376 kcal/100g (1.5Kg packet) - BSFP",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Xj3Y9KvPXXX",
+      "displayName": "MOH 734 Rev 2023_ Fortified Corn Soya Blend(Unimix)25kgs 1000kcal/250g_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_12",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "vyqrQd1jgfi",
+      "displayName": "MOH 734 Rev 2023_Therapeutic diet milk (F-100) 100kcal/100ml",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "sfxxAA1TYmp",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic Vitamin A 100,000  IU_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_25",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "drnTWzKrKn8",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 415kcal/100g  [for Children aged 6 months – 9 years]",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "KMXu3Tk2K32",
+      "displayName": "MOH 734 Rev 2023_ LNS-SQ paste 108kcal/20g (Children <5 for prevention of malnutrition)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_6",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ePfwfLH8Qvv",
+      "displayName": "MOH 734 Rev 2023_ Micronutrient powder",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CbGhyfIAoNK",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal Plus (CSB++)  410 Kcal/100g (1.5Kg packet) - BSFP",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "SDzM8WdIGod",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic diet milk (F-75) 75kcal/100ml_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_17",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "xvjmKCKFPCG",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal Plus (CSB++)  410 Kcal/100g (1.5Kg packet) - BSFP_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_20",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "GQ0zqsZvppI",
+      "displayName": "MOH 734 Rev 2023_ Resomal_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_19",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "IyXSv8TzWXM",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic Vitamin A 100,000  IU",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "WyAsFdBdCL7",
+      "displayName": "MOH 734 Rev 2023_ Ready to use supplemental food (RUSF) LNS-LQ paste 510kcal/100g (HIV)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "kQRvRZ18WIA",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal Plus (CSB++)  1,025 Kcal/250g (1.5Kg packet) (MAM PLWs)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_23",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "LoA3X7VwSdk",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 450kcal/100g  [for Pregnant Women and Post-partum mothers]_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_24",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "HxvMK9uDSS9",
+      "displayName": "MOH 734 Rev 2023_Combined Iron (6mg) Folic Acid (4μg)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_22",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Iv0fUzrOl1x",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic Vitamin A 200,000  IU_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_18",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "PTzsk5uRT2i",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 415kcal/100g  [for Children aged 6 months – 9 years]_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_1",
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YFo7CX2eoyy",
+      "displayName": "MOH 734 Rev 2023_ LNS-SQ paste 108kcal/20g (Children <5 for prevention of malnutrition)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CtxAAS5btnL",
+      "displayName": "MOH 734 Rev 2023_ Therapeutic diet milk (F-75) 75kcal/100ml",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "tWaDukCcTeZ",
+      "displayName": "MOH 734 Rev 2023_ Ready to use supplemental food (RUSF) LNS-LQ paste 510kcal/100g (MAM <5)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "lli6YSYj4Ex",
+      "displayName": "MOH 734 Rev 2023_ Fortified Blended Food (FBF) flour 435kcal/100g  [for Adults and Adolescents (10-17 years)] (TB)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ltsVPRUkEh3",
+      "displayName": "MOH 734 Rev 2023_ Multiple Vitamin and Mineral mix (tablets/capsules)",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "EG4Z9yCmP2B",
+      "displayName": "MOH 734 Rev 2023_ Super Cereal(CSB+)  940 kcal/250g (1.5Kg packet) (MAM PLWs)_earliest_expiry_date",
+      "code": "MOH_734_earliest_expiry_date_21",
+      "valueType": "DATE"
+    }
+  ]
+}

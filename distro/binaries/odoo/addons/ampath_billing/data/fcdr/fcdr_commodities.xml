@@ -1,0 +1,2451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE34" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">10</field>
+        <field name="code">MOH730B2017ELE34</field>
+        <field name="name">Paediatric preparations Lopinavir/ritonavir (LPV/r) 40/10mg Caps 120s</field>
+        <field name="khis_id">KPNtoZA2hVb</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE14" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">20</field>
+        <field name="code">MOH730B2017ELE14</field>
+        <field name="name">Adult preparations Tenofovir (TDF) 300mg Tablets 30s</field>
+        <field name="khis_id">lMHWiV1wfzU</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE31" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">30</field>
+        <field name="code">MOH730B2017ELE31</field>
+        <field name="name">Paediatric preparations Etravirine (ETV) 25mg Tablets 60s</field>
+        <field name="khis_id">rj7yWKzevzK</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE15" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">40</field>
+        <field name="code">MOH730B2017ELE15</field>
+        <field name="name">Adult preparations Tenofovir/Emtricitabine (TDF/FTC) FDC (300/200mg) Tablets 30s</field>
+        <field name="khis_id">Ovk1BBcACSN</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE32" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">50</field>
+        <field name="code">MOH730B2017ELE32</field>
+        <field name="name">Paediatric preparations Lamivudine (3TC) liquid 10mg/ml (240ml Bottles) 240ml bottle</field>
+        <field name="khis_id">k820rGmrG7y</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE50" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">60</field>
+        <field name="code">MOH730B2023ELE50</field>
+        <field name="name">Amphotericin B 50mg Liposomal IV Injection 1 vial</field>
+        <field name="khis_id">vwHhryW7QXS</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE23" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">70</field>
+        <field name="code">MOH730B2017ELE23</field>
+        <field name="name">Paediatric preparations Abacavir/Lamivudine (ABC/3TC) 120mg/60mg FDC Tablets 30s</field>
+        <field name="khis_id">KnOB8nSo99l</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE20" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">80</field>
+        <field name="code">MOH730B2017ELE20</field>
+        <field name="name">Adult preparations Zidovudine (AZT) 300mg Tablets 60s</field>
+        <field name="khis_id">L9VlZFQZGbv</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE51" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">90</field>
+        <field name="code">MOH730B2017ELE51</field>
+        <field name="name">TB/ HIV DRUGS Isoniazid (H) 100mg Tablets 100s</field>
+        <field name="khis_id">ow27FKynLOP</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE49" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">100</field>
+        <field name="code">MOH730B2017ELE49</field>
+        <field name="name">Medicines for OIs Fluconazole 50mg Tablets 100s</field>
+        <field name="khis_id">T0j4amtuSwQ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE3" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">110</field>
+        <field name="code">MOH730B2017ELE3</field>
+        <field name="name">Adult preparations Atazanavir/Ritonavir (ATV/r) 300/100mg Tablets 30s</field>
+        <field name="khis_id">hnMei2LGuhw</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE48" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">120</field>
+        <field name="code">MOH730B2017ELE48</field>
+        <field name="name">Medicines for OIs Fluconazole 200mg Tablets 100s</field>
+        <field name="khis_id">BHlhxD6Wjct</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE48" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">130</field>
+        <field name="code">MOH730B2023ELE48</field>
+        <field name="name">Darunavir /Ritonavir 400mg/50mg  Tablets 60s</field>
+        <field name="khis_id">omO8dOEy5nc</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE19" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">140</field>
+        <field name="code">MOH730B2017ELE19</field>
+        <field name="name">Adult preparations Tenofovir/Lamivudine/Efavirenz (TDF/3TC/EFV) FDC (300/300/600mg) FDC Tablets 30s</field>
+        <field name="khis_id">MtiBOPPd7Ke</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE24" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">150</field>
+        <field name="code">MOH730B2017ELE24</field>
+        <field name="name">Paediatric preparations Abacavir/Lamivudine (ABC/3TC) 60mg/30mg FDC Tablets 60s</field>
+        <field name="khis_id">HTN8wtCULbh</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE26" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">160</field>
+        <field name="code">MOH730B2017ELE26</field>
+        <field name="name">Paediatric preparations Darunavir (DRV) 150mg Tablets 240s</field>
+        <field name="khis_id">Fmu24faR6RP</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE2" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">170</field>
+        <field name="code">MOH730B2017ELE2</field>
+        <field name="name">Adult preparations Abacavir/Lamivudine (ABC/3TC) 600mg/300mg FDC Tablets 60s</field>
+        <field name="khis_id">WeA3sq0ELOE</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE45" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">180</field>
+        <field name="code">MOH730B2017ELE45</field>
+        <field name="name">Medicines for OIs Cotrimoxazole 960mg Tablets 100s</field>
+        <field name="khis_id">uYwZjUIeoY2</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE25" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">190</field>
+        <field name="code">MOH730B2017ELE25</field>
+        <field name="name">Paediatric preparations Atazanavir (ATV) 100mg Caps 60s</field>
+        <field name="khis_id">r3zeScG21hV</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE57" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">200</field>
+        <field name="code">MOH730B2023ELE57</field>
+        <field name="name">Female Condoms Pieces</field>
+        <field name="khis_id">aDcUmmeYY0U</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE49" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">210</field>
+        <field name="code">MOH730B2023ELE49</field>
+        <field name="name">Ritonavir 100mg powder for  oral  solution 30s</field>
+        <field name="khis_id">dn3I40WtDwi</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE43" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">220</field>
+        <field name="code">MOH730B2017ELE43</field>
+        <field name="name">Medicines for OIs Acyclovir 400mg Tablets 30s</field>
+        <field name="khis_id">ZYYcDSXFHcq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE30" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">230</field>
+        <field name="code">MOH730B2017ELE30</field>
+        <field name="name">Paediatric preparations Etravirine (ETV) 100mg Tablets 60s</field>
+        <field name="khis_id">CUkg2rMIBqV</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_KRY9yB58imr" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">240</field>
+        <field name="code">KRY9yB58imr</field>
+        <field name="name">MoH 730B Revision 2019Zidovudine (AZT) liquid 10mg/ml 
+(100ml Bottles) 100ml bottle</field>
+        <field name="khis_id">KRY9yB58imr</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE53" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">250</field>
+        <field name="code">MOH730B2023ELE53</field>
+        <field name="name">Dapsone 100mg 100s</field>
+        <field name="khis_id">rsqTqHdDXd4</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE27" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">260</field>
+        <field name="code">MOH730B2017ELE27</field>
+        <field name="name">Paediatric preparations Darunavir (DRV) 75mg Tablets 480s</field>
+        <field name="khis_id">YvUG4Tj5pBB</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_YnoRx8tpl7I" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">270</field>
+        <field name="code">YnoRx8tpl7I</field>
+        <field name="name">MOH 730B revision 2026  Long acting Injectable Cabotegravir 600mg/3ML Vial</field>
+        <field name="khis_id">YnoRx8tpl7I</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE16" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">280</field>
+        <field name="code">MOH730B2017ELE16</field>
+        <field name="name">Adult preparations Tenofovir/Lamivudine (TDF/3TC) FDC (300/300mg) Tablets 30s</field>
+        <field name="khis_id">VJMNX2JtVAL</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE21" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">290</field>
+        <field name="code">MOH730B2017ELE21</field>
+        <field name="name">Adult preparations Zidovudine/Lamivudine (AZT/3TC) FDC (300/150mg) Tablets 30s</field>
+        <field name="khis_id">YUbsR6vuIVF</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_EqZyS1EUSQc" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">300</field>
+        <field name="code">EqZyS1EUSQc</field>
+        <field name="name">MoH 730B Revision 2019Tenofovir/Lamivudine/Dolutegravir (TDF/3TC/DTG) FDC (300/300/50mg) FDC Tablets 90s</field>
+        <field name="khis_id">EqZyS1EUSQc</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_REno6gof9Yw" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">310</field>
+        <field name="code">REno6gof9Yw</field>
+        <field name="name">Dolutegravir(DTG) 10mg Dispersible.Scored Tablets 90s</field>
+        <field name="khis_id">REno6gof9Yw</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE38" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">320</field>
+        <field name="code">MOH730B2017ELE38</field>
+        <field name="name">Paediatric preparations Raltegravir (RAL) 25mg Tablets 60s</field>
+        <field name="khis_id">ynIttHBVTyK</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_nKgPARC4yVb" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">330</field>
+        <field name="code">nKgPARC4yVb</field>
+        <field name="name">MOH 730B revision 2023 Etravirine (ETV) 100mg Tablets 120s</field>
+        <field name="khis_id">nKgPARC4yVb</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE17" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">340</field>
+        <field name="code">MOH730B2017ELE17</field>
+        <field name="name">Adult preparations Tenofovir/Lamivudine/Dolutegravir (TDF/3TC/DTG) FDC (300/300/50mg) FDC Tablets 30s</field>
+        <field name="khis_id">YpjdjMD6yeC</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_orN14YLwwZM" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">350</field>
+        <field name="code">orN14YLwwZM</field>
+        <field name="name">MoH 730B Revision 2019Abacavir/Lamivudine/Lopinavir/ritonavir (ABC/3TC/LPV/r) 60mg/30mg/5mg FDC Tablets 120s</field>
+        <field name="khis_id">orN14YLwwZM</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE41" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">360</field>
+        <field name="code">MOH730B2017ELE41</field>
+        <field name="name">Paediatric preparations Zidovudine/Lamivudine (AZT/3TC) FDC (60/30mg) Tablets 60s</field>
+        <field name="khis_id">cgSXbyWnsji</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_ms3ICb7Ic6Z" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">370</field>
+        <field name="code">ms3ICb7Ic6Z</field>
+        <field name="name">MoH 730B Revision 2019Dolutegravir(DTG) 10mg Dispersible.Scored 30s</field>
+        <field name="khis_id">ms3ICb7Ic6Z</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_SeDTXsB8p8g" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">380</field>
+        <field name="code">SeDTXsB8p8g</field>
+        <field name="name">MoH 730B Revision 2019Nevirapine (NVP) Susp 10mg/ml  (240 ml Bottles) 240ml bottle</field>
+        <field name="khis_id">SeDTXsB8p8g</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE8" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">390</field>
+        <field name="code">MOH730B2017ELE8</field>
+        <field name="name">Adult preparations Etravirine (ETV) 200mg Tablets 60s</field>
+        <field name="khis_id">NRXgJMykiJq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE1" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">400</field>
+        <field name="code">MOH730B2017ELE1</field>
+        <field name="name">Adult preparations Abacavir (ABC) 300mg Tablets 60s</field>
+        <field name="khis_id">Bv08ScvBzZy</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE28" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">410</field>
+        <field name="code">MOH730B2017ELE28</field>
+        <field name="name">Paediatric preparations Darunavir (DRV) susp 100mg/ml  (200ml Bottles) 200ml bottle</field>
+        <field name="khis_id">Zp4GO6RalC3</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_i63W5Q15kKC" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">420</field>
+        <field name="code">i63W5Q15kKC</field>
+        <field name="name">Abacavir/Lamivudine/Dolutegravir (ABC/3TC/DTG) 60mg/30mg/5mg FDC Tablets 90s</field>
+        <field name="khis_id">i63W5Q15kKC</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE55" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">430</field>
+        <field name="code">MOH730B2023ELE55</field>
+        <field name="name">Long acting Injectable Cabotegravir Units</field>
+        <field name="khis_id">ZttvGmFH0xe</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE47" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">440</field>
+        <field name="code">MOH730B2023ELE47</field>
+        <field name="name">Darunavir (DRV) 75mg Tablets 60s</field>
+        <field name="khis_id">mhpi9051Xne</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_Sc9m3vXuCtU" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">450</field>
+        <field name="code">Sc9m3vXuCtU</field>
+        <field name="name">Abacavir/Lamivudine (ABC/3TC) 600mg/300mg FDC Tablets 30s</field>
+        <field name="khis_id">Sc9m3vXuCtU</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_obRMKa84CHd" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">460</field>
+        <field name="code">obRMKa84CHd</field>
+        <field name="name">MOH 730B revision 2026  Long acting Injectable Lenacapavir, 463.5 mg/1.5ML Vial</field>
+        <field name="khis_id">obRMKa84CHd</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE6" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">470</field>
+        <field name="code">MOH730B2017ELE6</field>
+        <field name="name">Adult preparations Efavirenz (EFV) 400mg Tablets 30s</field>
+        <field name="khis_id">eeQ9f2aQHE2</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE42" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">480</field>
+        <field name="code">MOH730B2023ELE42</field>
+        <field name="name">Darunavir /Ritonavir 800mg/100mg  Tablets 60s</field>
+        <field name="khis_id">iWd37zGJ5im</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE47" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">490</field>
+        <field name="code">MOH730B2017ELE47</field>
+        <field name="name">Medicines for OIs Dapsone 100mg Tablets 100s</field>
+        <field name="khis_id">bW4ekQmQCeb</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE46" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">500</field>
+        <field name="code">MOH730B2023ELE46</field>
+        <field name="name">Darunavir (DRV) 150mg Tablets 60s</field>
+        <field name="khis_id">kiDsJp8qVFR</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE33" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">510</field>
+        <field name="code">MOH730B2017ELE33</field>
+        <field name="name">Paediatric preparations Lopinavir/ritonavir (LPV/r) 100/25mg Tabs 60s</field>
+        <field name="khis_id">bNwb0BQTiXu</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE44" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">520</field>
+        <field name="code">MOH730B2017ELE44</field>
+        <field name="name">Medicines for OIs Amphotericin B 50mg IV Injection  1 vial</field>
+        <field name="khis_id">Ywi6QrCf4wp</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE10" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">530</field>
+        <field name="code">MOH730B2017ELE10</field>
+        <field name="name">Adult preparations Lopinavir/ritonavir (LPV/r) 200/50mg Tablets 120s</field>
+        <field name="khis_id">GjYg7sEHVAx</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE44" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">540</field>
+        <field name="code">MOH730B2023ELE44</field>
+        <field name="name">Tenofovir alafenamide Lamivudine Dolutegravir(TAFLD)25mg/300mg/50mg 90s</field>
+        <field name="khis_id">CALM061sapC</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE43" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">550</field>
+        <field name="code">MOH730B2023ELE43</field>
+        <field name="name">Ritonavir (RTV) 100mg Tablets 30s</field>
+        <field name="khis_id">HLcACdSnv97</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE9" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">560</field>
+        <field name="code">MOH730B2017ELE9</field>
+        <field name="name">Adult preparations Lamivudine (3TC) 150mg Tablets 60s</field>
+        <field name="khis_id">jC1clm8DHjU</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE5" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">570</field>
+        <field name="code">MOH730B2017ELE5</field>
+        <field name="name">Adult preparations Dolutegravir(DTG) 50mg tabs 30s</field>
+        <field name="khis_id">Qr8Hx7Nl02R</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_EtETaj47rXi" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">580</field>
+        <field name="code">EtETaj47rXi</field>
+        <field name="name">MoH 730B Revision 2026 Rifapentine (P) 150mg dispersible tablets</field>
+        <field name="khis_id">EtETaj47rXi</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_rXDbMLgGXkF" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">590</field>
+        <field name="code">rXDbMLgGXkF</field>
+        <field name="name">MOH 730B revision 2026  Lenacapavir 300mg Tablets  4s</field>
+        <field name="khis_id">rXDbMLgGXkF</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_q7xXQuGgvgB" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">600</field>
+        <field name="code">q7xXQuGgvgB</field>
+        <field name="name">MoH 730B Revision 2019Raltegravir (RAL) 25mg  Chewable Tablets 60s</field>
+        <field name="khis_id">q7xXQuGgvgB</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE46" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">610</field>
+        <field name="code">MOH730B2017ELE46</field>
+        <field name="name">Medicines for OIs Cotrimoxazole suspension 240mg/5ml  100ml bottle</field>
+        <field name="khis_id">rS62iKZ6Idq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_BwCwyvpC1uv" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">620</field>
+        <field name="code">BwCwyvpC1uv</field>
+        <field name="name">MOH 730B revision 2026  Dapivirine Vaginal ring, 25mg 1s</field>
+        <field name="khis_id">BwCwyvpC1uv</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE54" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">630</field>
+        <field name="code">MOH730B2017ELE54</field>
+        <field name="name">TB/ HIV DRUGS Isoniazid (H) 300mg Tabs (for Pack of 672 tabs) 672s</field>
+        <field name="khis_id">ScMZvEURp0k</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE56" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">640</field>
+        <field name="code">MOH730B2023ELE56</field>
+        <field name="name">Male Condoms Box of 144s</field>
+        <field name="khis_id">nY9te9TvalP</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE12" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">650</field>
+        <field name="code">MOH730B2017ELE12</field>
+        <field name="name">Adult preparations Raltegravir (RAL) 400mg Tablets 60s</field>
+        <field name="khis_id">dsZqocFWAqm</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE4" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">660</field>
+        <field name="code">MOH730B2017ELE4</field>
+        <field name="name">Adult preparations Darunavir (DRV) 600mg Tablets 60s</field>
+        <field name="khis_id">Lo1lUEHEXap</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE13" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">670</field>
+        <field name="code">MOH730B2017ELE13</field>
+        <field name="name">Adult preparations Ritonavir (RTV) 100mg Tablets 60s</field>
+        <field name="khis_id">FE6o5uZ6Ey3</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE37" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">680</field>
+        <field name="code">MOH730B2017ELE37</field>
+        <field name="name">Paediatric preparations Raltegravir (RAL) 100mg Tablets 60s</field>
+        <field name="khis_id">rMpIsXAIBcN</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE51" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">690</field>
+        <field name="code">MOH730B2023ELE51</field>
+        <field name="name">Flucytosine 500mg 100s</field>
+        <field name="khis_id">pQMDtGQ7e1j</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_aGYM59Vptun" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">700</field>
+        <field name="code">aGYM59Vptun</field>
+        <field name="name">MoH 730B Revision 2019Raltegravir (RAL) 100mg  Chewable Tablets 60s</field>
+        <field name="khis_id">aGYM59Vptun</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE54" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">710</field>
+        <field name="code">MOH730B2023ELE54</field>
+        <field name="name">Dapivirine ring Pieces</field>
+        <field name="khis_id">oPmQhzYTzo2</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE53" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">720</field>
+        <field name="code">MOH730B2017ELE53</field>
+        <field name="name">TB/ HIV DRUGS Isoniazid (H) 300mg Tabs (for Pack of 100 tabs) 100s</field>
+        <field name="khis_id">bjqajaEgKDD</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE40" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">730</field>
+        <field name="code">MOH730B2017ELE40</field>
+        <field name="name">Paediatric preparations Zidovudine (AZT) liquid 10mg/ml (240ml Bottles) 240ml bottle</field>
+        <field name="khis_id">U3h59Gd6zNP</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE36" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">740</field>
+        <field name="code">MOH730B2017ELE36</field>
+        <field name="name">Paediatric preparations Nevirapine (NVP) Susp 10mg/ml  (100 ml Bottles) 100ml bottle</field>
+        <field name="khis_id">w96pwQ6povd</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_i7MzGhzg6VJ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">750</field>
+        <field name="code">i7MzGhzg6VJ</field>
+        <field name="name">MoH 730B Revision 2019Rifapentine/Isoniazid  (P) 300mg/300mg tabs 30s</field>
+        <field name="khis_id">i7MzGhzg6VJ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE57" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">760</field>
+        <field name="code">MOH730B2017ELE57</field>
+        <field name="name">TB/ HIV DRUGS Pyridoxine 50mg Tablets 100s</field>
+        <field name="khis_id">nReJj3EEIHt</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2017ELE56" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">770</field>
+        <field name="code">MOH730B2017ELE56</field>
+        <field name="name">TB/ HIV DRUGS Pyridoxine 25mg Tabs 100s</field>
+        <field name="khis_id">noIMGcbffat</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh730b_MOH730B2023ELE45" model="ampath.fcdr.commodity">
+        <field name="report_code">moh730b</field>
+        <field name="sequence">780</field>
+        <field name="code">MOH730B2023ELE45</field>
+        <field name="name">Dolutegravir(DTG) 10mg Dispersible.Scored Tablets 60s</field>
+        <field name="khis_id">yOuomQwsLTc</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE23" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">10</field>
+        <field name="code">TB_FCDRR2017ELE23</field>
+        <field name="name">Levofloxacin 250mg  Tablets</field>
+        <field name="khis_id">FoWAp7gEibO</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_WFCn1iUUcIC" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">20</field>
+        <field name="code">WFCn1iUUcIC</field>
+        <field name="name">Azithromycin 500mg</field>
+        <field name="khis_id">WFCn1iUUcIC</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_UF6DA90Cfvo" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">30</field>
+        <field name="code">UF6DA90Cfvo</field>
+        <field name="name">2RHZE/4RH</field>
+        <field name="khis_id">UF6DA90Cfvo</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE25" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">40</field>
+        <field name="code">TB_FCDRR2017ELE25</field>
+        <field name="name">Moxifloxacin 400mg Tablets</field>
+        <field name="khis_id">ZIDG9tCleKX</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_Rp647ZSkkff" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">50</field>
+        <field name="code">Rp647ZSkkff</field>
+        <field name="name">Methyl -prednisolone 5mg</field>
+        <field name="khis_id">Rp647ZSkkff</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_mFBgryfADaG" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">60</field>
+        <field name="code">mFBgryfADaG</field>
+        <field name="name">RHZ Tablets</field>
+        <field name="khis_id">mFBgryfADaG</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE26" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">70</field>
+        <field name="code">TB_FCDRR2017ELE26</field>
+        <field name="name">Prothionamide 250mg  Tablets</field>
+        <field name="khis_id">qqTaOHPl8MN</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE6" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">80</field>
+        <field name="code">TB_FCDRR2017ELE6</field>
+        <field name="name">Ethambutol 100 mg  Tablets</field>
+        <field name="khis_id">leD1F35SGYm</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_Ak39JAb6v08" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">90</field>
+        <field name="code">Ak39JAb6v08</field>
+        <field name="name">Rifapentine + Isoniazid 300/300mg</field>
+        <field name="khis_id">Ak39JAb6v08</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_auseBeoUhTY" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">100</field>
+        <field name="code">auseBeoUhTY</field>
+        <field name="name">R/H 150/75 mg  Tablets</field>
+        <field name="khis_id">auseBeoUhTY</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE5" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">110</field>
+        <field name="code">TB_FCDRR2017ELE5</field>
+        <field name="name">Ethambutol 400 mg  Tablets</field>
+        <field name="khis_id">EG8iaqKX2eq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_XDfVSKTx8fb" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">120</field>
+        <field name="code">XDfVSKTx8fb</field>
+        <field name="name">Gloves</field>
+        <field name="khis_id">XDfVSKTx8fb</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_ycKXmDGOcVQ" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">130</field>
+        <field name="code">ycKXmDGOcVQ</field>
+        <field name="name">Budesonide+Formoterol 100mcg+6mcg metered dose Inhaler</field>
+        <field name="khis_id">ycKXmDGOcVQ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE20" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">140</field>
+        <field name="code">TB_FCDRR2017ELE20</field>
+        <field name="name">Capreomycin 1gm vial Vial</field>
+        <field name="khis_id">XUq7mFujyzS</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE21" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">150</field>
+        <field name="code">TB_FCDRR2017ELE21</field>
+        <field name="name">Kanamycin 1gm vial Vial</field>
+        <field name="khis_id">ATZnUs2RmVd</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE10" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">160</field>
+        <field name="code">TB_FCDRR2017ELE10</field>
+        <field name="name">Isoniazid 300 mg Tablets</field>
+        <field name="khis_id">foBquRqvLR5</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_LsESMSgHcBJ" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">170</field>
+        <field name="code">LsESMSgHcBJ</field>
+        <field name="name">Dexamethazone 6mg</field>
+        <field name="khis_id">LsESMSgHcBJ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_yA2Ac8By0zO" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">180</field>
+        <field name="code">yA2Ac8By0zO</field>
+        <field name="name">Facility_TB_2022_PTLD</field>
+        <field name="khis_id">yA2Ac8By0zO</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE27" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">190</field>
+        <field name="code">TB_FCDRR2017ELE27</field>
+        <field name="name">Para-aminosalicylic acid 4mg Sachets</field>
+        <field name="khis_id">JjRwLmhZHbH</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_eDaqTtzslrs" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">200</field>
+        <field name="code">eDaqTtzslrs</field>
+        <field name="name">Molnupiravir 200mg</field>
+        <field name="khis_id">eDaqTtzslrs</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE16" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">210</field>
+        <field name="code">TB_FCDRR2017ELE16</field>
+        <field name="name">MB Adult Blister  Packs</field>
+        <field name="khis_id">MgQ2Bq8EEAq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE36" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">220</field>
+        <field name="code">TB_FCDRR2017ELE36</field>
+        <field name="name">Prednisolone 5mg Tablets</field>
+        <field name="khis_id">wXP4iP9414P</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_tqvroR4eECO" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">230</field>
+        <field name="code">tqvroR4eECO</field>
+        <field name="name">Enoxaparin 40mg Injection</field>
+        <field name="khis_id">tqvroR4eECO</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE3" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">240</field>
+        <field name="code">TB_FCDRR2017ELE3</field>
+        <field name="name">R/H/Z 75/50/150 mg  Tablets</field>
+        <field name="khis_id">Xwat5Cw8bo0</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE39" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">250</field>
+        <field name="code">TB_FCDRR2017ELE39</field>
+        <field name="name">Haloperidol Tablets</field>
+        <field name="khis_id">RsgBr5i55fn</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_HTuHNalzCDg" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">260</field>
+        <field name="code">HTuHNalzCDg</field>
+        <field name="name">RH Tablets</field>
+        <field name="khis_id">HTuHNalzCDg</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_BfXSH6Bcgd8" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">270</field>
+        <field name="code">BfXSH6Bcgd8</field>
+        <field name="name">Rifapentine 150mg tabs</field>
+        <field name="khis_id">BfXSH6Bcgd8</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_hGzJIJhxjZy" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">280</field>
+        <field name="code">hGzJIJhxjZy</field>
+        <field name="name">Redemsavir 100mg</field>
+        <field name="khis_id">hGzJIJhxjZy</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE9" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">290</field>
+        <field name="code">TB_FCDRR2017ELE9</field>
+        <field name="name">Rifampicin 150mg Tablets</field>
+        <field name="khis_id">DNnJnuCr44Y</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_O678A5xBK4B" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">300</field>
+        <field name="code">O678A5xBK4B</field>
+        <field name="name">Facility_TB_2022_COPD</field>
+        <field name="khis_id">O678A5xBK4B</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_a1vCpDMbtCE" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">310</field>
+        <field name="code">a1vCpDMbtCE</field>
+        <field name="name">Facility_TB_2022_6Lfx</field>
+        <field name="khis_id">a1vCpDMbtCE</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_t5DU9lxKgcW" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">320</field>
+        <field name="code">t5DU9lxKgcW</field>
+        <field name="name">Hydrocortisone 20mg</field>
+        <field name="khis_id">t5DU9lxKgcW</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE33" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">330</field>
+        <field name="code">TB_FCDRR2017ELE33</field>
+        <field name="name">FBF(Fortified Blended Foods) Satchets</field>
+        <field name="khis_id">k1mVrXUuOnL</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_LCMqEt8BpSG" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">340</field>
+        <field name="code">LCMqEt8BpSG</field>
+        <field name="name">MB</field>
+        <field name="khis_id">LCMqEt8BpSG</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_M9ExhULkaGz" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">350</field>
+        <field name="code">M9ExhULkaGz</field>
+        <field name="name">Nirmatrevir/Ritonavir 150mg/100mg</field>
+        <field name="khis_id">M9ExhULkaGz</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_QJlRUKyVf4w" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">360</field>
+        <field name="code">QJlRUKyVf4w</field>
+        <field name="name">2RHZ/4RH</field>
+        <field name="khis_id">QJlRUKyVf4w</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_NipM6g45bWB" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">370</field>
+        <field name="code">NipM6g45bWB</field>
+        <field name="name">PB</field>
+        <field name="khis_id">NipM6g45bWB</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_jlOADslbCdY" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">380</field>
+        <field name="code">jlOADslbCdY</field>
+        <field name="name">Formoterol fumarate tubohaler</field>
+        <field name="khis_id">jlOADslbCdY</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE19" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">390</field>
+        <field name="code">TB_FCDRR2017ELE19</field>
+        <field name="name">PB Child Blister Packs Packs</field>
+        <field name="khis_id">zstDvWVPooz</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE35" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">400</field>
+        <field name="code">TB_FCDRR2017ELE35</field>
+        <field name="name">Carbamezebine 200mg Tablets</field>
+        <field name="khis_id">nADIXnQjn5X</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE28" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">410</field>
+        <field name="code">TB_FCDRR2017ELE28</field>
+        <field name="name">Bedaquiline 100mg Tablets</field>
+        <field name="khis_id">S64D56OjB9w</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE32" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">420</field>
+        <field name="code">TB_FCDRR2017ELE32</field>
+        <field name="name">RUTF(Ready to Use Therapeutic Feed) Satchets</field>
+        <field name="khis_id">txAzEoC1TDB</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_vMCjABIZKVx" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">430</field>
+        <field name="code">vMCjABIZKVx</field>
+        <field name="name">Spirometer Air filter</field>
+        <field name="khis_id">vMCjABIZKVx</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE30" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">440</field>
+        <field name="code">TB_FCDRR2017ELE30</field>
+        <field name="name">Linezolid 600mg Tablets</field>
+        <field name="khis_id">L1My0KTxKBk</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE34" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">450</field>
+        <field name="code">TB_FCDRR2017ELE34</field>
+        <field name="name">Omeprazole 20mg Tablets</field>
+        <field name="khis_id">XWIm2t6lglg</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE2" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">460</field>
+        <field name="code">TB_FCDRR2017ELE2</field>
+        <field name="name">R/H/Z/E 150/75/400/275 mg  Tablets</field>
+        <field name="khis_id">WoHyCSyeiPI</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_kSNOVxvgspz" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">470</field>
+        <field name="code">kSNOVxvgspz</field>
+        <field name="name">RHZE Tablets</field>
+        <field name="khis_id">kSNOVxvgspz</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE13" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">480</field>
+        <field name="code">TB_FCDRR2017ELE13</field>
+        <field name="name">Isoniazid 100mg/5ml Bottle</field>
+        <field name="khis_id">FdzG6oQZ2yh</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_y1HyMW5R8Z7" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">490</field>
+        <field name="code">y1HyMW5R8Z7</field>
+        <field name="name">Peak flow mouthpiece</field>
+        <field name="khis_id">y1HyMW5R8Z7</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_Y7gPHtYCDr3" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">500</field>
+        <field name="code">Y7gPHtYCDr3</field>
+        <field name="name">Beclomethasone inhaler</field>
+        <field name="khis_id">Y7gPHtYCDr3</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE11" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">510</field>
+        <field name="code">TB_FCDRR2017ELE11</field>
+        <field name="name">Isoniazid 100 mg Tablets</field>
+        <field name="khis_id">SDdm1ePFws5</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_wzdknuko9QA" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">520</field>
+        <field name="code">wzdknuko9QA</field>
+        <field name="name">Montelukast 5mg</field>
+        <field name="khis_id">wzdknuko9QA</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_MIz4Q5gyJfb" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">530</field>
+        <field name="code">MIz4Q5gyJfb</field>
+        <field name="name">Molnupiravir 200mg</field>
+        <field name="khis_id">MIz4Q5gyJfb</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE22" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">540</field>
+        <field name="code">TB_FCDRR2017ELE22</field>
+        <field name="name">Cycloserine 250mg  Tablets</field>
+        <field name="khis_id">wMqBG6RUQlh</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_tCc5Bh2goul" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">550</field>
+        <field name="code">tCc5Bh2goul</field>
+        <field name="name">Budesonide + Formoterol 200mcg+6mcg metered dose Inhaler</field>
+        <field name="khis_id">tCc5Bh2goul</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_IBcqtCtwUCZ" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">560</field>
+        <field name="code">IBcqtCtwUCZ</field>
+        <field name="name">Casirivimab + Imdevimab</field>
+        <field name="khis_id">IBcqtCtwUCZ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_A1DN14u4kTH" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">570</field>
+        <field name="code">A1DN14u4kTH</field>
+        <field name="name">Spirometer mouthpiece</field>
+        <field name="khis_id">A1DN14u4kTH</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE14" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">580</field>
+        <field name="code">TB_FCDRR2017ELE14</field>
+        <field name="name">Pyridoxine 25mg Tablets</field>
+        <field name="khis_id">bpUp4QMn3Iu</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE24" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">590</field>
+        <field name="code">TB_FCDRR2017ELE24</field>
+        <field name="name">Levofloxacin 500mg  Tablets</field>
+        <field name="khis_id">zm2U9nJQ2x2</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_Zvq6hyfQSzm" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">600</field>
+        <field name="code">Zvq6hyfQSzm</field>
+        <field name="name">Ipratropium bromide inhaler</field>
+        <field name="khis_id">Zvq6hyfQSzm</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE15" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">610</field>
+        <field name="code">TB_FCDRR2017ELE15</field>
+        <field name="name">Pyridoxine 50mg Tablets</field>
+        <field name="khis_id">iI3oxVgjWGS</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_hjOhf3wSMtZ" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">620</field>
+        <field name="code">hjOhf3wSMtZ</field>
+        <field name="name">6H</field>
+        <field name="khis_id">hjOhf3wSMtZ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE31" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">630</field>
+        <field name="code">TB_FCDRR2017ELE31</field>
+        <field name="name">Delaminid 50mg Tablets</field>
+        <field name="khis_id">wcJ0H0yL0Rr</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_LesUo7MgVLR" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">640</field>
+        <field name="code">LesUo7MgVLR</field>
+        <field name="name">3HP</field>
+        <field name="khis_id">LesUo7MgVLR</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TKDMm5FgSRr" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">650</field>
+        <field name="code">TKDMm5FgSRr</field>
+        <field name="name">Hydroxyquinolone (HCQ) 600mg</field>
+        <field name="khis_id">TKDMm5FgSRr</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE37" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">660</field>
+        <field name="code">TB_FCDRR2017ELE37</field>
+        <field name="name">Fluoxetine 20mg Capsule</field>
+        <field name="khis_id">rEATKgNCxVW</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_uJxT82ybnOf" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">670</field>
+        <field name="code">uJxT82ybnOf</field>
+        <field name="name">Salbutamol inhaler</field>
+        <field name="khis_id">uJxT82ybnOf</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_gAq62iuXlyH" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">680</field>
+        <field name="code">gAq62iuXlyH</field>
+        <field name="name">Masks KN95</field>
+        <field name="khis_id">gAq62iuXlyH</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE38" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">690</field>
+        <field name="code">TB_FCDRR2017ELE38</field>
+        <field name="name">Valproic Acid Tablets</field>
+        <field name="khis_id">gyDc2CtG70j</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_iPgIJNN8V5F" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">700</field>
+        <field name="code">iPgIJNN8V5F</field>
+        <field name="name">Sanitizers 0.5 Ltr</field>
+        <field name="khis_id">iPgIJNN8V5F</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE40" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">710</field>
+        <field name="code">TB_FCDRR2017ELE40</field>
+        <field name="name">Clofazemine 100mg Capsules</field>
+        <field name="khis_id">AWKfdnXz4LC</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE29" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">720</field>
+        <field name="code">TB_FCDRR2017ELE29</field>
+        <field name="name">Clofazimine 100mg Capsules</field>
+        <field name="khis_id">yv1hvHcKgrH</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE4" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">730</field>
+        <field name="code">TB_FCDRR2017ELE4</field>
+        <field name="name">R/H 75/50 mg  Tablets</field>
+        <field name="khis_id">VfvEWB7ukWJ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE12" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">740</field>
+        <field name="code">TB_FCDRR2017ELE12</field>
+        <field name="name">Isoniazid syrup 50mg/5ml  Bottle</field>
+        <field name="khis_id">OhBNKe1NTeq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_L4jPNf5l1tv" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">750</field>
+        <field name="code">L4jPNf5l1tv</field>
+        <field name="name">Acyclovir 400mg</field>
+        <field name="khis_id">L4jPNf5l1tv</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE1" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">760</field>
+        <field name="code">TB_FCDRR2017ELE1</field>
+        <field name="name">TB Patient Packs  Packs</field>
+        <field name="khis_id">kiSFcMKPA8R</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_txsbnLN5R6C" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">770</field>
+        <field name="code">txsbnLN5R6C</field>
+        <field name="name">3HR</field>
+        <field name="khis_id">txsbnLN5R6C</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_YkHt7Ify8m0" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">780</field>
+        <field name="code">YkHt7Ify8m0</field>
+        <field name="name">Facility_TB_2022_Ashtma</field>
+        <field name="khis_id">YkHt7Ify8m0</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE17" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">790</field>
+        <field name="code">TB_FCDRR2017ELE17</field>
+        <field name="name">MB Child Blister Packs Packs</field>
+        <field name="khis_id">i8PkCUh5Fik</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TFoxzxJVEun" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">800</field>
+        <field name="code">TFoxzxJVEun</field>
+        <field name="name">Tocilizumab 20mg/ml</field>
+        <field name="khis_id">TFoxzxJVEun</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE8" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">810</field>
+        <field name="code">TB_FCDRR2017ELE8</field>
+        <field name="name">Rifampicin 300mg Tablets</field>
+        <field name="khis_id">VOOsfe4pPxC</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE18" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">820</field>
+        <field name="code">TB_FCDRR2017ELE18</field>
+        <field name="name">PB Adult Blister Packs Packs</field>
+        <field name="khis_id">NuM1I0MnmoP</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_TB_FCDRR2017ELE7" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">830</field>
+        <field name="code">TB_FCDRR2017ELE7</field>
+        <field name="name">Pyrazinamide 500mg Tablets</field>
+        <field name="khis_id">j6EB9U0HB4P</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_tb_fcdrr_mHP7rUjFTTY" model="ampath.fcdr.commodity">
+        <field name="report_code">tb_fcdrr</field>
+        <field name="sequence">840</field>
+        <field name="code">mHP7rUjFTTY</field>
+        <field name="name">Amoxiclavulin 1gm</field>
+        <field name="khis_id">mHP7rUjFTTY</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_iOARK31NdLp" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">10</field>
+        <field name="code">iOARK31NdLp</field>
+        <field name="name">Artesunate Injection</field>
+        <field name="khis_id">iOARK31NdLp</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_IN03bvwOKUa" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">20</field>
+        <field name="code">IN03bvwOKUa</field>
+        <field name="name">Dihydroartemesinin + Piperaquine (DHAP) 20/ 160mg dispersible tab</field>
+        <field name="khis_id">IN03bvwOKUa</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_f0AIAR5pJ2F" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">30</field>
+        <field name="code">f0AIAR5pJ2F</field>
+        <field name="name">LLINs</field>
+        <field name="khis_id">f0AIAR5pJ2F</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_gVp1KSFI69G" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">40</field>
+        <field name="code">gVp1KSFI69G</field>
+        <field name="name">Artemether-Lumefantrine 20/120 Tabs 24s</field>
+        <field name="khis_id">gVp1KSFI69G</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_EjdfgUUAfJO" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">50</field>
+        <field name="code">EjdfgUUAfJO</field>
+        <field name="name">Quinine (300mg) Tabs</field>
+        <field name="khis_id">EjdfgUUAfJO</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_wja80wk33jw" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">60</field>
+        <field name="code">wja80wk33jw</field>
+        <field name="name">Dihydroartemesinin/piperaquine 320mg Tabs</field>
+        <field name="khis_id">wja80wk33jw</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_W1wy1EMqfjY" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">70</field>
+        <field name="code">W1wy1EMqfjY</field>
+        <field name="name">Total Tested</field>
+        <field name="khis_id">W1wy1EMqfjY</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_ulioUhVdsO5" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">80</field>
+        <field name="code">ulioUhVdsO5</field>
+        <field name="name">Artesunate + Amodiaquine (ASAQ) 67.5/ 25mg tab</field>
+        <field name="khis_id">ulioUhVdsO5</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_u0taP4tBzhP" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">90</field>
+        <field name="code">u0taP4tBzhP</field>
+        <field name="name">Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg dispersible tab</field>
+        <field name="khis_id">u0taP4tBzhP</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_bP3jaezC5g5" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">100</field>
+        <field name="code">bP3jaezC5g5</field>
+        <field name="name">Days facility did NOT have ANY of the AL Packs:</field>
+        <field name="khis_id">bP3jaezC5g5</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_E64sUrp6DrX" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">110</field>
+        <field name="code">E64sUrp6DrX</field>
+        <field name="name">Positive Result</field>
+        <field name="khis_id">E64sUrp6DrX</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_lRdys3z7YNI" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">120</field>
+        <field name="code">lRdys3z7YNI</field>
+        <field name="name">Dihydroartemesinin/piperaquine 160mg Tabs</field>
+        <field name="khis_id">lRdys3z7YNI</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_TH5xz4WcRI7" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">130</field>
+        <field name="code">TH5xz4WcRI7</field>
+        <field name="name">Quinine (200mg) Tabs</field>
+        <field name="khis_id">TH5xz4WcRI7</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_stcSYjm0Uza" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">140</field>
+        <field name="code">stcSYjm0Uza</field>
+        <field name="name">Invalid Result for RDT test</field>
+        <field name="khis_id">stcSYjm0Uza</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_DHMGLxMrL3a" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">150</field>
+        <field name="code">DHMGLxMrL3a</field>
+        <field name="name">Dihydroartemesinin/piperaquine 640mg</field>
+        <field name="khis_id">DHMGLxMrL3a</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_qnZmg5tNSMy" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">160</field>
+        <field name="code">qnZmg5tNSMy</field>
+        <field name="name">Artemether-Lumefantrine 20/120 Tabs 18s</field>
+        <field name="khis_id">qnZmg5tNSMy</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_MAL_INJ_ARTESUNATE" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">170</field>
+        <field name="code">MAL_INJ_ARTESUNATE</field>
+        <field name="name">MAL - Patients given injectable artesunate</field>
+        <field name="khis_id">noZPZnV47ub</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_TSgMfWzStx6" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">180</field>
+        <field name="code">TSgMfWzStx6</field>
+        <field name="name">Negative Result</field>
+        <field name="khis_id">TSgMfWzStx6</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_my2Ks0jcgrm" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">190</field>
+        <field name="code">my2Ks0jcgrm</field>
+        <field name="name">Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg tab</field>
+        <field name="khis_id">my2Ks0jcgrm</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_T21jwbId4jY" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">200</field>
+        <field name="code">T21jwbId4jY</field>
+        <field name="name">Artesunate + Pyronaridine (ASPY) 60/ 180mg tablet</field>
+        <field name="khis_id">T21jwbId4jY</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_qeK4CnBmpBQ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">210</field>
+        <field name="code">qeK4CnBmpBQ</field>
+        <field name="name">Quinine inj (600mg/2ml) Amps</field>
+        <field name="khis_id">qeK4CnBmpBQ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_gl6f9D2a8Vh" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">220</field>
+        <field name="code">gl6f9D2a8Vh</field>
+        <field name="name">Artesunate + Amodiaquine (ASAQ) 270/ 100mg tab</field>
+        <field name="khis_id">gl6f9D2a8Vh</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_gAKCshSgSH3" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">230</field>
+        <field name="code">gAKCshSgSH3</field>
+        <field name="name">MOH 711 Clients given IPT 1st Dose</field>
+        <field name="khis_id">gAKCshSgSH3</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_FJV0d0Ie4Z1" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">240</field>
+        <field name="code">FJV0d0Ie4Z1</field>
+        <field name="name">Invalid result</field>
+        <field name="khis_id">FJV0d0Ie4Z1</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_EHGBrVPiG3N" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">250</field>
+        <field name="code">EHGBrVPiG3N</field>
+        <field name="name">MOH 711 Clients given IPT 2nd Dose</field>
+        <field name="khis_id">EHGBrVPiG3N</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_sjBs3OZEdjW" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">260</field>
+        <field name="code">sjBs3OZEdjW</field>
+        <field name="name">Artesunate + Amodiaquine (ASAQ) 135/ 50mg tab</field>
+        <field name="khis_id">sjBs3OZEdjW</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_MAL_Total_by_Age" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">270</field>
+        <field name="code">MAL_Total_by_Age</field>
+        <field name="name">MAL - Total Patients by Age</field>
+        <field name="khis_id">cwUKELQwqop</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_iMBjjwu2Moo" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">280</field>
+        <field name="code">iMBjjwu2Moo</field>
+        <field name="name">Primaquine 7.5mg tab</field>
+        <field name="khis_id">iMBjjwu2Moo</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_qvxwCIfI46w" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">290</field>
+        <field name="code">qvxwCIfI46w</field>
+        <field name="name">Artesunate + Pyronaridine (ASPY) 20/ 60mg sachet</field>
+        <field name="khis_id">qvxwCIfI46w</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_F5h7TTizV7T" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">300</field>
+        <field name="code">F5h7TTizV7T</field>
+        <field name="name">Number of Pregnant women receiving IPTp</field>
+        <field name="khis_id">F5h7TTizV7T</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_fq4ZQ74eGS7" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">310</field>
+        <field name="code">fq4ZQ74eGS7</field>
+        <field name="name">Not Done</field>
+        <field name="khis_id">fq4ZQ74eGS7</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_cPlWFYbBacW" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">320</field>
+        <field name="code">cPlWFYbBacW</field>
+        <field name="name">Rapid Diagnostic Tests</field>
+        <field name="khis_id">cPlWFYbBacW</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_BnGDrFwyQp9" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">330</field>
+        <field name="code">BnGDrFwyQp9</field>
+        <field name="name">Artemether-Lumefantrine 20/120 Tabs 6s</field>
+        <field name="khis_id">BnGDrFwyQp9</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_imheYfA1Kiw" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">340</field>
+        <field name="code">imheYfA1Kiw</field>
+        <field name="name">Sulphadoxine Pyrimethamine Tabs</field>
+        <field name="khis_id">imheYfA1Kiw</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_c0MB4RmVjxk" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">350</field>
+        <field name="code">c0MB4RmVjxk</field>
+        <field name="name">Artemether-Lumefantrine 20/120 Tabs 12s</field>
+        <field name="khis_id">c0MB4RmVjxk</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_da1a1XwgSPL" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">360</field>
+        <field name="code">da1a1XwgSPL</field>
+        <field name="name">Negative Result for RDT test</field>
+        <field name="khis_id">da1a1XwgSPL</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_N931F2wuVVO" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">370</field>
+        <field name="code">N931F2wuVVO</field>
+        <field name="name">MOH 711 Rev 2020_Clients given IPT 3rd Dose</field>
+        <field name="khis_id">N931F2wuVVO</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_D22rEpfzkG1" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">380</field>
+        <field name="code">D22rEpfzkG1</field>
+        <field name="name">Positive Result for RDT test</field>
+        <field name="khis_id">D22rEpfzkG1</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh743_zB1NW37bi46" model="ampath.fcdr.commodity">
+        <field name="report_code">moh743</field>
+        <field name="sequence">390</field>
+        <field name="code">zB1NW37bi46</field>
+        <field name="name">Patients on AL by Weight Band Summary Report</field>
+        <field name="khis_id">zB1NW37bi46</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_YOEPZvsPFPY" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">10</field>
+        <field name="code">YOEPZvsPFPY</field>
+        <field name="name">Rapid HIV 1+2 Test 1</field>
+        <field name="khis_id">YOEPZvsPFPY</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_NGzQCnV1mAG" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">20</field>
+        <field name="code">NGzQCnV1mAG</field>
+        <field name="name">Rapid HIV 1+2 Test 2</field>
+        <field name="khis_id">NGzQCnV1mAG</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_gSdD0f5RQuw" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">30</field>
+        <field name="code">gSdD0f5RQuw</field>
+        <field name="name">Rapid HIV 1+2 Test 3</field>
+        <field name="khis_id">gSdD0f5RQuw</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_gopZzm5wXbm" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">40</field>
+        <field name="code">gopZzm5wXbm</field>
+        <field name="name">HIV /Syphilis dual-kit</field>
+        <field name="khis_id">gopZzm5wXbm</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_CV6JI6YYxz6" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">50</field>
+        <field name="code">CV6JI6YYxz6</field>
+        <field name="name">HIV self test kit- oral</field>
+        <field name="khis_id">CV6JI6YYxz6</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_kArCsw9D6oR" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">60</field>
+        <field name="code">kArCsw9D6oR</field>
+        <field name="name">HIV self test kit- Blood based</field>
+        <field name="khis_id">kArCsw9D6oR</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_jIU8QnnExXQ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">70</field>
+        <field name="code">jIU8QnnExXQ</field>
+        <field name="name">HIV Recency Testing</field>
+        <field name="khis_id">jIU8QnnExXQ</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_HOqXTEZHPQV" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">80</field>
+        <field name="code">HOqXTEZHPQV</field>
+        <field name="name">Rapid HBV screening test</field>
+        <field name="khis_id">HOqXTEZHPQV</field>
+            <field name="section">Rapid Test Kits ( Indicate the name of the kit)															</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_synD6Gd8VBP" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">90</field>
+        <field name="code">synD6Gd8VBP</field>
+        <field name="name">Partec CD3/CD4 test</field>
+        <field name="khis_id">synD6Gd8VBP</field>
+            <field name="section">CD4  TESTs (indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_gqT3Tr0wF3D" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">100</field>
+        <field name="code">gqT3Tr0wF3D</field>
+        <field name="name">PIMA test</field>
+        <field name="khis_id">gqT3Tr0wF3D</field>
+            <field name="section">CD4  TESTs (indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_Gblq3m8YPF5" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">110</field>
+        <field name="code">Gblq3m8YPF5</field>
+        <field name="name">CD4 RDT test</field>
+        <field name="khis_id">Gblq3m8YPF5</field>
+            <field name="section">CD4  TESTs (indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_fKIbakM8H8d" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">120</field>
+        <field name="code">fKIbakM8H8d</field>
+        <field name="name">KIT COBAS 6800/8800 HIV-1 Qualitative 192T CE-IVD test</field>
+        <field name="khis_id">fKIbakM8H8d</field>
+            <field name="section">Viral load and EID testing(indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_U62SqZ3K6qM" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">130</field>
+        <field name="code">U62SqZ3K6qM</field>
+        <field name="name">KIT COBAS 6800/8800 HIV-1 Quantative 192T CE-IVD test</field>
+        <field name="khis_id">U62SqZ3K6qM</field>
+            <field name="section">Viral load and EID testing(indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_DhM36JiSGtU" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">140</field>
+        <field name="code">DhM36JiSGtU</field>
+        <field name="name">Aptima Hiv-1 Quant Dx Assay Ce Ivd,100 
+[Prd-03000]W/Panther Run Kit [Prd-03455],1Kit test</field>
+        <field name="khis_id">DhM36JiSGtU</field>
+            <field name="section">Viral load and EID testing(indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_GnXvek1yMpB" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">150</field>
+        <field name="code">GnXvek1yMpB</field>
+        <field name="name">ABBOTT Alinity RealTime HIV-1 Amplfication kit test</field>
+        <field name="khis_id">GnXvek1yMpB</field>
+            <field name="section">Viral load and EID testing(indicate the name of the kit/platform)													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_MN2o9idZbSq" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">160</field>
+        <field name="code">MN2o9idZbSq</field>
+        <field name="name">GeneXpert Quantitative test</field>
+        <field name="khis_id">MN2o9idZbSq</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_arJ5DedusdF" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">170</field>
+        <field name="code">arJ5DedusdF</field>
+        <field name="name">Mpima Quantitative test</field>
+        <field name="khis_id">arJ5DedusdF</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_Jn4zPb5Qqs5" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">180</field>
+        <field name="code">Jn4zPb5Qqs5</field>
+        <field name="name">GeneXpert Qualitative test</field>
+        <field name="khis_id">Jn4zPb5Qqs5</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_tJlCU8iqORJ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">190</field>
+        <field name="code">tJlCU8iqORJ</field>
+        <field name="name">Mpima Qualitative test</field>
+        <field name="khis_id">tJlCU8iqORJ</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_Q47JLjjmoyh" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">200</field>
+        <field name="code">Q47JLjjmoyh</field>
+        <field name="name">HBV Quantitative test</field>
+        <field name="khis_id">Q47JLjjmoyh</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_eTEGUNOJeFJ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">210</field>
+        <field name="code">eTEGUNOJeFJ</field>
+        <field name="name">DBS Bundles pcs</field>
+        <field name="khis_id">eTEGUNOJeFJ</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_VUWQsiqJkBe" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">220</field>
+        <field name="code">VUWQsiqJkBe</field>
+        <field name="name">PPT pcs</field>
+        <field name="khis_id">VUWQsiqJkBe</field>
+            <field name="section">Viral load and EID Point of Care(PoC)indicate the name of the catridge													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_mWKhMPZ6gDo" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">230</field>
+        <field name="code">mWKhMPZ6gDo</field>
+        <field name="name">HPV test</field>
+        <field name="khis_id">mWKhMPZ6gDo</field>
+            <field name="section">Other  HIV Related Tests													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_lVX8yRnXx0p" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">240</field>
+        <field name="code">lVX8yRnXx0p</field>
+        <field name="name">CrAg test</field>
+        <field name="khis_id">lVX8yRnXx0p</field>
+            <field name="section">Other  HIV Related Tests													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_kjXXKefy8jo" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">250</field>
+        <field name="code">kjXXKefy8jo</field>
+        <field name="name">DRT test</field>
+        <field name="khis_id">kjXXKefy8jo</field>
+            <field name="section">Other  HIV Related Tests													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_NgLX7r6wjie" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">260</field>
+        <field name="code">NgLX7r6wjie</field>
+        <field name="name">LF TB LAM test</field>
+        <field name="khis_id">NgLX7r6wjie</field>
+            <field name="section">Other  HIV Related Tests													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_dRztM2M6RvI" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">270</field>
+        <field name="code">dRztM2M6RvI</field>
+        <field name="name">Full haemogram test</field>
+        <field name="khis_id">dRztM2M6RvI</field>
+            <field name="section">Haematology													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_x0XgSYFSNKG" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">280</field>
+        <field name="code">x0XgSYFSNKG</field>
+        <field name="name">Haemoglobin test</field>
+        <field name="khis_id">x0XgSYFSNKG</field>
+            <field name="section">Haematology													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_IttxJJkoH0q" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">290</field>
+        <field name="code">IttxJJkoH0q</field>
+        <field name="name">Albumin test</field>
+        <field name="khis_id">IttxJJkoH0q</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_pnV0ZHeseHV" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">300</field>
+        <field name="code">pnV0ZHeseHV</field>
+        <field name="name">Alkaline phosphatase test</field>
+        <field name="khis_id">pnV0ZHeseHV</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_sHWJsWEXpwb" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">310</field>
+        <field name="code">sHWJsWEXpwb</field>
+        <field name="name">ALT (SGPT) test</field>
+        <field name="khis_id">sHWJsWEXpwb</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_zAzu52Yb7XS" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">320</field>
+        <field name="code">zAzu52Yb7XS</field>
+        <field name="name">AST (SGOT) test</field>
+        <field name="khis_id">zAzu52Yb7XS</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_FgwHRM2ZAoV" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">330</field>
+        <field name="code">FgwHRM2ZAoV</field>
+        <field name="name">Creatinine test</field>
+        <field name="khis_id">FgwHRM2ZAoV</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_UthKxFjZsX7" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">340</field>
+        <field name="code">UthKxFjZsX7</field>
+        <field name="name">Potassium test</field>
+        <field name="khis_id">UthKxFjZsX7</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_kaXBdnjEfod" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">350</field>
+        <field name="code">kaXBdnjEfod</field>
+        <field name="name">Sodium test</field>
+        <field name="khis_id">kaXBdnjEfod</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_pjrtC6DSN4L" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">360</field>
+        <field name="code">pjrtC6DSN4L</field>
+        <field name="name">Chloride test</field>
+        <field name="khis_id">pjrtC6DSN4L</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_sqfnbYehUAr" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">370</field>
+        <field name="code">sqfnbYehUAr</field>
+        <field name="name">Gamma GT test</field>
+        <field name="khis_id">sqfnbYehUAr</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_lsuI5MouVJE" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">380</field>
+        <field name="code">lsuI5MouVJE</field>
+        <field name="name">Glucose test strips</field>
+        <field name="khis_id">lsuI5MouVJE</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_ZsxGoUDcLcv" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">390</field>
+        <field name="code">ZsxGoUDcLcv</field>
+        <field name="name">HDL Cholesterol test</field>
+        <field name="khis_id">ZsxGoUDcLcv</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_zfJxPJzTrAU" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">400</field>
+        <field name="code">zfJxPJzTrAU</field>
+        <field name="name">Pregnancy test strips</field>
+        <field name="khis_id">zfJxPJzTrAU</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_ex1iV4NA3AK" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">410</field>
+        <field name="code">ex1iV4NA3AK</field>
+        <field name="name">Serum Amylase test kit</field>
+        <field name="khis_id">ex1iV4NA3AK</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_QQaiaPiUcM3" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">420</field>
+        <field name="code">QQaiaPiUcM3</field>
+        <field name="name">Serum protein kit test</field>
+        <field name="khis_id">QQaiaPiUcM3</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_T3jkyZffxXM" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">430</field>
+        <field name="code">T3jkyZffxXM</field>
+        <field name="name">Total Cholesterol test</field>
+        <field name="khis_id">T3jkyZffxXM</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_WjgE7BY4op9" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">440</field>
+        <field name="code">WjgE7BY4op9</field>
+        <field name="name">Triglycerides test</field>
+        <field name="khis_id">WjgE7BY4op9</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_u75UmdIBNrM" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">450</field>
+        <field name="code">u75UmdIBNrM</field>
+        <field name="name">Bilirubin test</field>
+        <field name="khis_id">u75UmdIBNrM</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh643b_BJeuQpwxauB" model="ampath.fcdr.commodity">
+        <field name="report_code">moh643b</field>
+        <field name="sequence">460</field>
+        <field name="code">BJeuQpwxauB</field>
+        <field name="name">Urea test</field>
+        <field name="khis_id">BJeuQpwxauB</field>
+            <field name="section">Biochemistry													</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_ybUc9tWEQlv" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">10</field>
+        <field name="code">ybUc9tWEQlv</field>
+        <field name="name">IUD non-hormonal (Copper T)</field>
+        <field name="khis_id">ybUc9tWEQlv</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_m7sRfn7SiaH" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">20</field>
+        <field name="code">m7sRfn7SiaH</field>
+        <field name="name">Emergency Contraceptive Pills (EC)</field>
+        <field name="khis_id">m7sRfn7SiaH</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_hPjiCJN9m8V" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">30</field>
+        <field name="code">hPjiCJN9m8V</field>
+        <field name="name">1 Rod Implant (Etonogestrel 68mg)</field>
+        <field name="khis_id">hPjiCJN9m8V</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_p54tFGcQlcY" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">40</field>
+        <field name="code">p54tFGcQlcY</field>
+        <field name="name">2 Rod Implant 5 years (Levonorgestrel 75mg)</field>
+        <field name="khis_id">p54tFGcQlcY</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_APbXNRovb5w" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">50</field>
+        <field name="code">APbXNRovb5w</field>
+        <field name="name">Implants (2-Rod) - LNG 75mg (3 years)</field>
+        <field name="khis_id">APbXNRovb5w</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_MsS41X1GEFr" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">60</field>
+        <field name="code">MsS41X1GEFr</field>
+        <field name="name">Implant (2-Rod) – LNG 75mg (5 years)</field>
+        <field name="khis_id">MsS41X1GEFr</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_RFrLLIldPoJ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">70</field>
+        <field name="code">RFrLLIldPoJ</field>
+        <field name="name">Progestin Only Pills (POP)</field>
+        <field name="khis_id">RFrLLIldPoJ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_J6qnTev1LXw" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">80</field>
+        <field name="code">J6qnTev1LXw</field>
+        <field name="name">DMPA-IM</field>
+        <field name="khis_id">J6qnTev1LXw</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_AVDzuypqGt9" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">90</field>
+        <field name="code">AVDzuypqGt9</field>
+        <field name="name">Male Condoms</field>
+        <field name="khis_id">AVDzuypqGt9</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_tfPZ6sGgh4q" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">100</field>
+        <field name="code">tfPZ6sGgh4q</field>
+        <field name="name">Non-Hormonal IUCD</field>
+        <field name="khis_id">tfPZ6sGgh4q</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_RljuCDh9PV8" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">110</field>
+        <field name="code">RljuCDh9PV8</field>
+        <field name="name">Condoms, Female</field>
+        <field name="khis_id">RljuCDh9PV8</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_dl4JcBnxu0X" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">120</field>
+        <field name="code">dl4JcBnxu0X</field>
+        <field name="name">Progestin only pills</field>
+        <field name="khis_id">dl4JcBnxu0X</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_Jsnvu6wF8a6" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">130</field>
+        <field name="code">Jsnvu6wF8a6</field>
+        <field name="name">Condoms, Male</field>
+        <field name="khis_id">Jsnvu6wF8a6</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_zXbxl6y97mi" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">140</field>
+        <field name="code">zXbxl6y97mi</field>
+        <field name="name">Hormonal IUCD</field>
+        <field name="khis_id">zXbxl6y97mi</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_XJZTWU3HstS" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">150</field>
+        <field name="code">XJZTWU3HstS</field>
+        <field name="name">2 Rod Implant 3 years (Levonorgestrel 75mg)</field>
+        <field name="khis_id">XJZTWU3HstS</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_hXa1xyUMfTa" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">160</field>
+        <field name="code">hXa1xyUMfTa</field>
+        <field name="name">DMPA-SC</field>
+        <field name="khis_id">hXa1xyUMfTa</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_oD8FqAdKkKb" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">170</field>
+        <field name="code">oD8FqAdKkKb</field>
+        <field name="name">IUD Hormonal</field>
+        <field name="khis_id">oD8FqAdKkKb</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_hH9gmEmEhH4" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">180</field>
+        <field name="code">hH9gmEmEhH4</field>
+        <field name="name">Combined Oral contraceptive Pills</field>
+        <field name="khis_id">hH9gmEmEhH4</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_s5SL5t8I9xG" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">190</field>
+        <field name="code">s5SL5t8I9xG</field>
+        <field name="name">FP Clients With Disability</field>
+        <field name="khis_id">s5SL5t8I9xG</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_XgJfT71Unkn" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">200</field>
+        <field name="code">XgJfT71Unkn</field>
+        <field name="name">Implants (1-Rod) – ENG 68mg</field>
+        <field name="khis_id">XgJfT71Unkn</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_qpc35ObQrxK" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">210</field>
+        <field name="code">qpc35ObQrxK</field>
+        <field name="name">DMPA Injection-104mg/0.65ml, SC</field>
+        <field name="khis_id">qpc35ObQrxK</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_QKvDccYJ18W" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">220</field>
+        <field name="code">QKvDccYJ18W</field>
+        <field name="name">Others</field>
+        <field name="khis_id">QKvDccYJ18W</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_ydOacGcaPN7" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">230</field>
+        <field name="code">ydOacGcaPN7</field>
+        <field name="name">Cycle Beads</field>
+        <field name="khis_id">ydOacGcaPN7</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_AR7RhdC90IV" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">240</field>
+        <field name="code">AR7RhdC90IV</field>
+        <field name="name">Female Condoms</field>
+        <field name="khis_id">AR7RhdC90IV</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_qaBPR9wbWku" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">250</field>
+        <field name="code">qaBPR9wbWku</field>
+        <field name="name">Emergency Contraceptive pills</field>
+        <field name="khis_id">qaBPR9wbWku</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_B9JDUAHEPCF" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">260</field>
+        <field name="code">B9JDUAHEPCF</field>
+        <field name="name">Combined Oral Contraceptive Pills (COC)</field>
+        <field name="khis_id">B9JDUAHEPCF</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_bGGT0F7iRxt" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">270</field>
+        <field name="code">bGGT0F7iRxt</field>
+        <field name="name">Cycle Beads</field>
+        <field name="khis_id">bGGT0F7iRxt</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh747a_CmlcUAj3iTx" model="ampath.fcdr.commodity">
+        <field name="report_code">moh747a</field>
+        <field name="sequence">280</field>
+        <field name="code">CmlcUAj3iTx</field>
+        <field name="name">DMPA Injection-150mg, IM</field>
+        <field name="khis_id">CmlcUAj3iTx</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_eFmboK6yNwK" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">10</field>
+        <field name="code">eFmboK6yNwK</field>
+        <field name="name">LNS-MQ paste 255kcal/50g (MAM&lt;5)</field>
+        <field name="khis_id">eFmboK6yNwK</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_Z9ME0ozwAHO" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">20</field>
+        <field name="code">Z9ME0ozwAHO</field>
+        <field name="name">Ready to use therapeutic food (RUTF) paste 500kcal/92g (SAM&lt;5)</field>
+        <field name="khis_id">Z9ME0ozwAHO</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_Jl767pwilRA" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">30</field>
+        <field name="code">Jl767pwilRA</field>
+        <field name="name">Fortified Blended Food (FBF) flour 435kcal/100g ( HIV) [for Adults and Adolescents (10-17 years)]</field>
+        <field name="khis_id">Jl767pwilRA</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_PzTtEScY9Cp" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">40</field>
+        <field name="code">PzTtEScY9Cp</field>
+        <field name="name">Therapeutic Vitamin A 200,000  IU</field>
+        <field name="khis_id">PzTtEScY9Cp</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_Loddvyt33ip" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">50</field>
+        <field name="code">Loddvyt33ip</field>
+        <field name="name">Resomal</field>
+        <field name="khis_id">Loddvyt33ip</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_OHTuci0N88D" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">60</field>
+        <field name="code">OHTuci0N88D</field>
+        <field name="name">Combined Iron (6mg) Folic Acid (4μg)</field>
+        <field name="khis_id">OHTuci0N88D</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_z1QeJwslKVd" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">70</field>
+        <field name="code">z1QeJwslKVd</field>
+        <field name="name">Fortified Corn Soya Blend(Unimix)25kgs 1000kcal/250g</field>
+        <field name="khis_id">z1QeJwslKVd</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_L6xHGXwjWHh" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">80</field>
+        <field name="code">L6xHGXwjWHh</field>
+        <field name="name">Therapeutic Vitamin A 50,000  IU</field>
+        <field name="khis_id">L6xHGXwjWHh</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_hSX6VslkLMv" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">90</field>
+        <field name="code">hSX6VslkLMv</field>
+        <field name="name">Super Cereal(CSB+)  940 kcal/250g (1.5Kg packet) (MAM PLWs)</field>
+        <field name="khis_id">hSX6VslkLMv</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_o33cbITcSuB" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">100</field>
+        <field name="code">o33cbITcSuB</field>
+        <field name="name">Super Cereal Plus (CSB++)  1,025 Kcal/250g (1.5Kg packet) (MAM PLWs)</field>
+        <field name="khis_id">o33cbITcSuB</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_YDsDf8hFdRi" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">110</field>
+        <field name="code">YDsDf8hFdRi</field>
+        <field name="name">Fortified Blended Food (FBF) flour 450kcal/100g  [for Pregnant Women and Post-partum mothers]</field>
+        <field name="khis_id">YDsDf8hFdRi</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_CFpGgUvqVAr" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">120</field>
+        <field name="code">CFpGgUvqVAr</field>
+        <field name="name">Ready to use therapeutic food (RUTF) paste 500kcal/92g ( TB)</field>
+        <field name="khis_id">CFpGgUvqVAr</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_dXEkgAxhTYq" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">130</field>
+        <field name="code">dXEkgAxhTYq</field>
+        <field name="name">Ready to use therapeutic food (RUTF) paste 500kcal/92g (HIV)</field>
+        <field name="khis_id">dXEkgAxhTYq</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_eYws22F5MnV" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">140</field>
+        <field name="code">eYws22F5MnV</field>
+        <field name="name">Super Cereal(CSB+)  376 kcal/100g (1.5Kg packet) - BSFP</field>
+        <field name="khis_id">eYws22F5MnV</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_vyqrQd1jgfi" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">150</field>
+        <field name="code">vyqrQd1jgfi</field>
+        <field name="name">Therapeutic diet milk (F-100) 100kcal/100ml</field>
+        <field name="khis_id">vyqrQd1jgfi</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_drnTWzKrKn8" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">160</field>
+        <field name="code">drnTWzKrKn8</field>
+        <field name="name">Fortified Blended Food (FBF) flour 415kcal/100g  [for Children aged 6 months – 9 years]</field>
+        <field name="khis_id">drnTWzKrKn8</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_ePfwfLH8Qvv" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">170</field>
+        <field name="code">ePfwfLH8Qvv</field>
+        <field name="name">Micronutrient powder</field>
+        <field name="khis_id">ePfwfLH8Qvv</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_CbGhyfIAoNK" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">180</field>
+        <field name="code">CbGhyfIAoNK</field>
+        <field name="name">Super Cereal Plus (CSB++)  410 Kcal/100g (1.5Kg packet) - BSFP</field>
+        <field name="khis_id">CbGhyfIAoNK</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_IyXSv8TzWXM" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">190</field>
+        <field name="code">IyXSv8TzWXM</field>
+        <field name="name">Therapeutic Vitamin A 100,000  IU</field>
+        <field name="khis_id">IyXSv8TzWXM</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_WyAsFdBdCL7" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">200</field>
+        <field name="code">WyAsFdBdCL7</field>
+        <field name="name">Ready to use supplemental food (RUSF) LNS-LQ paste 510kcal/100g (HIV)</field>
+        <field name="khis_id">WyAsFdBdCL7</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_YFo7CX2eoyy" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">210</field>
+        <field name="code">YFo7CX2eoyy</field>
+        <field name="name">LNS-SQ paste 108kcal/20g (Children &lt;5 for prevention of malnutrition)</field>
+        <field name="khis_id">YFo7CX2eoyy</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_CtxAAS5btnL" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">220</field>
+        <field name="code">CtxAAS5btnL</field>
+        <field name="name">Therapeutic diet milk (F-75) 75kcal/100ml</field>
+        <field name="khis_id">CtxAAS5btnL</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_tWaDukCcTeZ" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">230</field>
+        <field name="code">tWaDukCcTeZ</field>
+        <field name="name">Ready to use supplemental food (RUSF) LNS-LQ paste 510kcal/100g (MAM &lt;5)</field>
+        <field name="khis_id">tWaDukCcTeZ</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_lli6YSYj4Ex" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">240</field>
+        <field name="code">lli6YSYj4Ex</field>
+        <field name="name">Fortified Blended Food (FBF) flour 435kcal/100g  [for Adults and Adolescents (10-17 years)] (TB)</field>
+        <field name="khis_id">lli6YSYj4Ex</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="fcdr_commodity_moh734_ltsVPRUkEh3" model="ampath.fcdr.commodity">
+        <field name="report_code">moh734</field>
+        <field name="sequence">250</field>
+        <field name="code">ltsVPRUkEh3</field>
+        <field name="name">Multiple Vitamin and Mineral mix (tablets/capsules)</field>
+        <field name="khis_id">ltsVPRUkEh3</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

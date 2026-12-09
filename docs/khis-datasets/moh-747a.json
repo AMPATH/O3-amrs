@@ -1,0 +1,349 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "g3RQRuh8ikd",
+  "displayName": "MOH 747A_Facility Contraceptives Consumption Report and Request Form Revision 2023",
+  "name": "MOH 747A_Facility Contraceptives Consumption Report and Request Form Revision 2023",
+  "periodType": "Monthly",
+  "version": 129,
+  "sectionCount": 0,
+  "dataElementCount": 42,
+  "sections": [],
+  "dataElements": [
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ybUc9tWEQlv",
+      "displayName": "MOH 747A_service_IUD non-hormonal (Copper T)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "m7sRfn7SiaH",
+      "displayName": "MOH 747A_service_Emergency Contraceptive Pills (EC)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hPjiCJN9m8V",
+      "displayName": "MOH 747A_service_1 Rod Implant (Etonogestrel 68mg)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "p54tFGcQlcY",
+      "displayName": "MOH 747A_service_2 Rod Implant 5 years (Levonorgestrel 75mg)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "IllMT3E7AgP",
+      "displayName": "MOH 747A_Earliest Expiry Date_Non-Hormonal IUCD",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "APbXNRovb5w",
+      "displayName": "MOH 747A_Implants (2-Rod) - LNG 75mg (3 years)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "MsS41X1GEFr",
+      "displayName": "MOH 747A_Implant (2-Rod) – LNG 75mg (5 years)",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "euheuYZ0zin",
+      "displayName": "MOH 747A_Earliest Expiry Date_Cycle Beads",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "RFrLLIldPoJ",
+      "displayName": "MOH 747A_service_Progestin Only Pills (POP)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VdasmfQtLe7",
+      "displayName": "MOH 747A_Earliest Expiry Date_Emergency Contraceptive pills",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "J6qnTev1LXw",
+      "displayName": "MOH 747A_DMPA-IM",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "AVDzuypqGt9",
+      "displayName": "MOH 747A_Male Condoms",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "tfPZ6sGgh4q",
+      "displayName": "MOH 747A_Non-Hormonal IUCD",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "RljuCDh9PV8",
+      "displayName": "MOH 747A_service_Condoms, Female",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gw03hK4uFU0",
+      "displayName": "MOH 747A_Earliest Expiry Date_Male Condoms",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "dl4JcBnxu0X",
+      "displayName": "MOH 747A_Progestin only pills",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "GSeZPNqZKVV",
+      "displayName": "MOH 747A_Earliest Expiry Date_Others",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Jsnvu6wF8a6",
+      "displayName": "MOH 747A_service_ Condoms, Male",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "h046RZlurEa",
+      "displayName": "MOH 747A_Earliest Expiry Date_DMPA-IM",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "grFlHCaeMFN",
+      "displayName": "MOH 747A_Earliest Expiry Date_Combined Oral contraceptive Pills",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "zXbxl6y97mi",
+      "displayName": "MOH 747A_Hormonal IUCD",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ubL8orHjWQd",
+      "displayName": "MOH 747A_Earliest Expiry Date_Implants (1-Rod) - ENG 68mg",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "XJZTWU3HstS",
+      "displayName": "MOH 747A_service_2 Rod Implant 3 years (Levonorgestrel 75mg)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hXa1xyUMfTa",
+      "displayName": "MOH 747A_DMPA-SC",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "oD8FqAdKkKb",
+      "displayName": "MOH 747A_service_IUD Hormonal",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "w37ZcAkH6eQ",
+      "displayName": "MOH 747A_Earliest Expiry Date_Hormonal IUCD",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hH9gmEmEhH4",
+      "displayName": "MOH 747A_Combined Oral contraceptive Pills",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wPGvkEXvSje",
+      "displayName": "MOH 747A_Earliest Expiry Date_Female Condoms",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "iPnRLZG4bJq",
+      "displayName": "MOH 747A_Earliest Expiry Date_Progestin only pills",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "s5SL5t8I9xG",
+      "displayName": "MOH 747A_service_FP Clients With Disability",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "XgJfT71Unkn",
+      "displayName": "MOH 747A_Implants (1-Rod) – ENG 68mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qpc35ObQrxK",
+      "displayName": "MOH 747A_service_DMPA Injection-104mg/0.65ml, SC",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "QKvDccYJ18W",
+      "displayName": "MOH 747A_Others",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ydOacGcaPN7",
+      "displayName": "MOH 747A_service_ Cycle Beads",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "AR7RhdC90IV",
+      "displayName": "MOH 747A_Female Condoms",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qaBPR9wbWku",
+      "displayName": "MOH 747A_Emergency Contraceptive pills",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "B9JDUAHEPCF",
+      "displayName": "MOH 747A_service_Combined Oral Contraceptive Pills (COC)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "bGGT0F7iRxt",
+      "displayName": "MOH 747A_Cycle Beads",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "srE3ZoOjG3G",
+      "displayName": "MOH 747A_Earliest Expiry Date_Implant (2-Rod) - LNG 75mg (5 years)",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CmlcUAj3iTx",
+      "displayName": "MOH 747A_service_DMPA Injection-150mg, IM",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "WtTEYR7aatB",
+      "displayName": "MOH 747A_Earliest Expiry Date_DMPA-SC",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CRnhyf7dhTh",
+      "displayName": "MOH 747A_Earliest Expiry Date_Implants (2-Rod) - LNG 75mg (3 years)",
+      "code": null,
+      "valueType": "DATE"
+    }
+  ]
+}

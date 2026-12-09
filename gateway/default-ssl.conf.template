@@ -41,6 +41,10 @@ upstream backend {
   server backend:8080 max_fails=0;
 }
 
+upstream odoo_backend {
+  server ${ODOO_HOST}:${ODOO_PORT};
+}
+
 server {
   listen [::]:80;
   listen 80;
@@ -153,6 +157,11 @@ server {
 
   location /openmrs {
     proxy_pass http://backend;
+  }
+
+  location /ampath/inventory/ {
+    proxy_read_timeout 300s;
+    proxy_pass http://odoo_backend;
   }
 
   location = / {

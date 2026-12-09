@@ -46,7 +46,7 @@
 
     <menuitem id="menu_ampath_vaccine_ledger"
               name="Vaccine Stock Ledger"
-              parent="menu_ampath_stock_vouchers"
+              parent="stock.menu_stock_adjustments"
               action="action_ampath_vaccine_ledger_wizard"
               sequence="50"/>
 </odoo>
