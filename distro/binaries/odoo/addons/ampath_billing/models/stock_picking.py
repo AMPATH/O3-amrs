@@ -1,7 +1,11 @@
 # -*- coding: utf-8 -*-
+import logging
+
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError
 from odoo.tools.float_utils import float_compare, float_is_zero
+
+_logger = logging.getLogger(__name__)
 
 
 class StockPicking(models.Model):
@@ -33,8 +37,8 @@ class StockPicking(models.Model):
     )
     x_moh647_flow = fields.Selection(
         [
-            ('external_in', 'External receipt (E)'),
-            ('external_out', 'External issue (F)'),
+            ('external_in', 'Positive adjustment (E)'),
+            ('external_out', 'Negative adjustment (F)'),
         ],
         string='MOH 647 flow',
         copy=False,
@@ -76,7 +80,14 @@ class StockPicking(models.Model):
         internals = self.filtered(lambda p: p.picking_type_code == 'internal')
         if internals:
             internals._ampath_prepare_internal_lot_validate()
-        return super().button_validate()
+        result = super().button_validate()
+        done = self.filtered(lambda picking: picking.state == 'done')
+        for picking in done:
+            try:
+                picking._nlmis_queue_pod()
+            except Exception:
+                _logger.exception('NLMIS proof of delivery was not queued for %s', picking.name)
+        return result
 
     def _ampath_prepare_internal_lot_validate(self):
         """Reserve existing lots before Odoo copies Demand onto Quantity without lot_id."""

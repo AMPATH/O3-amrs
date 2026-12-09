@@ -41,6 +41,12 @@ upstream backend {
   server backend:8080 max_fails=0;
 }
 
+# Odoo inventory + FCDRR JSON APIs (/ampath/inventory/*). Requires Odoo on the gateway network.
+# Set ODOO_HOST / ODOO_PORT in the gateway env (defaults used by env-substitution image if provided).
+upstream odoo_backend {
+  server ${ODOO_HOST}:${ODOO_PORT};
+}
+
 server {
   listen [::]:80;
   listen       80;
@@ -129,6 +135,12 @@ server {
   location /openmrs {
     proxy_read_timeout 300s;
     proxy_pass http://backend;
+  }
+
+  # AMPATH Odoo inventory + report JSON (login/password headers; see ampath_billing controllers)
+  location /ampath/inventory/ {
+    proxy_read_timeout 300s;
+    proxy_pass http://odoo_backend;
   }
 
   location = /openmrs/spa/ {

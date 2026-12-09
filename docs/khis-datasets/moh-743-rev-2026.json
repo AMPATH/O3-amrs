@@ -1,0 +1,509 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "pUEyYJjnHTo",
+  "displayName": "MOH 743 Malaria Commodities Form Rev 2026",
+  "name": "MOH 743 Malaria Commodities Form Rev 2026",
+  "periodType": "Monthly",
+  "version": 16,
+  "sectionCount": 0,
+  "dataElementCount": 62,
+  "sections": [],
+  "dataElements": [
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "iOARK31NdLp",
+      "displayName": "MOH 743 Rev2020_Artesunate Injection",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "IN03bvwOKUa",
+      "displayName": "MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 20/ 160mg dispersible tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "f0AIAR5pJ2F",
+      "displayName": "MOH 743 Rev 2020 LLINs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "xV19njb2L7a",
+      "displayName": "MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 20/ 60mg sachet Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gVp1KSFI69G",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 24s",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "OvhSDrOlXiC",
+      "displayName": "MOH 743 Rev2020_Artesunate Injection Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "EjdfgUUAfJO",
+      "displayName": "MOH 743 Rev2020_Quinine (300mg) Tabs",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "xhBOPA1OUzn",
+      "displayName": "MOH 743 Rev2020_Quinine (200mg) Tabs Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wja80wk33jw",
+      "displayName": "MOH 743 Rev2020_Dihydroartemesinin/piperaquine 320mg Tabs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "W1wy1EMqfjY",
+      "displayName": "MOH 743 Rev2020_Total Tested",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ulioUhVdsO5",
+      "displayName": "MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 67.5/ 25mg tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "A6JvpKjY1Qi",
+      "displayName": "MOH 743 Rev2020_Dihydroartemesinin/piperaquine 320mg Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "u0taP4tBzhP",
+      "displayName": "MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg dispersible tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "mIxsuNQ4nj3",
+      "displayName": "MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 60/ 180mg tablet Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "bP3jaezC5g5",
+      "displayName": "MOH 743 Rev2020_Days facility did NOT have ANY of the AL Packs:",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "E64sUrp6DrX",
+      "displayName": "MOH 743 Rev2020_Positive Result",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qOoS0HC7SAO",
+      "displayName": "MOH 743 Rev2020_Quinine (300mg) Tabs Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "aLJ1xcLs9QL",
+      "displayName": "MOH 743 Rev2020_Rapid Diagnostic Tests Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "lRdys3z7YNI",
+      "displayName": "MOH 743 Rev2020_Dihydroartemesinin/piperaquine 160mg Tabs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "TH5xz4WcRI7",
+      "displayName": "MOH 743 Rev2020_Quinine (200mg) Tabs",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "stcSYjm0Uza",
+      "displayName": "MOH 743 Rev2020_Invalid Result for RDT test",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "DHMGLxMrL3a",
+      "displayName": "MOH 743 Rev2020_Dihydroartemesinin/piperaquine 640mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "N6a6nxEDAMQ",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 18s Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wZ1SPbAtQxF",
+      "displayName": "MOH 743 Rev2020_Dihydroartemesinin/piperaquine 160mg Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qnZmg5tNSMy",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 18s",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "KKpf4YhJk7N",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 12s Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Rq5wxeUsXsh",
+      "displayName": "MOH 743 Rev2026_Primaquine 7.5mg tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gizoWIS3oW1",
+      "displayName": "MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 20/ 160mg dispersible tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "odbKhOUjLtr",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 6s Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "noZPZnV47ub",
+      "displayName": "MAL - Patients given injectable artesunate",
+      "code": "MAL_INJ_ARTESUNATE",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "TSgMfWzStx6",
+      "displayName": "MOH 743 Rev2020_Negative Result",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "my2Ks0jcgrm",
+      "displayName": "MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "tFdUThI8nfw",
+      "displayName": "MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg dispersible tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rwoLOEw1QhT",
+      "displayName": "MOH 743 Rev2020_Sulphadoxine Pyrimethamine Tabs Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "T21jwbId4jY",
+      "displayName": "MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 60/ 180mg tablet",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qeK4CnBmpBQ",
+      "displayName": "MOH 743 Rev2020_Quinine inj (600mg/2ml) Amps",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Dq6Y4EeBxNy",
+      "displayName": "MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 270/ 100mg tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gl6f9D2a8Vh",
+      "displayName": "MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 270/ 100mg tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gAKCshSgSH3",
+      "displayName": "MOH 711 Clients given IPT 1st Dose",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "FJV0d0Ie4Z1",
+      "displayName": "MOH 743 Rev2020_Invalid result",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "EHGBrVPiG3N",
+      "displayName": "MOH 711 Clients given IPT 2nd Dose",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CplFTvxRBri",
+      "displayName": "MOH 743 Rev2020_Dihydroartemesinin/piperaquine 640mg Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "sjBs3OZEdjW",
+      "displayName": "MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 135/ 50mg tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ngtSIhQwHlD",
+      "displayName": "MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "cwUKELQwqop",
+      "displayName": "MAL - Total Patients by Age",
+      "code": "MAL_Total_by_Age",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "U7cRzdYApEN",
+      "displayName": "MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 135/ 50mg tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "iMBjjwu2Moo",
+      "displayName": "MOH 743 Rev2026_Primaquine 7.5mg tab",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qvxwCIfI46w",
+      "displayName": "MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 20/ 60mg sachet",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "kcZ4EN4VpVk",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 24s Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "F5h7TTizV7T",
+      "displayName": "MOH 743 Rev2020_Number of Pregnant women receiving IPTp",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "fq4ZQ74eGS7",
+      "displayName": "MOH 743 Rev2020_Not Done",
+      "code": null,
+      "valueType": "INTEGER_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "cPlWFYbBacW",
+      "displayName": "MOH 743 Rev2020_Rapid Diagnostic Tests",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "AlNFK4wnGrF",
+      "displayName": "MOH 743 Rev2020_Quinine inj (600mg/2ml) Amps Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "BnGDrFwyQp9",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 6s",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "imheYfA1Kiw",
+      "displayName": "MOH 743 Rev2020_Sulphadoxine Pyrimethamine Tabs",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "c0MB4RmVjxk",
+      "displayName": "MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 12s",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "da1a1XwgSPL",
+      "displayName": "MOH 743 Rev2020_Negative Result for RDT test",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "DtxXPnPXUFy",
+      "displayName": "MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 67.5/ 25mg tab Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "PveAUFAN01f",
+      "displayName": "MOH 743 Rev2020_LLINs Date",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "N931F2wuVVO",
+      "displayName": "MOH 711 Rev 2020_Clients given IPT 3rd Dose",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "D22rEpfzkG1",
+      "displayName": "MOH 743 Rev2020_Positive Result for RDT test",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "zB1NW37bi46",
+      "displayName": "MOH 743 Rev2020_Patients on AL by Weight Band Summary Report",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    }
+  ]
+}

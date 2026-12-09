@@ -1,0 +1,728 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "WtgleFiaJqO",
+  "displayName": "MOH 710 Vaccines and Immunisation",
+  "name": "MOH 710 Vaccines and Immunisation",
+  "periodType": "Monthly",
+  "version": 274,
+  "sectionCount": 7,
+  "dataElementCount": 84,
+  "sections": [
+    {
+      "id": "coerntjJrc6",
+      "displayName": "A. Child Immunisation",
+      "sortOrder": 1,
+      "dataElementCount": 18
+    },
+    {
+      "id": "j19OGhCd6X3",
+      "displayName": "B. Vitamin A and Measles Rubella",
+      "sortOrder": 3,
+      "dataElementCount": 4
+    },
+    {
+      "id": "mWurB7eseLk",
+      "displayName": "C. Tetanus Toxoid",
+      "sortOrder": 5,
+      "dataElementCount": 2
+    },
+    {
+      "id": "HxRVSoUs1QQ",
+      "displayName": "D. Adverse Events",
+      "sortOrder": 9,
+      "dataElementCount": 1
+    },
+    {
+      "id": "LYYOmDqJF7L",
+      "displayName": "E. HPV",
+      "sortOrder": 12,
+      "dataElementCount": 2
+    },
+    {
+      "id": "SCDDCxBU7MH",
+      "displayName": "Section B Logistics Dose Balance",
+      "sortOrder": 13,
+      "dataElementCount": 33
+    },
+    {
+      "id": "uxKsvM49Hdb",
+      "displayName": "Section B: HPV Logistics Dose Balance",
+      "sortOrder": 14,
+      "dataElementCount": 3
+    }
+  ],
+  "dataElements": [
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "O3qECFGrzeF",
+      "displayName": "MOH710 BCG doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "iX5pEjcJowF",
+      "displayName": "MOH710 OPV Birth doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "t3QKFZbCf2B",
+      "displayName": "MOH710 OPV1 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "OLlWZUfLtsR",
+      "displayName": "MOH710 OPV2 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "c2Gm5hW3I4i",
+      "displayName": "MOH710 OPV3 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "gw4Zog5qvBy",
+      "displayName": "MOH710 IPV 1 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "ku80YRejJPg",
+      "displayName": "MOH710 DPT/Hep+HiB1 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "K1Zzhafeukq",
+      "displayName": "MOH710 DPT/Hep+HiB2 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "OyddF1qflzP",
+      "displayName": "MOH710 DPT/Hep+HiB3 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "L2dPeH9VkBc",
+      "displayName": "MOH710 Pneumococal 1 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "xiaJWeXNYif",
+      "displayName": "MOH710 Pneumococal 2 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "h1GlCYbIQvU",
+      "displayName": "MOH710 Pneumococal 3 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "KLmFbdqADgn",
+      "displayName": "MOH710 Rotavirus 1 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "ZbGbUEnRxs1",
+      "displayName": "MOH710 Rotavirus 2 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "MAGmTkOIZus",
+      "displayName": "MOH710 Vitamin A at 6 - 11 months(100,000 IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "PJCUSyQ6Ahv",
+      "displayName": "MOH710 Yellow fever doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "sRbqc5gBQhI",
+      "displayName": "MOH710 Measles-Rubella 1 doses Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "A. Child Immunisation",
+      "sectionId": "coerntjJrc6",
+      "id": "tBPGQFhWB7M",
+      "displayName": "MOH710 Fully Immunized Children(FIC) under 1 year",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "B. Vitamin A and Measles Rubella",
+      "sectionId": "j19OGhCd6X3",
+      "id": "Oaysbgtl1gF",
+      "displayName": "Vitamin A at 1years (200,000IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "B. Vitamin A and Measles Rubella",
+      "sectionId": "j19OGhCd6X3",
+      "id": "UTXjB4dxdrp",
+      "displayName": "MOH710 Vitamin A at 12 to 59 months (200,000 IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "B. Vitamin A and Measles Rubella",
+      "sectionId": "j19OGhCd6X3",
+      "id": "Jw3alL29ZEi",
+      "displayName": "MOH710 Measles-Rubella 2 Dose Adm (at 1 1/2 - 2 years)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "B. Vitamin A and Measles Rubella",
+      "sectionId": "j19OGhCd6X3",
+      "id": "ivRgbmpCYTx",
+      "displayName": "MOH710 Measles-Rubella 2 Dose Administered >2 yrs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "C. Tetanus Toxoid",
+      "sectionId": "mWurB7eseLk",
+      "id": "au9lav766rM",
+      "displayName": "MOH710 Tetanus Toxoid for Pregnant women",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "C. Tetanus Toxoid",
+      "sectionId": "mWurB7eseLk",
+      "id": "xekgM3Fco9T",
+      "displayName": "MOH 710 Rev 2020_Tetanus Toxoid for Trauma",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "D. Adverse Events",
+      "sectionId": "HxRVSoUs1QQ",
+      "id": "BA3EhIkL42A",
+      "displayName": "MOH710 Adverse Events Following Immunization(AEFI)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "E. HPV",
+      "sectionId": "LYYOmDqJF7L",
+      "id": "xmwpcsYb2vk",
+      "displayName": "MOH710 HPV Vaccine Dose1(10-14 years)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "E. HPV",
+      "sectionId": "LYYOmDqJF7L",
+      "id": "NPZXXjBOSil",
+      "displayName": "MOH710 HPV Vaccine Dose 2 (At least 6 months after HPV dose 1)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "d8MsenqQaMv",
+      "displayName": "MOH710 BCG doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "mRVVnw1KKSL",
+      "displayName": "MOH710 BCG doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "iIlheePZjCc",
+      "displayName": "MOH710 BCG doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "kuxcnLoB85c",
+      "displayName": "MOH710 OPV doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "BhPzqSAoc9Y",
+      "displayName": "MOH710 OPV doses received with the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "g2ZhqF3DKMx",
+      "displayName": "MOH710 OPV doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "MJQFsY7Dp8G",
+      "displayName": "MOH710 IPV doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "KUNmx9W9U2D",
+      "displayName": "MOH710 IPV doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "IFQwJq7fgld",
+      "displayName": "MOH710 IPV doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "s5PaJNvYa6i",
+      "displayName": "MOH710 DPT+HIB+HEP B doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "byrpD40AkQG",
+      "displayName": "MOH710 DPT+HIB+HEP B doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "BkGKNzv3Vn6",
+      "displayName": "MOH710 DPT+HIB+HEP B doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "BQeaCpVaUYB",
+      "displayName": "MOH710 Pneumococal doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "XkemTADiLv4",
+      "displayName": "MOH710 Pneumococal doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "VRD05emEwOF",
+      "displayName": "MOH710 Pneumococal doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "K03lJM8oTmo",
+      "displayName": "MOH710 Rotavirus doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "LH3k9HY4JwN",
+      "displayName": "MOH710 Rota virus doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "ZlK7QRicOsQ",
+      "displayName": "MOH710 Rotavirus doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "AMVejJGpKI9",
+      "displayName": "MOH710 Measles doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "smag5V5gz0s",
+      "displayName": "MOH710 Measles doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "Gk6WlfVitbC",
+      "displayName": "MOH710 Measles doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "qEWi8LlojkO",
+      "displayName": "MOH710 Yellow Fever doses in stock at the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "Rk1XnSRNZdC",
+      "displayName": "MOH710 Yellow Fever doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "fN2IogSWRPi",
+      "displayName": "MOH710 Yellow Fever doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "HIfJ6JvWQmQ",
+      "displayName": "MOH710 Tetanus Toxiod doses in stock at beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "siS80Yt4ul4",
+      "displayName": "MOH710 Tetanus Toxiod doses received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "odmSZSezPsY",
+      "displayName": "MOH710 Tetanus Toxiod doses remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "OKXUzudHulV",
+      "displayName": "MOH710 Vitamin A 100,000 IU caps in stock the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "IWndZVZ3KqT",
+      "displayName": "MOH710 Vitamin A 100,000 IU caps received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "vOaRpiWvl2K",
+      "displayName": "MOH710 Vitamin A 100,000 IU caps remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "whXQzFlRT37",
+      "displayName": "MOH710 Vitamin A 200,000 IU caps in stock the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "BBD2ipNt4Ro",
+      "displayName": "MOH710 Vitamin A 200,000 IU caps received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B Logistics Dose Balance",
+      "sectionId": "SCDDCxBU7MH",
+      "id": "oACe0uiAmnT",
+      "displayName": "MOH710 Vitamin A 200,000 IU caps remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Section B: HPV Logistics Dose Balance",
+      "sectionId": "uxKsvM49Hdb",
+      "id": "ywAhdZinBcG",
+      "displayName": "MOH710 HPV Doses in stock at the beginning of the month",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": "Section B: HPV Logistics Dose Balance",
+      "sectionId": "uxKsvM49Hdb",
+      "id": "ZA8Su7qB6Ae",
+      "displayName": "MOH710 HPV Dose received within the month",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": "Section B: HPV Logistics Dose Balance",
+      "sectionId": "uxKsvM49Hdb",
+      "id": "LahjLjLEyN7",
+      "displayName": "MOH710 HPV Doses remaining at the end of the month",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "JhY99wyfMCM",
+      "displayName": "MOH710 Vitamin A (200,000 IU) Issued",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Vdip0KyoL9f",
+      "displayName": "MOH710 Vitamin A 50,000 IU caps in stock the beginning of the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "spjzPM5MiXs",
+      "displayName": "MOH710 Vitamin A - Lactating Mothers (200,000IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "OiUww9snm1i",
+      "displayName": "MOH710 HPV No. of girls vaccinated during the month",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VO0SGTFSpSW",
+      "displayName": "MOH710 HPV Total doses stocked in the month (A+B)",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "WE6UkgIIgze",
+      "displayName": "MOH710 Vitamin A (100,000 IU) Issued",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "usvyHT7z5w4",
+      "displayName": "MOH710 Fully Immunized Child(FIC) above 2 years",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "lxEQY7XM7Oy",
+      "displayName": "MOH710 Vitamin A Supplemental Above1 Year(200,000IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "cPeaV6caNqJ",
+      "displayName": "MOH710 Vitamin A 2 years to 5 years(200,000 IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "foFxGKa8Gbw",
+      "displayName": "MOH710 HPV Doses used in the month [C-D]",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "uxYaacfgY22",
+      "displayName": "MOH710 Date when report was received from facility",
+      "code": null,
+      "valueType": "DATE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "q5vvAyTR1iH",
+      "displayName": "MOH710 Vitamin A 50,000 IU caps remaining at the end Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "vfyid8wVnVz",
+      "displayName": "MOH710 Vitamin A Supplemental Lactating Mothers (200,000IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "KXifjlklHaU",
+      "displayName": "MOH710 Vitamin A Supplemental under 1 Year(100,000IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "QvQzYi8ik43",
+      "displayName": "MOH710 Vitamin A at 11/2yrs (200,000 IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "GeMaPSv4WnN",
+      "displayName": "MOH710 HPV Doses wasted in the month[E-F]",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "xjqLUWBo8i2",
+      "displayName": "MOH710 Fully Immunized Child(FIC)above 2 years",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "zxBXktocimn",
+      "displayName": "MOH710 Squint/White Eye reflection Under 1 year",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "SQx5Mpo9Idi",
+      "displayName": "MOH710 Measles 2 Dose Administered",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "jDxknS7Eu0Q",
+      "displayName": "MOH710 Vitamin A at 1 1/2 year(200,000 IU)",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Axm0HAh8Jwg",
+      "displayName": "MOH710 Vitamin A 50,000 IU caps received within the Month",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    }
+  ]
+}

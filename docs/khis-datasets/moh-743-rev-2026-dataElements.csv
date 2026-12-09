@@ -1,0 +1,63 @@
+section,id,code,displayName,valueType
+,iOARK31NdLp,,MOH 743 Rev2020_Artesunate Injection,NUMBER
+,IN03bvwOKUa,,MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 20/ 160mg dispersible tab,NUMBER
+,f0AIAR5pJ2F,,MOH 743 Rev 2020 LLINs,INTEGER_ZERO_OR_POSITIVE
+,xV19njb2L7a,,MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 20/ 60mg sachet Date,DATE
+,gVp1KSFI69G,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 24s,NUMBER
+,OvhSDrOlXiC,,MOH 743 Rev2020_Artesunate Injection Date,DATE
+,EjdfgUUAfJO,,MOH 743 Rev2020_Quinine (300mg) Tabs,NUMBER
+,xhBOPA1OUzn,,MOH 743 Rev2020_Quinine (200mg) Tabs Date,DATE
+,wja80wk33jw,,MOH 743 Rev2020_Dihydroartemesinin/piperaquine 320mg Tabs,INTEGER_ZERO_OR_POSITIVE
+,W1wy1EMqfjY,,MOH 743 Rev2020_Total Tested,NUMBER
+,ulioUhVdsO5,,MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 67.5/ 25mg tab,NUMBER
+,A6JvpKjY1Qi,,MOH 743 Rev2020_Dihydroartemesinin/piperaquine 320mg Date,DATE
+,u0taP4tBzhP,,MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg dispersible tab,NUMBER
+,mIxsuNQ4nj3,,MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 60/ 180mg tablet Date,DATE
+,bP3jaezC5g5,,MOH 743 Rev2020_Days facility did NOT have ANY of the AL Packs:,NUMBER
+,E64sUrp6DrX,,MOH 743 Rev2020_Positive Result,NUMBER
+,qOoS0HC7SAO,,MOH 743 Rev2020_Quinine (300mg) Tabs Date,DATE
+,aLJ1xcLs9QL,,MOH 743 Rev2020_Rapid Diagnostic Tests Date,DATE
+,lRdys3z7YNI,,MOH 743 Rev2020_Dihydroartemesinin/piperaquine 160mg Tabs,INTEGER_ZERO_OR_POSITIVE
+,TH5xz4WcRI7,,MOH 743 Rev2020_Quinine (200mg) Tabs,NUMBER
+,stcSYjm0Uza,,MOH 743 Rev2020_Invalid Result for RDT test,NUMBER
+,DHMGLxMrL3a,,MOH 743 Rev2020_Dihydroartemesinin/piperaquine 640mg,INTEGER_ZERO_OR_POSITIVE
+,N6a6nxEDAMQ,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 18s Date,DATE
+,wZ1SPbAtQxF,,MOH 743 Rev2020_Dihydroartemesinin/piperaquine 160mg Date,DATE
+,qnZmg5tNSMy,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 18s,NUMBER
+,KKpf4YhJk7N,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 12s Date,DATE
+,Rq5wxeUsXsh,,MOH 743 Rev2026_Primaquine 7.5mg tab Date,DATE
+,gizoWIS3oW1,,MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 20/ 160mg dispersible tab Date,DATE
+,odbKhOUjLtr,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 6s Date,DATE
+,noZPZnV47ub,MAL_INJ_ARTESUNATE,MAL - Patients given injectable artesunate,INTEGER_ZERO_OR_POSITIVE
+,TSgMfWzStx6,,MOH 743 Rev2020_Negative Result,NUMBER
+,my2Ks0jcgrm,,MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg tab,NUMBER
+,tFdUThI8nfw,,MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg dispersible tab Date,DATE
+,rwoLOEw1QhT,,MOH 743 Rev2020_Sulphadoxine Pyrimethamine Tabs Date,DATE
+,T21jwbId4jY,,MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 60/ 180mg tablet,NUMBER
+,qeK4CnBmpBQ,,MOH 743 Rev2020_Quinine inj (600mg/2ml) Amps,NUMBER
+,Dq6Y4EeBxNy,,MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 270/ 100mg tab Date,DATE
+,gl6f9D2a8Vh,,MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 270/ 100mg tab,NUMBER
+,gAKCshSgSH3,,MOH 711 Clients given IPT 1st Dose,INTEGER_ZERO_OR_POSITIVE
+,FJV0d0Ie4Z1,,MOH 743 Rev2020_Invalid result,NUMBER
+,EHGBrVPiG3N,,MOH 711 Clients given IPT 2nd Dose,INTEGER_ZERO_OR_POSITIVE
+,CplFTvxRBri,,MOH 743 Rev2020_Dihydroartemesinin/piperaquine 640mg Date,DATE
+,sjBs3OZEdjW,,MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 135/ 50mg tab,NUMBER
+,ngtSIhQwHlD,,MOH 743 Rev2026_Dihydroartemesinin + Piperaquine (DHAP) 40/ 320mg tab Date,DATE
+,cwUKELQwqop,MAL_Total_by_Age,MAL - Total Patients by Age,INTEGER_ZERO_OR_POSITIVE
+,U7cRzdYApEN,,MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 135/ 50mg tab Date,DATE
+,iMBjjwu2Moo,,MOH 743 Rev2026_Primaquine 7.5mg tab,NUMBER
+,qvxwCIfI46w,,MOH 743 Rev2026_Artesunate + Pyronaridine (ASPY) 20/ 60mg sachet,NUMBER
+,kcZ4EN4VpVk,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 24s Date,DATE
+,F5h7TTizV7T,,MOH 743 Rev2020_Number of Pregnant women receiving IPTp,NUMBER
+,fq4ZQ74eGS7,,MOH 743 Rev2020_Not Done,INTEGER_POSITIVE
+,cPlWFYbBacW,,MOH 743 Rev2020_Rapid Diagnostic Tests,NUMBER
+,AlNFK4wnGrF,,MOH 743 Rev2020_Quinine inj (600mg/2ml) Amps Date,DATE
+,BnGDrFwyQp9,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 6s,NUMBER
+,imheYfA1Kiw,,MOH 743 Rev2020_Sulphadoxine Pyrimethamine Tabs,NUMBER
+,c0MB4RmVjxk,,MOH 743 Rev2020_Artemether-Lumefantrine 20/120 Tabs 12s,NUMBER
+,da1a1XwgSPL,,MOH 743 Rev2020_Negative Result for RDT test,NUMBER
+,DtxXPnPXUFy,,MOH 743 Rev2026_Artesunate + Amodiaquine (ASAQ) 67.5/ 25mg tab Date,DATE
+,PveAUFAN01f,,MOH 743 Rev2020_LLINs Date,DATE
+,N931F2wuVVO,,MOH 711 Rev 2020_Clients given IPT 3rd Dose,INTEGER_ZERO_OR_POSITIVE
+,D22rEpfzkG1,,MOH 743 Rev2020_Positive Result for RDT test,NUMBER
+,zB1NW37bi46,,MOH 743 Rev2020_Patients on AL by Weight Band Summary Report,INTEGER_ZERO_OR_POSITIVE

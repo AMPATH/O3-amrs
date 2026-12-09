@@ -1,0 +1,424 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "NQNojl5zVko",
+  "displayName": "MOH 643B FCDRR Revision 2023",
+  "name": "MOH 643B FCDRR Revision 2023",
+  "periodType": "Monthly",
+  "version": 32,
+  "sectionCount": 7,
+  "dataElementCount": 46,
+  "sections": [
+    {
+      "id": "BEkkpjZo31t",
+      "displayName": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 1,
+      "dataElementCount": 8
+    },
+    {
+      "id": "uNd3YG7mc0I",
+      "displayName": "CD4  TESTs (indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 2,
+      "dataElementCount": 3
+    },
+    {
+      "id": "eSqdVAzqh0m",
+      "displayName": "Viral load and EID testing(indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 3,
+      "dataElementCount": 4
+    },
+    {
+      "id": "SGDb1m72sCs",
+      "displayName": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 4,
+      "dataElementCount": 7
+    },
+    {
+      "id": "SXRohomBFHP",
+      "displayName": "Other  HIV Related Tests\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 5,
+      "dataElementCount": 4
+    },
+    {
+      "id": "D3QwdPKkt0C",
+      "displayName": "Haematology\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 6,
+      "dataElementCount": 2
+    },
+    {
+      "id": "sCCO9etJCh7",
+      "displayName": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sortOrder": 7,
+      "dataElementCount": 18
+    }
+  ],
+  "dataElements": [
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "YOEPZvsPFPY",
+      "displayName": "MOH 643B_Rev 2023_Rapid HIV 1+2 Test 1",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "NGzQCnV1mAG",
+      "displayName": "MOH 643B_Rev 2023_Rapid HIV 1+2 Test 2",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "gSdD0f5RQuw",
+      "displayName": "MOH 643B_Rev 2023_Rapid HIV 1+2 Test 3",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "gopZzm5wXbm",
+      "displayName": "MOH 643B_Rev 2023_HIV /Syphilis dual-kit",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "CV6JI6YYxz6",
+      "displayName": "MOH 643B_Rev 2023_HIV self test kit- oral",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "kArCsw9D6oR",
+      "displayName": "MOH 643B_Rev 2023_HIV self test kit- Blood based",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "jIU8QnnExXQ",
+      "displayName": "MOH 643B_Rev 2023_HIV Recency Testing",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Rapid Test Kits ( Indicate the name of the kit)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "BEkkpjZo31t",
+      "id": "HOqXTEZHPQV",
+      "displayName": "MOH 643B_Rev 2023_Rapid HBV screening test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "CD4  TESTs (indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "uNd3YG7mc0I",
+      "id": "synD6Gd8VBP",
+      "displayName": "MOH 643B_Rev 2023_Partec CD3/CD4 test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "CD4  TESTs (indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "uNd3YG7mc0I",
+      "id": "gqT3Tr0wF3D",
+      "displayName": "MOH 643B_Rev 2023_PIMA test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "CD4  TESTs (indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "uNd3YG7mc0I",
+      "id": "Gblq3m8YPF5",
+      "displayName": "MOH 643B_Rev 2023_CD4 RDT test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID testing(indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "eSqdVAzqh0m",
+      "id": "fKIbakM8H8d",
+      "displayName": "MOH 643B_Rev 2023_KIT COBAS 6800/8800 HIV-1 Qualitative 192T CE-IVD test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID testing(indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "eSqdVAzqh0m",
+      "id": "U62SqZ3K6qM",
+      "displayName": "MOH 643B_Rev 2023_KIT COBAS 6800/8800 HIV-1 Quantative 192T CE-IVD test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID testing(indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "eSqdVAzqh0m",
+      "id": "DhM36JiSGtU",
+      "displayName": "MOH 643B_Rev 2023_Aptima Hiv-1 Quant Dx Assay Ce Ivd,100 \n[Prd-03000]W/Panther Run Kit [Prd-03455],1Kit test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID testing(indicate the name of the kit/platform)\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "eSqdVAzqh0m",
+      "id": "GnXvek1yMpB",
+      "displayName": "MOH 643B_Rev 2023_ABBOTT Alinity RealTime HIV-1 Amplfication kit test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "MN2o9idZbSq",
+      "displayName": "MOH 643B_Rev 2023_GeneXpert Quantitative test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "arJ5DedusdF",
+      "displayName": "MOH 643B_Rev 2023_Mpima Quantitative test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "Jn4zPb5Qqs5",
+      "displayName": "MOH 643B_Rev 2023_GeneXpert Qualitative test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "tJlCU8iqORJ",
+      "displayName": "MOH 643B_Rev 2023_Mpima Qualitative test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "Q47JLjjmoyh",
+      "displayName": "MOH 643B_Rev 2023_HBV Quantitative test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "eTEGUNOJeFJ",
+      "displayName": "MOH 643B_Rev 2023_DBS Bundles pcs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Viral load and EID Point of Care(PoC)indicate the name of the catridge\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SGDb1m72sCs",
+      "id": "VUWQsiqJkBe",
+      "displayName": "MOH 643B_Rev 2023_PPT pcs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Other  HIV Related Tests\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SXRohomBFHP",
+      "id": "mWKhMPZ6gDo",
+      "displayName": "MOH 643B_Rev 2023_HPV test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Other  HIV Related Tests\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SXRohomBFHP",
+      "id": "lVX8yRnXx0p",
+      "displayName": "MOH 643B_Rev 2023_CrAg test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Other  HIV Related Tests\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SXRohomBFHP",
+      "id": "kjXXKefy8jo",
+      "displayName": "MOH 643B_Rev 2023_DRT test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Other  HIV Related Tests\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "SXRohomBFHP",
+      "id": "NgLX7r6wjie",
+      "displayName": "MOH 643B_Rev 2023_LF TB LAM test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Haematology\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "D3QwdPKkt0C",
+      "id": "dRztM2M6RvI",
+      "displayName": "MOH 643B_Rev 2023_Full haemogram test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Haematology\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "D3QwdPKkt0C",
+      "id": "x0XgSYFSNKG",
+      "displayName": "MOH 643B_Rev 2023_Haemoglobin test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "IttxJJkoH0q",
+      "displayName": "MOH 643B_Rev 2023_Albumin test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "pnV0ZHeseHV",
+      "displayName": "MOH 643B_Rev 2023_Alkaline phosphatase test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "sHWJsWEXpwb",
+      "displayName": "MOH 643B_Rev 2023_ALT (SGPT) test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "zAzu52Yb7XS",
+      "displayName": "MOH 643B_Rev 2023_AST (SGOT) test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "FgwHRM2ZAoV",
+      "displayName": "MOH 643B_Rev 2023_Creatinine test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "UthKxFjZsX7",
+      "displayName": "MOH 643B_Rev 2023_Potassium test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "kaXBdnjEfod",
+      "displayName": "MOH 643B_Rev 2023_Sodium test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "pjrtC6DSN4L",
+      "displayName": "MOH 643B_Rev 2023_Chloride test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "sqfnbYehUAr",
+      "displayName": "MOH 643B_Rev 2023_Gamma GT test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "lsuI5MouVJE",
+      "displayName": "MOH 643B_Rev 2023_Glucose test strips",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "ZsxGoUDcLcv",
+      "displayName": "MOH 643B_Rev 2023_HDL Cholesterol test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "zfJxPJzTrAU",
+      "displayName": "MOH 643B_Rev 2023_Pregnancy test strips",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "ex1iV4NA3AK",
+      "displayName": "MOH 643B_Rev 2023_Serum Amylase test kit",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "QQaiaPiUcM3",
+      "displayName": "MOH 643B_Rev 2023_Serum protein kit test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "T3jkyZffxXM",
+      "displayName": "MOH 643B_Rev 2023_Total Cholesterol test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "WjgE7BY4op9",
+      "displayName": "MOH 643B_Rev 2023_Triglycerides test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "u75UmdIBNrM",
+      "displayName": "MOH 643B_Rev 2023_Bilirubin test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": "Biochemistry\t\t\t\t\t\t\t\t\t\t\t\t\t",
+      "sectionId": "sCCO9etJCh7",
+      "id": "BJeuQpwxauB",
+      "displayName": "MOH 643B_Rev 2023_Urea test",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    }
+  ]
+}
