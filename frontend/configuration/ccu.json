@@ -39,9 +39,13 @@
         "gcsVerbal": "476e08c4-785e-4ac8-ba6e-ce0842450b8f",
         "gcsMotor": "058706bc-976c-4ea7-b39e-c7c9a4d3da11",
         "rass": "75468da4-0c51-4a98-a5d3-578961e83726",
-        "painScore": "5c304041-d45d-4be4-804b-c1724521ef00"
+        "painScore": "5c304041-d45d-4be4-804b-c1724521ef00",
+        "pupilSizeLeft": "621b407c-6280-451c-9e1a-f56cfc205e2f",
+        "pupilSizeRight": "799f22ac-c3f3-4a80-891f-63f1d0ea872b",
+        "glucose": "a898418e-1350-11df-a1f1-0026b9348838"
       },
       "shared": {
+        "urineOutput": "b89f64a7-ee52-473d-927f-2729ada780ab",
         "weight": "a8a660ca-1350-11df-a1f1-0026b9348838",
         "height": "a8a6619c-1350-11df-a1f1-0026b9348838"
       },
