@@ -1,9 +1,90 @@
 {
   "@ampath/ampath-esm-critical-care-app": {
+    "encounterTypes": {
+      "hourlyObservations": "27552a91-c1af-4e2e-ab60-61acc848bb41",
+      "ventilatorChart": "0d845779-7eb5-4ed1-89a7-435e0ab05b2c",
+      "fluidBalance": "1c0acba0-f9ce-4666-8f2c-e1c3a9e93078",
+      "admission": "e22e39fd-7db2-45e7-80f1-60fa0d5a4378"
+    },
     "ccuUnits": [
-      { "unit": "adult", "locationUuid": "eee27565-a3c3-51ec-9b12-5ae45314df3f", "label": "UGDH Adult ICU" },
-      { "unit": "picu", "locationUuid": "f5c7218d-332d-541d-8cab-b682c9f6c248", "label": "UGDH PICU" },
-      { "unit": "nicu", "locationUuid": "812a6824-79a0-5ddc-9903-ac14280d3dbc", "label": "UGDH NICU" }
-    ]
+      {
+        "unit": "adult",
+        "locationUuid": "eee27565-a3c3-51ec-9b12-5ae45314df3f",
+        "label": "UGDH Adult ICU"
+      },
+      {
+        "unit": "picu",
+        "locationUuid": "f5c7218d-332d-541d-8cab-b682c9f6c248",
+        "label": "UGDH PICU"
+      },
+      {
+        "unit": "nicu",
+        "locationUuid": "812a6824-79a0-5ddc-9903-ac14280d3dbc",
+        "label": "UGDH NICU"
+      }
+    ],
+    "admission": {
+      "inpatientVisitTypeUuid": "be7c422a-9f7d-4817-95d0-0e4d451ad153"
+    },
+    "concepts": {
+      "hourly": {
+        "heartRate": "a8a65f12-1350-11df-a1f1-0026b9348838",
+        "systolic": "a8a65d5a-1350-11df-a1f1-0026b9348838",
+        "diastolic": "a8a65e36-1350-11df-a1f1-0026b9348838",
+        "respiratoryRate": "a8a6f71a-1350-11df-a1f1-0026b9348838",
+        "spo2": "a8a66354-1350-11df-a1f1-0026b9348838",
+        "temperature": "a8a65fee-1350-11df-a1f1-0026b9348838",
+        "rhythm": "86385d8e-47f3-4c6e-9f06-17d551d9c1a4",
+        "gcsEye": "51b77834-5396-41dc-b9d5-2e818eb7f5d6",
+        "gcsVerbal": "476e08c4-785e-4ac8-ba6e-ce0842450b8f",
+        "gcsMotor": "058706bc-976c-4ea7-b39e-c7c9a4d3da11",
+        "rass": "75468da4-0c51-4a98-a5d3-578961e83726",
+        "painScore": "5c304041-d45d-4be4-804b-c1724521ef00",
+        "pupilSizeLeft": "621b407c-6280-451c-9e1a-f56cfc205e2f",
+        "pupilSizeRight": "799f22ac-c3f3-4a80-891f-63f1d0ea872b",
+        "glucose": "a898418e-1350-11df-a1f1-0026b9348838"
+      },
+      "shared": {
+        "urineOutput": "b89f64a7-ee52-473d-927f-2729ada780ab",
+        "weight": "a8a660ca-1350-11df-a1f1-0026b9348838",
+        "height": "a8a6619c-1350-11df-a1f1-0026b9348838"
+      },
+      "ventilator": {
+        "mode": "2d7ba6de-7b82-415b-835b-ab345212f094",
+        "fio2": "f8d68143-01c7-445e-9e07-5927f88a6acd",
+        "tidalVolume": "626c270c-4f08-48cb-bad2-003260302a55",
+        "setRate": "17075d90-c70c-46c1-989a-f6b7b641f263",
+        "peakPressure": "52bb1020-3d30-4087-9cce-5da1011ec90b",
+        "plateauPressure": "1c5d20c1-c7c8-47b0-892b-48d2be344fc1",
+        "tubeSize": "92aef28b-7fc2-4733-a743-351f0bf95541",
+        "tubeDepth": "74bf38de-35af-4db2-a06c-3bc5a16ef5c7",
+        "supportStatus": "a361ea43-6c67-4be3-ae06-5037fa0f8792"
+      },
+      "fluid": {
+        "ivIn": "47f38bcd-6c43-4d4c-925c-5d7ef0d89260",
+        "feedsIn": "063bb272-146a-4305-b87c-07fd3459bda1",
+        "infusionsIn": "c8081661-00f3-47b0-ac45-65d64a2fb047",
+        "bloodIn": "3aa86cc6-21ea-417d-9502-b4a08a3220d2",
+        "stoolVomitOut": "9dcedd0f-c3f7-4c2a-8e90-1ce21b11b69c"
+      }
+    },
+    "units": {
+      "fio2": "percent"
+    },
+    "gcsAnswerScores": {
+      "a00fc81e-93f8-4129-a736-855bb04e4ad9": 4,
+      "f40e636e-d869-4b3a-9de9-99aa7bf7d5fa": 3,
+      "3904f523-e077-45a8-aa1b-415bc38b1c25": 2,
+      "d023ce15-f420-4ee1-a936-442b40879a6e": 5,
+      "b9e34dd9-1d27-4489-a59f-b4629f0bf3cd": 4,
+      "517b245f-9c22-4ca8-9eb5-4d7a7a506aa1": 3,
+      "83280a85-a05c-47b5-83f4-2e2606fb2c05": 2,
+      "6d56348f-7aee-4e62-a1a0-8965a4a7da7f": 6,
+      "75cab364-84bb-4b1e-8f80-eeacc02a6083": 5,
+      "59941dd1-1517-4a5c-b627-20a1f092595d": 4,
+      "7db9f7f4-de9d-43e3-af19-0bdf0d81a0cc": 3,
+      "ae01cc4e-40ce-419b-bc21-bf6b2f472514": 2,
+      "a899e0ac-1350-11df-a1f1-0026b9348838": 1
+    }
   }
 }
