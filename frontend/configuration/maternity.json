@@ -2,8 +2,14 @@
   "@openmrs/esm-patient-chart-app": {
     "extensionSlots": {
       "maternity-dashboard-slot": {
-        "add": ["encounter-list", "labour-care-widget"],
-        "order": ["encounter-list", "labour-care-widget"],
+        "add": [
+          "encounter-list",
+          "labour-care-widget"
+        ],
+        "order": [
+          "encounter-list",
+          "labour-care-widget"
+        ],
         "configure": {
           "encounter-list": {
             "tabDefinitions": [
@@ -18,13 +24,27 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Pre-authorization Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Pre-authorization Form v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC Pre-authorization Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Pre-authorization Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "cce578f6-b3e2-3077-91ab-9016cf0f4fa5"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "cce578f6-b3e2-3077-91ab-9016cf0f4fa5"
+                  }
+                ]
               },
               {
                 "tabName": "maternityAdmission",
@@ -47,13 +67,27 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Maternity Admission Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Maternity Admission Form v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC Maternity Admission Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Maternity Admission Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "3a9cbd83-4e6b-3f94-97be-e994680e3522"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "3a9cbd83-4e6b-3f94-97be-e994680e3522"
+                  }
+                ]
               },
               {
                 "tabName": "doctorsReviewNotes",
@@ -81,13 +115,27 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Clinical Review Notes v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Clinical Review Notes v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC Clinical Review Notes v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Clinical Review Notes v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "c16f33ed-b491-3d26-a39d-d2bd6460a693"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "c16f33ed-b491-3d26-a39d-d2bd6460a693"
+                  }
+                ]
               },
               {
                 "tabName": "cadex",
@@ -120,13 +168,29 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "AMPATH POC Cardex Form v1.0", "package": "hiv-care-treatment", "label": "viewDetails", "mode": "view"},
-                      {"formName": "AMPATH POC Cardex Form v1.0", "package": "hiv-care-treatment", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "AMPATH POC Cardex Form v1.0",
+                        "package": "hiv-care-treatment",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "AMPATH POC Cardex Form v1.0",
+                        "package": "hiv-care-treatment",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "73f5380c-b5d8-3c4a-aea2-ffab091c7d98"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "73f5380c-b5d8-3c4a-aea2-ffab091c7d98"
+                  }
+                ]
               },
               {
                 "tabName": "vitals",
@@ -139,13 +203,29 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "AMPATH POC Vitals Form v1.0", "package": "hiv-care-treatment", "label": "viewDetails", "mode": "view"},
-                      {"formName": "AMPATH POC Vitals Form v1.0", "package": "hiv-care-treatment", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "AMPATH POC Vitals Form v1.0",
+                        "package": "hiv-care-treatment",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "AMPATH POC Vitals Form v1.0",
+                        "package": "hiv-care-treatment",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "86eb8839-6c4a-3300-b95d-fdac06e4a408"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "86eb8839-6c4a-3300-b95d-fdac06e4a408"
+                  }
+                ]
               },
               {
                 "tabName": "lcg",
@@ -158,13 +238,27 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC WHO Labour Care Guide v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC WHO Labour Care Guide v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC WHO Labour Care Guide v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC WHO Labour Care Guide v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "8f3f771c-ec8c-3ffa-8ddc-723128c40d26"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "8f3f771c-ec8c-3ffa-8ddc-723128c40d26"
+                  }
+                ]
               },
               {
                 "tabName": "maternityLabourDelivery",
@@ -174,16 +268,205 @@
                 "encounterType": "2b928d9b-84ce-4777-9658-3fba6248b3bc",
                 "columns": [
                   {
+                    "id": "dateOfDelivery",
+                    "title": "dateOfDeliveryTitle",
+                    "concept": "a8aae050-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "modeOfDelivery",
+                    "title": "modeOfDeliveryTitle",
+                    "concept": "a8aafab8-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "motherStatusAfterDelivery",
+                    "title": "motherStatusAfterDeliveryTitle",
+                    "concept": "47032e8f-6e2f-41d8-8afc-01cb87a9342a"
+                  },
+                  {
+                    "id": "deliveryComplications",
+                    "title": "deliveryComplicationsTitle",
+                    "concept": "ef2d7b84-5c2a-4380-a2fd-cabac6cfb14d"
+                  },
+                  {
+                    "id": "noOfBabiesDelivered",
+                    "title": "noOfBabiesDeliveredTitle",
+                    "concept": "654c50da-d82a-4932-91a5-9b54e4bc7799"
+                  },
+                  {
+                    "id": "durationOfLabourInHours",
+                    "title": "durationOfLabourInHoursTitle",
+                    "concept": "a8aff9b4-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "vaginalExamination",
+                    "title": "vaginalExaminationTitle",
+                    "concept": "17572011-42ee-4a3d-a7bf-85faa52be41a"
+                  },
+                  {
+                    "id": "placentaComplete",
+                    "title": "placentaCompleteTitle",
+                    "concept": "0e617e22-1363-4b96-849d-03c21b594e3f"
+                  },
+                  {
+                    "id": "uteretonicGiven",
+                    "title": "uteretonicGivenTitle",
+                    "concept": "407e3411-9670-4e43-89ed-27622fe4e9e3"
+                  },
+                  {
+                    "id": "bloodLoss",
+                    "title": "bloodLossTitle",
+                    "concept": "0976ee49-400e-46bf-b032-335c7a8c0602"
+                  },
+                  {
+                    "id": "gestationAtBirthInWeeks",
+                    "title": "gestationAtBirthInWeeksTitle",
+                    "concept": "0670d3d9-950c-4836-b147-0dc8e6b013aa"
+                  },
+                  {
+                    "id": "durLabourFirst",
+                    "title": "durLabourFirstTitle",
+                    "concept": "e612e85d-9e9a-4cea-ab6d-f7e14e259648"
+                  },
+                  {
+                    "id": "durLabourMinsFirst",
+                    "title": "durLabourMinsFirstTitle",
+                    "concept": "45f87cb9-3c41-47b0-b219-8abaaa913a91"
+                  },
+                  {
+                    "id": "durLabourSecond",
+                    "title": "durLabourSecondTitle",
+                    "concept": "89b44f2a-81a3-4eb5-9649-06bb7ccbcbcd"
+                  },
+                  {
+                    "id": "durLabourMinsSecond",
+                    "title": "durLabourMinsSecondTitle",
+                    "concept": "d0318d59-54e7-4e01-9d45-5894b424c204"
+                  },
+                  {
+                    "id": "durLabourMinsThird",
+                    "title": "durLabourMinsThirdTitle",
+                    "concept": "65811483-d2cb-422e-b152-d43d4196f65f"
+                  },
+                  {
+                    "id": "timeDelivery",
+                    "title": "timeDeliveryTitle",
+                    "concept": "4bf0bdd2-4351-4f6f-bba2-581a087a955f"
+                  },
+                  {
+                    "id": "maturityDays",
+                    "title": "maturityDaysTitle",
+                    "concept": "a8a06fc6-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "otherUterotonic",
+                    "title": "otherUterotonicTitle",
+                    "concept": "a8a06fc6-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "maternalDeathDate",
+                    "title": "maternalDeathDateTitle",
+                    "concept": "a89df3d6-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "hbv",
+                    "title": "hbvTitle",
+                    "concept": "d606e28a-1d2b-472e-8009-be9020177d7b"
+                  },
+                  {
+                    "id": "babyDetails",
+                    "title": "babyDetailsTitle",
+                    "concept": "e2fed582-5107-4080-8488-b1618a7b26d7"
+                  },
+                  {
+                    "id": "apgarOne",
+                    "title": "apgarOneTitle",
+                    "concept": "4b98ce38-77d9-488b-8b59-251811e244a4"
+                  },
+                  {
+                    "id": "apgarFive",
+                    "title": "apgarFiveTitle",
+                    "concept": "a752b53e-bb83-4c76-9237-d2d85919101c"
+                  },
+                  {
+                    "id": "apgarTen",
+                    "title": "apgarTenTitle",
+                    "concept": "3349c58b-8938-4162-ae6c-e64b67f392c4"
+                  },
+                  {
+                    "id": "birthState",
+                    "title": "birthStateTitle",
+                    "concept": "a8aff7e8-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "birthWeight",
+                    "title": "birthWeightTitle",
+                    "concept": "750f15ba-a202-4d7e-8da7-917bc4e24fce"
+                  },
+                  {
+                    "id": "gender",
+                    "title": "genderTitle",
+                    "concept": "a8affd38-1350-11df-a1f1-0026b9348838"
+                  },
+                  {
+                    "id": "breastFeeding",
+                    "title": "breastFeedingTitle",
+                    "concept": "4ef4150f-a8e3-4ec7-bafe-8e56af7f763e"
+                  },
+                  {
+                    "id": "kangaroo",
+                    "title": "kangarooTitle",
+                    "concept": "8bb313e9-ff98-4126-93e3-dd741572c309"
+                  },
+                  {
+                    "id": "birthTeo",
+                    "title": "birthTeoTitle",
+                    "concept": "c58a7f0b-1397-4533-abc1-d9a53de95805"
+                  },
+                  {
+                    "id": "cordStump",
+                    "title": "cordStumpTitle",
+                    "concept": "385f1782-6198-4592-9ad3-1bdf3d0e3134"
+                  },
+                  {
+                    "id": "birthDeformity",
+                    "title": "birthDeformityTitle",
+                    "concept": "8c2dd314-41fc-402f-a5db-a8d2c371342d"
+                  },
+                  {
+                    "id": "deformityType",
+                    "title": "deformityTypeTitle",
+                    "concept": "839a0824-647f-49d0-b137-c35dfe0720af"
+                  },
+                  {
+                    "id": "vitaminK",
+                    "title": "vitaminKTitle",
+                    "concept": "8b66aefb-23c5-4c46-8ef0-65a59fc0217a"
+                  },
+                  {
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Maternity Labour And Delivery Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Maternity Labour And Delivery Form v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC Maternity Labour And Delivery Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Maternity Labour And Delivery Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "45779c69-2ab4-3418-9846-5462c0ee04cf"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "45779c69-2ab4-3418-9846-5462c0ee04cf"
+                  }
+                ]
               },
               {
                 "tabName": "maternityDischarge",
@@ -196,16 +479,80 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Maternity Discharge Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Maternity Discharge Form v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC Maternity Discharge Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Maternity Discharge Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "a6f7d96d-7d6e-3c51-9786-7b817515ff5b"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "a6f7d96d-7d6e-3c51-9786-7b817515ff5b"
+                  }
+                ]
               }
             ],
-            "Translation overrides": {"en": {"preAuthorization": "Pre-authorization", "maternityAdmission": "Maternity Admission", "doctorsReviewNotes": "Clinical review notes", "cadex": "Cardex", "vitals": "Vitals", "lcg": "LCG", "maternityLabourDelivery": "Labour and delivery form", "maternityDischarge": "Discharge", "admissionDateTitle": "Admission Date", "encounterDateTitle": "Encounter Date", "providerTitle": "Provider", "notesTitle": "Notes"}}
+            "Translation overrides": {
+              "en": {
+                "preAuthorization": "Pre-authorization",
+                "maternityAdmission": "Maternity Admission",
+                "doctorsReviewNotes": "Clinical review notes",
+                "cadex": "Cardex",
+                "vitals": "Vitals",
+                "lcg": "LCG",
+                "maternityLabourDelivery": "Labour and delivery form",
+                "maternityDischarge": "Discharge",
+                "admissionDateTitle": "Admission Date",
+                "encounterDateTitle": "Encounter Date",
+                "providerTitle": "Provider",
+                "notesTitle": "Notes",
+                "dateOfDeliveryTitle": "Date of delivery",
+                "modeOfDeliveryTitle": "Mode of delivery",
+                "motherStatusAfterDeliveryTitle": "Mother's status after delivery",
+                "deliveryComplicationsTitle": "Delivery complications",
+                "noOfBabiesDeliveredTitle": "No. of babies delivered",
+                "durationOfLabourInHoursTitle": "Duration of labour (Total hours)",
+                "vaginalExaminationTitle": "Vaginal examination",
+                "placentaCompleteTitle": "Placenta complete",
+                "uteretonicGivenTitle": "Uterotonic given",
+                "bloodLossTitle": "Blood loss(mls)",
+                "gestationAtBirthInWeeksTitle": "Gestation at birth (weeks)",
+                "durLabourFirstTitle": "First stage, duration of labour (Hours)",
+                "durLabourMinsFirstTitle": "First stage, duration of labour (Minutes)",
+                "durLabourSecondTitle": "Second stage, duration of labour (Hours)",
+                "durLabourMinsSecondTitle": "Second stage, duration of labour (Minutes)",
+                "durLabourMinsThirdTitle": "Third stage, duration of labour (Minutes)",
+                "timeDeliveryTitle": "Time of delivery",
+                "maturityDaysTitle": "Gestation in days",
+                "otherUterotonicTitle": "Other specify",
+                "maternalDeathDateTitle": "Date maternal death notified",
+                "hbvTitle": "HBV infected",
+                "babyDetailsTitle": "Baby details",
+                "apgarOneTitle": "APGAR score at 1 min",
+                "apgarFiveTitle": "APGAR score at 5 mins",
+                "apgarTenTitle": "APGAR score at 10 mins",
+                "birthStateTitle": "Birth outcome",
+                "birthWeightTitle": "Birth weight in grams",
+                "genderTitle": "Sex",
+                "breastFeedingTitle": "Initiated on B/F in < 1hr",
+                "kangarooTitle": "Kangaroo mother care",
+                "birthTeoTitle": "Tetracycline given at birth",
+                "cordStumpTitle": "Chlorhexidine applied on cord stump",
+                "birthDeformityTitle": "Birth with deformity",
+                "deformityTypeTitle": "Indicate type of deformity",
+                "vitaminKTitle": "Vitamin K given"
+              }
+            }
           },
           "labour-care-widget": {
             "title": "Labour Care Guide"
