@@ -34,7 +34,7 @@
         "respiratoryRate": "a8a6f71a-1350-11df-a1f1-0026b9348838",
         "spo2": "a8a66354-1350-11df-a1f1-0026b9348838",
         "temperature": "a8a65fee-1350-11df-a1f1-0026b9348838",
-        "rhythm": "86385d8e-47f3-4c6e-9f06-17d551d9c1a4",
+        "rhythm": "f637256e-b18f-4a8d-b693-9fbb9f80f0d9",
         "gcsEye": "51b77834-5396-41dc-b9d5-2e818eb7f5d6",
         "gcsVerbal": "476e08c4-785e-4ac8-ba6e-ce0842450b8f",
         "gcsMotor": "058706bc-976c-4ea7-b39e-c7c9a4d3da11",
@@ -50,7 +50,7 @@
         "height": "a8a6619c-1350-11df-a1f1-0026b9348838"
       },
       "ventilator": {
-        "mode": "2d7ba6de-7b82-415b-835b-ab345212f094",
+        "mode": "566abfcf-2a16-4a33-8ed4-5eee3dfebee9",
         "fio2": "f8d68143-01c7-445e-9e07-5927f88a6acd",
         "tidalVolume": "626c270c-4f08-48cb-bad2-003260302a55",
         "setRate": "17075d90-c70c-46c1-989a-f6b7b641f263",
