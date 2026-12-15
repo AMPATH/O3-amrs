@@ -1,47 +1,9 @@
 {
-  "@openmrs/esm-patient-chart-app": {
-    "extensionSlots": {
-      "ccu-dashboard-slot": {
-        "add": ["encounter-list"],
-        "configure": {
-          "encounter-list": {
-            "tabDefinitions": [
-              {
-                "tabName": "newbornUnitAdmission",
-                "hasFilter": false,
-                "headerTitle": "newbornUnitAdmission",
-                "displayText": "newbornUnitAdmission",
-                "encounterType": "896f8022-56e8-45a9-bb40-32a3c9b1609f",
-                "columns": [
-                  {
-                    "id": "actions",
-                    "title": "actionsTitle",
-                    "actionOptions": [
-                      {
-                        "formName": "POC Newborn Unit Admission Form v1.0",
-                        "label": "viewDetails",
-                        "mode": "view"
-                      },
-                      {
-                        "formName": "POC Newborn Unit Admission Form v1.0",
-                        "label": "editForm",
-                        "mode": "edit"
-                      }
-                    ]
-                  }
-                ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "1070f295-4871-3831-891b-dc6dc64c8d03"}]
-              }
-            ],
-            "Translation overrides": {
-              "en": {
-                "newbornUnitAdmission": "Newborn Unit Admission"
-              }
-            }
-          }
-        }
-      }
-    }
+  "@ampath/ampath-esm-critical-care-app": {
+    "ccuUnits": [
+      { "unit": "adult", "locationUuid": "eee27565-a3c3-51ec-9b12-5ae45314df3f", "label": "UGDH Adult ICU" },
+      { "unit": "picu", "locationUuid": "f5c7218d-332d-541d-8cab-b682c9f6c248", "label": "UGDH PICU" },
+      { "unit": "nicu", "locationUuid": "812a6824-79a0-5ddc-9903-ac14280d3dbc", "label": "UGDH NICU" }
+    ]
   }
 }
