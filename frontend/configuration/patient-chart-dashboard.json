@@ -216,8 +216,7 @@
           "dashboard#renal",
           "dashboard#optical",
           "dashboard#surgery",
-          "dashboard#mental-health",
-          "dashboard#ccu"
+          "dashboard#mental-health"
         ],
         "order": [
           "dashboard#tb-treatment",
@@ -226,7 +225,7 @@
           "dashboard#optical",
           "dashboard#surgery",
           "dashboard#mental-health",
-          "dashboard#ccu"
+          "ccu-critical-care-dashboard-link"
         ],
         "configure": {
           "dashboard#tb-treatment": {
@@ -307,17 +306,9 @@
               }
             }
           },
-          "dashboard#ccu": {
+          "ccu-critical-care-dashboard-link": {
             "Display conditions": {
               "privileges": ["O3 View Special Clinics CCU Section"]
-            },
-            "title": "ccu",
-            "path": "ccu",
-            "slot": "ccu-dashboard-slot",
-            "Translation overrides": {
-              "en": {
-                "ccu": "CCU"
-              }
             }
           }
         }
