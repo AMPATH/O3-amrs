@@ -4,7 +4,8 @@
       "hourlyObservations": "27552a91-c1af-4e2e-ab60-61acc848bb41",
       "ventilatorChart": "0d845779-7eb5-4ed1-89a7-435e0ab05b2c",
       "fluidBalance": "1c0acba0-f9ce-4666-8f2c-e1c3a9e93078",
-      "admission": "e22e39fd-7db2-45e7-80f1-60fa0d5a4378"
+      "admission": "e22e39fd-7db2-45e7-80f1-60fa0d5a4378",
+      "newbornAdmission": "896f8022-56e8-45a9-bb40-32a3c9b1609f"
     },
     "ccuUnits": [
       {
@@ -25,6 +26,10 @@
     ],
     "admission": {
       "inpatientVisitTypeUuid": "be7c422a-9f7d-4817-95d0-0e4d451ad153"
+    },
+    "neonatalAdmission": {
+      "formUuid": "1070f295-4871-3831-891b-dc6dc64c8d03",
+      "maxAgeDays": 28
     },
     "concepts": {
       "hourly": {
