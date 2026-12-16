@@ -40,6 +40,72 @@
                 ]
               },
               {
+                "tabName": "physiotherapy",
+                "hasFilter": false,
+                "headerTitle": "physiotherapy",
+                "displayText": "physiotherapy",
+                "encounterType": "e6ece6aa-cea4-47b6-801e-94406bdc9048",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "formName": "POC Physiotherapy Clinic Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Physiotherapy Clinic Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "a5a5550b-be98-38f8-bee4-41215dd9ac19"
+                  }
+                ]
+              },
+              {
+                "tabName": "physicalWellnessCheck",
+                "hasFilter": false,
+                "headerTitle": "physicalWellnessCheck",
+                "displayText": "physicalWellnessCheck",
+                "encounterType": "5c27f9b9-b37b-46af-8e1d-fe42fba073a8",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "formName": "POC Physical Wellness Check Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Physical Wellness Check Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "3c1c98df-8789-3de0-be24-2981aa3af189"
+                  }
+                ]
+              },
+              {
                 "tabName": "cardex",
                 "hasFilter": false,
                 "headerTitle": "cardex",
@@ -134,6 +200,8 @@
                 "forms": "Forms",
                 "programManagement": "Program Management",
                 "cardex": "Cardex",
+                "physiotherapy": "Physiotherapy",
+                "physicalWellnessCheck": "Physical Wellness Check",
                 "preAuthorization": "Pre-authorization",
                 "patientRecords": "Patient Records",
                 "reasonForVisitTitle": "Reason for Visit",

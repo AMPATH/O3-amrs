@@ -2,45 +2,38 @@
   "@openmrs/esm-patient-chart-app": {
     "extensionSlots": {
       "inpatient-dashboard-slot": {
-        "add": ["encounter-list"],
+        "add": ["admission-instructions", "encounter-list"],
+        "order": ["admission-instructions", "encounter-list"],
         "configure": {
           "encounter-list": {
+            "fullWidth": true,
             "tabDefinitions": [
               {
-                "tabName": "consultation",
+                "tabName": "preAuthorization",
                 "hasFilter": false,
-                "headerTitle": "consultation",
-                "displayText": "consultation",
-                "encounterType": "81166f83-1ee6-486e-8f56-aca528fc0fc0",
+                "headerTitle": "preAuthorization",
+                "displayText": "preAuthorization",
+                "encounterType": "18b10189-a89f-430d-83e9-14663fef258c",
                 "columns": [
                   {
-                    "id": "encounterDate",
-                    "title": "encounterDateTitle",
-                    "type": "encounterDatetime"
-                  },
-                  {
-                    "id": "provider",
-                    "title": "providerTitle",
-                    "type": "provider"
-                  },
-                  {
-                    "id": "admissionInstructions",
-                    "title": "admissionInstructionsTitle",
-                    "concept": "492965a6-7351-44a4-acb1-62d597f8089c"
-                  },
-                  {
-                    "id": "admitToLocation",
-                    "title": "admitToLocationTitle",
-                    "concept": "b9cd9e47-da43-4a46-8f3c-e30ec9209cc7"
-                  },
-                  {
-                    "id": "admissionWard",
-                    "title": "admissionWardTitle",
-                    "concept": "9edcf4d8-e30e-467d-99c2-b0ae4065ecab"
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "formName": "POC Pre-authorization Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Pre-authorization Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
                   }
                 ],
                 "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "b2fc8cbf-d70f-3113-8ed6-d90601ff73fa" }]
+                "formList": [{ "uuid": "cce578f6-b3e2-3077-91ab-9016cf0f4fa5" }]
               },
               {
                 "tabName": "clinicalAddendum",
@@ -188,33 +181,6 @@
                 "formList": [{ "uuid": "8cb15cf0-bc8b-3f2e-8830-3f134301032f" }]
               },
               {
-                "tabName": "continuationSheet",
-                "hasFilter": false,
-                "headerTitle": "continuationSheet",
-                "displayText": "continuationSheet",
-                "encounterType": "e46ff3c5-0a10-4304-bb04-e1a6ae31053a",
-                "columns": [
-                  {
-                    "id": "actions",
-                    "title": "actionsTitle",
-                    "actionOptions": [
-                      {
-                        "formName": "POC Continuation Form v1.0",
-                        "label": "viewDetails",
-                        "mode": "view"
-                      },
-                      {
-                        "formName": "POC Continuation Form v1.0",
-                        "label": "editForm",
-                        "mode": "edit"
-                      }
-                    ]
-                  }
-                ],
-                "launchOptions": { "displayText": "add" },
-                "formList": [{ "uuid": "4147fa0d-bb6c-3680-a6bc-46fe6f0f04a5" }]
-              },
-              {
                 "tabName": "discharge",
                 "hasFilter": false,
                 "headerTitle": "discharge",
@@ -244,20 +210,16 @@
             ],
             "Translation overrides": {
               "en": {
-                "consultation": "Consultation",
+                "preAuthorization": "Pre-authorization",
                 "clinicalAddendum": "Clinical Addendum",
                 "cadex": "Cardex",
                 "doctorsReviewNotes": "Clinical Review Notes",
                 "counselling": "Counselling Form",
-                "continuationSheet": "Continuation Sheet",
                 "discharge": "Discharge Form",
                 "admissionDateTitle": "Admission Date",
                 "encounterDateTitle": "Encounter Date",
                 "providerTitle": "Provider",
-                "notesTitle": "Notes",
-                "admissionInstructionsTitle": "Admission instructions",
-                "admitToLocationTitle": "Admit to location",
-                "admissionWardTitle": "Admission ward"
+                "notesTitle": "Notes"
               }
             }
           }
