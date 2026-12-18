@@ -97,6 +97,10 @@ services:
       - ADDONS=${ODOO_ADDONS:-sale_management,stock,account,purchase,mrp,odoo_initializer,mrp_product_expiry,product_expiry,ampath_billing,l10n_ke}
       - AMPATH_ETL_CLAIMS_SUBMIT_URL=${AMPATH_ETL_CLAIMS_SUBMIT_URL:-}
       - AMPATH_ETL_CLAIMS_API_KEY=${AMPATH_ETL_CLAIMS_API_KEY:-}
+      - AMPATH_NLMIS_BASE_URL=${AMPATH_NLMIS_BASE_URL:-}
+      - AMPATH_NLMIS_TOKEN=${AMPATH_NLMIS_TOKEN:-}
+      - AMPATH_NLMIS_SOURCE_APPLICATION=${AMPATH_NLMIS_SOURCE_APPLICATION:-AMRS}
+      - AMPATH_NLMIS_CALLBACK_TOKEN=${AMPATH_NLMIS_CALLBACK_TOKEN:-}
       - INITIALIZER_DATA_FILES_PATH=/mnt/odoo_config
       - INITIALIZER_CONFIG_FILE_PATH=/mnt/odoo_config/initializer_config.json
     image: ${ODOO_IMAGE:-ghcr.io/ampath/o3-amrs-odoo:latest}
@@ -195,8 +199,8 @@ services:
       - HIE_PRODUCT_CATALOGUE_DISPENSING_UNITS_CONCEPT_SET_UUID=${HIE_PRODUCT_CATALOGUE_DISPENSING_UNITS_CONCEPT_SET_UUID:-0c9a8c3e-3220-553d-8111-9cbe021aafc7}
       - WEIGHT_CONCEPT_UUID=${WEIGHT_CONCEPT_UUID:-a8a660ca-1350-11df-a1f1-0026b9348838}
       - HEIGHT_CONCEPT_UUID=${HEIGHT_CONCEPT_UUID:-a8a6619c-1350-11df-a1f1-0026b9348838}
-      - EIP_WATCHED_TABLES=${EIP_WATCHED_TABLES:-medication_dispense}
-      - DB_EVENT_DESTINATIONS_ODOO=${DB_EVENT_DESTINATIONS_ODOO:-direct:medication-dispense-to-stock}
+      - EIP_WATCHED_TABLES=${EIP_WATCHED_TABLES:-medication_dispense,commodity_dispense}
+      - DB_EVENT_DESTINATIONS_ODOO=${DB_EVENT_DESTINATIONS_ODOO:-direct:medication-dispense-to-stock,direct:commodity-dispense-to-stock}
       - CREATE_CUSTOMER_IF_NOT_EXIST=${CREATE_CUSTOMER_IF_NOT_EXIST:-false}
       - ODOO_CUSTOMER_EXTERNAL_ID=${ODOO_CUSTOMER_EXTERNAL_ID:-comment}
       - ODOO_CUSTOMER_ID_FIELD=${ODOO_CUSTOMER_ID_FIELD:-x_external_identifier}

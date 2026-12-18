@@ -1,0 +1,85 @@
+section,id,code,displayName,valueType
+A. Child Immunisation,O3qECFGrzeF,,MOH710 BCG doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,iX5pEjcJowF,,MOH710 OPV Birth doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,t3QKFZbCf2B,,MOH710 OPV1 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,OLlWZUfLtsR,,MOH710 OPV2 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,c2Gm5hW3I4i,,MOH710 OPV3 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,gw4Zog5qvBy,,MOH710 IPV 1 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,ku80YRejJPg,,MOH710 DPT/Hep+HiB1 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,K1Zzhafeukq,,MOH710 DPT/Hep+HiB2 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,OyddF1qflzP,,MOH710 DPT/Hep+HiB3 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,L2dPeH9VkBc,,MOH710 Pneumococal 1 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,xiaJWeXNYif,,MOH710 Pneumococal 2 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,h1GlCYbIQvU,,MOH710 Pneumococal 3 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,KLmFbdqADgn,,MOH710 Rotavirus 1 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,ZbGbUEnRxs1,,MOH710 Rotavirus 2 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,MAGmTkOIZus,,"MOH710 Vitamin A at 6 - 11 months(100,000 IU)",INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,PJCUSyQ6Ahv,,MOH710 Yellow fever doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,sRbqc5gBQhI,,MOH710 Measles-Rubella 1 doses Administered,INTEGER_ZERO_OR_POSITIVE
+A. Child Immunisation,tBPGQFhWB7M,,MOH710 Fully Immunized Children(FIC) under 1 year,INTEGER_ZERO_OR_POSITIVE
+B. Vitamin A and Measles Rubella,Oaysbgtl1gF,,"Vitamin A at 1years (200,000IU)",INTEGER_ZERO_OR_POSITIVE
+B. Vitamin A and Measles Rubella,UTXjB4dxdrp,,"MOH710 Vitamin A at 12 to 59 months (200,000 IU)",INTEGER_ZERO_OR_POSITIVE
+B. Vitamin A and Measles Rubella,Jw3alL29ZEi,,MOH710 Measles-Rubella 2 Dose Adm (at 1 1/2 - 2 years),INTEGER_ZERO_OR_POSITIVE
+B. Vitamin A and Measles Rubella,ivRgbmpCYTx,,MOH710 Measles-Rubella 2 Dose Administered >2 yrs,INTEGER_ZERO_OR_POSITIVE
+C. Tetanus Toxoid,au9lav766rM,,MOH710 Tetanus Toxoid for Pregnant women,INTEGER_ZERO_OR_POSITIVE
+C. Tetanus Toxoid,xekgM3Fco9T,,MOH 710 Rev 2020_Tetanus Toxoid for Trauma,INTEGER_ZERO_OR_POSITIVE
+D. Adverse Events,BA3EhIkL42A,,MOH710 Adverse Events Following Immunization(AEFI),INTEGER_ZERO_OR_POSITIVE
+E. HPV,xmwpcsYb2vk,,MOH710 HPV Vaccine Dose1(10-14 years),INTEGER_ZERO_OR_POSITIVE
+E. HPV,NPZXXjBOSil,,MOH710 HPV Vaccine Dose 2 (At least 6 months after HPV dose 1),INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,d8MsenqQaMv,,MOH710 BCG doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,mRVVnw1KKSL,,MOH710 BCG doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,iIlheePZjCc,,MOH710 BCG doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,kuxcnLoB85c,,MOH710 OPV doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,BhPzqSAoc9Y,,MOH710 OPV doses received with the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,g2ZhqF3DKMx,,MOH710 OPV doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,MJQFsY7Dp8G,,MOH710 IPV doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,KUNmx9W9U2D,,MOH710 IPV doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,IFQwJq7fgld,,MOH710 IPV doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,s5PaJNvYa6i,,MOH710 DPT+HIB+HEP B doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,byrpD40AkQG,,MOH710 DPT+HIB+HEP B doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,BkGKNzv3Vn6,,MOH710 DPT+HIB+HEP B doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,BQeaCpVaUYB,,MOH710 Pneumococal doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,XkemTADiLv4,,MOH710 Pneumococal doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,VRD05emEwOF,,MOH710 Pneumococal doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,K03lJM8oTmo,,MOH710 Rotavirus doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,LH3k9HY4JwN,,MOH710 Rota virus doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,ZlK7QRicOsQ,,MOH710 Rotavirus doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,AMVejJGpKI9,,MOH710 Measles doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,smag5V5gz0s,,MOH710 Measles doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,Gk6WlfVitbC,,MOH710 Measles doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,qEWi8LlojkO,,MOH710 Yellow Fever doses in stock at the beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,Rk1XnSRNZdC,,MOH710 Yellow Fever doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,fN2IogSWRPi,,MOH710 Yellow Fever doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,HIfJ6JvWQmQ,,MOH710 Tetanus Toxiod doses in stock at beginning of the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,siS80Yt4ul4,,MOH710 Tetanus Toxiod doses received within the Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,odmSZSezPsY,,MOH710 Tetanus Toxiod doses remaining at the end Month,INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,OKXUzudHulV,,"MOH710 Vitamin A 100,000 IU caps in stock the beginning of the Month",INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,IWndZVZ3KqT,,"MOH710 Vitamin A 100,000 IU caps received within the Month",INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,vOaRpiWvl2K,,"MOH710 Vitamin A 100,000 IU caps remaining at the end Month",INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,whXQzFlRT37,,"MOH710 Vitamin A 200,000 IU caps in stock the beginning of the Month",INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,BBD2ipNt4Ro,,"MOH710 Vitamin A 200,000 IU caps received within the Month",INTEGER_ZERO_OR_POSITIVE
+Section B Logistics Dose Balance,oACe0uiAmnT,,"MOH710 Vitamin A 200,000 IU caps remaining at the end Month",INTEGER_ZERO_OR_POSITIVE
+Section B: HPV Logistics Dose Balance,ywAhdZinBcG,,MOH710 HPV Doses in stock at the beginning of the month,NUMBER
+Section B: HPV Logistics Dose Balance,ZA8Su7qB6Ae,,MOH710 HPV Dose received within the month,NUMBER
+Section B: HPV Logistics Dose Balance,LahjLjLEyN7,,MOH710 HPV Doses remaining at the end of the month,NUMBER
+,JhY99wyfMCM,,"MOH710 Vitamin A (200,000 IU) Issued",INTEGER_ZERO_OR_POSITIVE
+,Vdip0KyoL9f,,"MOH710 Vitamin A 50,000 IU caps in stock the beginning of the Month",INTEGER_ZERO_OR_POSITIVE
+,spjzPM5MiXs,,"MOH710 Vitamin A - Lactating Mothers (200,000IU)",INTEGER_ZERO_OR_POSITIVE
+,OiUww9snm1i,,MOH710 HPV No. of girls vaccinated during the month,NUMBER
+,VO0SGTFSpSW,,MOH710 HPV Total doses stocked in the month (A+B),NUMBER
+,WE6UkgIIgze,,"MOH710 Vitamin A (100,000 IU) Issued",INTEGER_ZERO_OR_POSITIVE
+,usvyHT7z5w4,,MOH710 Fully Immunized Child(FIC) above 2 years,INTEGER_ZERO_OR_POSITIVE
+,lxEQY7XM7Oy,,"MOH710 Vitamin A Supplemental Above1 Year(200,000IU)",INTEGER_ZERO_OR_POSITIVE
+,cPeaV6caNqJ,,"MOH710 Vitamin A 2 years to 5 years(200,000 IU)",INTEGER_ZERO_OR_POSITIVE
+,foFxGKa8Gbw,,MOH710 HPV Doses used in the month [C-D],NUMBER
+,uxYaacfgY22,,MOH710 Date when report was received from facility,DATE
+,q5vvAyTR1iH,,"MOH710 Vitamin A 50,000 IU caps remaining at the end Month",INTEGER_ZERO_OR_POSITIVE
+,vfyid8wVnVz,,"MOH710 Vitamin A Supplemental Lactating Mothers (200,000IU)",INTEGER_ZERO_OR_POSITIVE
+,KXifjlklHaU,,"MOH710 Vitamin A Supplemental under 1 Year(100,000IU)",INTEGER_ZERO_OR_POSITIVE
+,QvQzYi8ik43,,"MOH710 Vitamin A at 11/2yrs (200,000 IU)",INTEGER_ZERO_OR_POSITIVE
+,GeMaPSv4WnN,,MOH710 HPV Doses wasted in the month[E-F],NUMBER
+,xjqLUWBo8i2,,MOH710 Fully Immunized Child(FIC)above 2 years,INTEGER_ZERO_OR_POSITIVE
+,zxBXktocimn,,MOH710 Squint/White Eye reflection Under 1 year,INTEGER_ZERO_OR_POSITIVE
+,SQx5Mpo9Idi,,MOH710 Measles 2 Dose Administered,INTEGER_ZERO_OR_POSITIVE
+,jDxknS7Eu0Q,,"MOH710 Vitamin A at 1 1/2 year(200,000 IU)",INTEGER_ZERO_OR_POSITIVE
+,Axm0HAh8Jwg,,"MOH710 Vitamin A 50,000 IU caps received within the Month",INTEGER_ZERO_OR_POSITIVE

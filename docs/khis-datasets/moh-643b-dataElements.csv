@@ -1,0 +1,48 @@
+section,id,code,displayName,valueType
+Rapid Test Kits ( Indicate the name of the kit)															,YOEPZvsPFPY,,MOH 643B_Rev 2023_Rapid HIV 1+2 Test 1,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,NGzQCnV1mAG,,MOH 643B_Rev 2023_Rapid HIV 1+2 Test 2,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,gSdD0f5RQuw,,MOH 643B_Rev 2023_Rapid HIV 1+2 Test 3,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,gopZzm5wXbm,,MOH 643B_Rev 2023_HIV /Syphilis dual-kit,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,CV6JI6YYxz6,,MOH 643B_Rev 2023_HIV self test kit- oral,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,kArCsw9D6oR,,MOH 643B_Rev 2023_HIV self test kit- Blood based,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,jIU8QnnExXQ,,MOH 643B_Rev 2023_HIV Recency Testing,INTEGER_ZERO_OR_POSITIVE
+Rapid Test Kits ( Indicate the name of the kit)															,HOqXTEZHPQV,,MOH 643B_Rev 2023_Rapid HBV screening test,INTEGER_ZERO_OR_POSITIVE
+CD4  TESTs (indicate the name of the kit/platform)													,synD6Gd8VBP,,MOH 643B_Rev 2023_Partec CD3/CD4 test,INTEGER_ZERO_OR_POSITIVE
+CD4  TESTs (indicate the name of the kit/platform)													,gqT3Tr0wF3D,,MOH 643B_Rev 2023_PIMA test,INTEGER_ZERO_OR_POSITIVE
+CD4  TESTs (indicate the name of the kit/platform)													,Gblq3m8YPF5,,MOH 643B_Rev 2023_CD4 RDT test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID testing(indicate the name of the kit/platform)													,fKIbakM8H8d,,MOH 643B_Rev 2023_KIT COBAS 6800/8800 HIV-1 Qualitative 192T CE-IVD test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID testing(indicate the name of the kit/platform)													,U62SqZ3K6qM,,MOH 643B_Rev 2023_KIT COBAS 6800/8800 HIV-1 Quantative 192T CE-IVD test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID testing(indicate the name of the kit/platform)													,DhM36JiSGtU,,"MOH 643B_Rev 2023_Aptima Hiv-1 Quant Dx Assay Ce Ivd,100 
+[Prd-03000]W/Panther Run Kit [Prd-03455],1Kit test",INTEGER_ZERO_OR_POSITIVE
+Viral load and EID testing(indicate the name of the kit/platform)													,GnXvek1yMpB,,MOH 643B_Rev 2023_ABBOTT Alinity RealTime HIV-1 Amplfication kit test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,MN2o9idZbSq,,MOH 643B_Rev 2023_GeneXpert Quantitative test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,arJ5DedusdF,,MOH 643B_Rev 2023_Mpima Quantitative test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,Jn4zPb5Qqs5,,MOH 643B_Rev 2023_GeneXpert Qualitative test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,tJlCU8iqORJ,,MOH 643B_Rev 2023_Mpima Qualitative test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,Q47JLjjmoyh,,MOH 643B_Rev 2023_HBV Quantitative test,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,eTEGUNOJeFJ,,MOH 643B_Rev 2023_DBS Bundles pcs,INTEGER_ZERO_OR_POSITIVE
+Viral load and EID Point of Care(PoC)indicate the name of the catridge													,VUWQsiqJkBe,,MOH 643B_Rev 2023_PPT pcs,INTEGER_ZERO_OR_POSITIVE
+Other  HIV Related Tests													,mWKhMPZ6gDo,,MOH 643B_Rev 2023_HPV test,INTEGER_ZERO_OR_POSITIVE
+Other  HIV Related Tests													,lVX8yRnXx0p,,MOH 643B_Rev 2023_CrAg test,INTEGER_ZERO_OR_POSITIVE
+Other  HIV Related Tests													,kjXXKefy8jo,,MOH 643B_Rev 2023_DRT test,INTEGER_ZERO_OR_POSITIVE
+Other  HIV Related Tests													,NgLX7r6wjie,,MOH 643B_Rev 2023_LF TB LAM test,INTEGER_ZERO_OR_POSITIVE
+Haematology													,dRztM2M6RvI,,MOH 643B_Rev 2023_Full haemogram test,INTEGER_ZERO_OR_POSITIVE
+Haematology													,x0XgSYFSNKG,,MOH 643B_Rev 2023_Haemoglobin test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,IttxJJkoH0q,,MOH 643B_Rev 2023_Albumin test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,pnV0ZHeseHV,,MOH 643B_Rev 2023_Alkaline phosphatase test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,sHWJsWEXpwb,,MOH 643B_Rev 2023_ALT (SGPT) test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,zAzu52Yb7XS,,MOH 643B_Rev 2023_AST (SGOT) test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,FgwHRM2ZAoV,,MOH 643B_Rev 2023_Creatinine test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,UthKxFjZsX7,,MOH 643B_Rev 2023_Potassium test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,kaXBdnjEfod,,MOH 643B_Rev 2023_Sodium test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,pjrtC6DSN4L,,MOH 643B_Rev 2023_Chloride test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,sqfnbYehUAr,,MOH 643B_Rev 2023_Gamma GT test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,lsuI5MouVJE,,MOH 643B_Rev 2023_Glucose test strips,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,ZsxGoUDcLcv,,MOH 643B_Rev 2023_HDL Cholesterol test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,zfJxPJzTrAU,,MOH 643B_Rev 2023_Pregnancy test strips,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,ex1iV4NA3AK,,MOH 643B_Rev 2023_Serum Amylase test kit,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,QQaiaPiUcM3,,MOH 643B_Rev 2023_Serum protein kit test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,T3jkyZffxXM,,MOH 643B_Rev 2023_Total Cholesterol test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,WjgE7BY4op9,,MOH 643B_Rev 2023_Triglycerides test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,u75UmdIBNrM,,MOH 643B_Rev 2023_Bilirubin test,INTEGER_ZERO_OR_POSITIVE
+Biochemistry													,BJeuQpwxauB,,MOH 643B_Rev 2023_Urea test,INTEGER_ZERO_OR_POSITIVE

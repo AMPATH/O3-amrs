@@ -2,6 +2,9 @@
 FROM nginx:1.25-alpine
 
 ENV FRAME_ANCESTORS ""
+# Defaults keep nginx bootable when Odoo is not on the compose network (proxy returns 502 until set).
+ENV ODOO_HOST=127.0.0.1
+ENV ODOO_PORT=8069
 
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY default.conf.template /etc/nginx/conf-templates/

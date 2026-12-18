@@ -1,0 +1,685 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "iGa7exujrpJ",
+  "displayName": "TB_FCDRR Revision 2017              ",
+  "name": "TB_FCDRR Revision 2017              ",
+  "periodType": "Monthly",
+  "version": 303,
+  "sectionCount": 0,
+  "dataElementCount": 84,
+  "sections": [],
+  "dataElements": [
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "FoWAp7gEibO",
+      "displayName": "TB_FCDRR Revision 2017 Levofloxacin 250mg  Tablets",
+      "code": "TB_FCDRR2017ELE23",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "WFCn1iUUcIC",
+      "displayName": "TB_FCDRR Revision 2021 Azithromycin 500mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "UF6DA90Cfvo",
+      "displayName": "Facility_TB_2022 2RHZE/4RH",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ZIDG9tCleKX",
+      "displayName": "TB_FCDRR Revision 2017 Moxifloxacin 400mg Tablets",
+      "code": "TB_FCDRR2017ELE25",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Rp647ZSkkff",
+      "displayName": "TB_FCDRR Revision 2021 Methyl -prednisolone 5mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "mFBgryfADaG",
+      "displayName": "Facility_TB_2022 RHZ Tablets",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "qqTaOHPl8MN",
+      "displayName": "TB_FCDRR Revision 2017 Prothionamide 250mg  Tablets",
+      "code": "TB_FCDRR2017ELE26",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "leD1F35SGYm",
+      "displayName": "TB_FCDRR Revision 2017 Ethambutol 100 mg  Tablets",
+      "code": "TB_FCDRR2017ELE6",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Ak39JAb6v08",
+      "displayName": "TB_FCDRR Revision 2017 Rifapentine + Isoniazid 300/300mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "auseBeoUhTY",
+      "displayName": "TB_FCDRR Revision 2017 R/H 150/75 mg  Tablets",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "EG8iaqKX2eq",
+      "displayName": "TB_FCDRR Revision 2017 Ethambutol 400 mg  Tablets",
+      "code": "TB_FCDRR2017ELE5",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "XDfVSKTx8fb",
+      "displayName": "TB_FCDRR Revision 2021 Gloves",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ycKXmDGOcVQ",
+      "displayName": "TB_FCDRR Revision 2021 Budesonide+Formoterol 100mcg+6mcg metered dose Inhaler ",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "XUq7mFujyzS",
+      "displayName": "TB_FCDRR Revision 2017 Capreomycin 1gm vial Vial",
+      "code": "TB_FCDRR2017ELE20",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ATZnUs2RmVd",
+      "displayName": "TB_FCDRR Revision 2017 Kanamycin 1gm vial Vial",
+      "code": "TB_FCDRR2017ELE21",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "foBquRqvLR5",
+      "displayName": "TB_FCDRR Revision 2017 Isoniazid 300 mg Tablets",
+      "code": "TB_FCDRR2017ELE10",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "LsESMSgHcBJ",
+      "displayName": "TB_FCDRR Revision 2021 Dexamethazone 6mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "yA2Ac8By0zO",
+      "displayName": "Facility_TB_2022_PTLD",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "JjRwLmhZHbH",
+      "displayName": "TB_FCDRR Revision 2017 Para-aminosalicylic acid 4mg Sachets",
+      "code": "TB_FCDRR2017ELE27",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "eDaqTtzslrs",
+      "displayName": "TB_FCDRR Revision 2021 Molnupiravir 200mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "MgQ2Bq8EEAq",
+      "displayName": "TB_FCDRR Revision 2017 MB Adult Blister  Packs",
+      "code": "TB_FCDRR2017ELE16",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wXP4iP9414P",
+      "displayName": "TB_FCDRR Revision 2017 Prednisolone 5mg Tablets",
+      "code": "TB_FCDRR2017ELE36",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "tqvroR4eECO",
+      "displayName": "TB_FCDRR Revision 2021 Enoxaparin 40mg Injection",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Xwat5Cw8bo0",
+      "displayName": "TB_FCDRR Revision 2017 R/H/Z 75/50/150 mg  Tablets",
+      "code": "TB_FCDRR2017ELE3",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "RsgBr5i55fn",
+      "displayName": "TB_FCDRR Revision 2017 Haloperidol Tablets",
+      "code": "TB_FCDRR2017ELE39",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "HTuHNalzCDg",
+      "displayName": "Facility_TB_2022 RH Tablets",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "BfXSH6Bcgd8",
+      "displayName": "TB_FCDRR Revision 2017 Rifapentine 150mg tabs",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hGzJIJhxjZy",
+      "displayName": "TB_FCDRR Revision 2021 Redemsavir 100mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "DNnJnuCr44Y",
+      "displayName": "TB_FCDRR Revision 2017 Rifampicin 150mg Tablets",
+      "code": "TB_FCDRR2017ELE9",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "O678A5xBK4B",
+      "displayName": "Facility_TB_2022_COPD",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "a1vCpDMbtCE",
+      "displayName": "Facility_TB_2022_6Lfx",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "t5DU9lxKgcW",
+      "displayName": "TB_FCDRR Revision 2021 Hydrocortisone 20mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "k1mVrXUuOnL",
+      "displayName": "TB_FCDRR Revision 2017 FBF(Fortified Blended Foods) Satchets",
+      "code": "TB_FCDRR2017ELE33",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "LCMqEt8BpSG",
+      "displayName": "Facility_TB_2022 MB",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "M9ExhULkaGz",
+      "displayName": "TB_FCDRR Revision 2021 Nirmatrevir/Ritonavir 150mg/100mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "QJlRUKyVf4w",
+      "displayName": "Facility_TB_2022 2RHZ/4RH",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "NipM6g45bWB",
+      "displayName": "Facility_TB_2022 PB",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "jlOADslbCdY",
+      "displayName": "TB_FCDRR Revision 2021 Formoterol fumarate tubohaler",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "zstDvWVPooz",
+      "displayName": "TB_FCDRR Revision 2017 PB Child Blister Packs Packs",
+      "code": "TB_FCDRR2017ELE19",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "nADIXnQjn5X",
+      "displayName": "TB_FCDRR Revision 2017 Carbamezebine 200mg Tablets",
+      "code": "TB_FCDRR2017ELE35",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "S64D56OjB9w",
+      "displayName": "TB_FCDRR Revision 2017 Bedaquiline 100mg Tablets",
+      "code": "TB_FCDRR2017ELE28",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "txAzEoC1TDB",
+      "displayName": "TB_FCDRR Revision 2017 RUTF(Ready to Use Therapeutic Feed) Satchets",
+      "code": "TB_FCDRR2017ELE32",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "vMCjABIZKVx",
+      "displayName": "Facility_TB_2022 Spirometer Air filter",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "L1My0KTxKBk",
+      "displayName": "TB_FCDRR Revision 2017 Linezolid 600mg Tablets",
+      "code": "TB_FCDRR2017ELE30",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "XWIm2t6lglg",
+      "displayName": "TB_FCDRR Revision 2017 Omeprazole 20mg Tablets",
+      "code": "TB_FCDRR2017ELE34",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "WoHyCSyeiPI",
+      "displayName": "TB_FCDRR Revision 2017 R/H/Z/E 150/75/400/275 mg  Tablets",
+      "code": "TB_FCDRR2017ELE2",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "kSNOVxvgspz",
+      "displayName": "Facility_TB_2022 RHZE Tablets",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "FdzG6oQZ2yh",
+      "displayName": "TB_FCDRR Revision 2017 Isoniazid 100mg/5ml Bottle",
+      "code": "TB_FCDRR2017ELE13",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "y1HyMW5R8Z7",
+      "displayName": "Facility_TB_2022 Peak flow mouthpiece ",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Y7gPHtYCDr3",
+      "displayName": "TB_FCDRR Revision 2021 Beclomethasone inhaler",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "SDdm1ePFws5",
+      "displayName": "TB_FCDRR Revision 2017 Isoniazid 100 mg Tablets",
+      "code": "TB_FCDRR2017ELE11",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wzdknuko9QA",
+      "displayName": "TB_FCDRR Revision 2021 Montelukast 5mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "MIz4Q5gyJfb",
+      "displayName": "TB_FCDRR Revision 2017 Molnupiravir 200mg ",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wMqBG6RUQlh",
+      "displayName": "TB_FCDRR Revision 2017 Cycloserine 250mg  Tablets",
+      "code": "TB_FCDRR2017ELE22",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "tCc5Bh2goul",
+      "displayName": "TB_FCDRR Revision 2021 Budesonide + Formoterol 200mcg+6mcg metered dose Inhaler ",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "IBcqtCtwUCZ",
+      "displayName": "TB_FCDRR Revision 2021 Casirivimab + Imdevimab",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "A1DN14u4kTH",
+      "displayName": "Facility_TB_2022 Spirometer mouthpiece",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "bpUp4QMn3Iu",
+      "displayName": "TB_FCDRR Revision 2017 Pyridoxine 25mg Tablets",
+      "code": "TB_FCDRR2017ELE14",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "zm2U9nJQ2x2",
+      "displayName": "TB_FCDRR Revision 2017 Levofloxacin 500mg  Tablets",
+      "code": "TB_FCDRR2017ELE24",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Zvq6hyfQSzm",
+      "displayName": "TB_FCDRR Revision 2021 Ipratropium bromide inhaler",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "iI3oxVgjWGS",
+      "displayName": "TB_FCDRR Revision 2017 Pyridoxine 50mg Tablets",
+      "code": "TB_FCDRR2017ELE15",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hjOhf3wSMtZ",
+      "displayName": "Facility_TB_2022 6H",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "wcJ0H0yL0Rr",
+      "displayName": "TB_FCDRR Revision 2017 Delaminid 50mg Tablets",
+      "code": "TB_FCDRR2017ELE31",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "LesUo7MgVLR",
+      "displayName": "Facility_TB_2022 3HP",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "TKDMm5FgSRr",
+      "displayName": "TB_FCDRR Revision 2021 Hydroxyquinolone (HCQ) 600mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rEATKgNCxVW",
+      "displayName": "TB_FCDRR Revision 2017 Fluoxetine 20mg Capsule",
+      "code": "TB_FCDRR2017ELE37",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "uJxT82ybnOf",
+      "displayName": "TB_FCDRR Revision 2021 Salbutamol inhaler",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gAq62iuXlyH",
+      "displayName": "TB_FCDRR Revision 2021 Masks KN95",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "gyDc2CtG70j",
+      "displayName": "TB_FCDRR Revision 2017 Valproic Acid Tablets",
+      "code": "TB_FCDRR2017ELE38",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "iPgIJNN8V5F",
+      "displayName": "TB_FCDRR Revision 2021 Sanitizers 0.5 Ltr",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "AWKfdnXz4LC",
+      "displayName": "TB_FCDRR Revision 2017 Clofazemine 100mg Capsules",
+      "code": "TB_FCDRR2017ELE40",
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "yv1hvHcKgrH",
+      "displayName": "TB_FCDRR Revision 2017 Clofazimine 100mg Capsules",
+      "code": "TB_FCDRR2017ELE29",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VfvEWB7ukWJ",
+      "displayName": "TB_FCDRR Revision 2017 R/H 75/50 mg  Tablets",
+      "code": "TB_FCDRR2017ELE4",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "OhBNKe1NTeq",
+      "displayName": "TB_FCDRR Revision 2017 Isoniazid syrup 50mg/5ml  Bottle",
+      "code": "TB_FCDRR2017ELE12",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "L4jPNf5l1tv",
+      "displayName": "TB_FCDRR Revision 2021 Acyclovir 400mg",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "kiSFcMKPA8R",
+      "displayName": "TB_FCDRR Revision 2017 TB Patient Packs  Packs",
+      "code": "TB_FCDRR2017ELE1",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "txsbnLN5R6C",
+      "displayName": "Facility_TB_2022 3HR",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YkHt7Ify8m0",
+      "displayName": "Facility_TB_2022_Ashtma",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "i8PkCUh5Fik",
+      "displayName": "TB_FCDRR Revision 2017 MB Child Blister Packs Packs",
+      "code": "TB_FCDRR2017ELE17",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "TFoxzxJVEun",
+      "displayName": "TB_FCDRR Revision 2021 Tocilizumab 20mg/ml",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VOOsfe4pPxC",
+      "displayName": "TB_FCDRR Revision 2017 Rifampicin 300mg Tablets",
+      "code": "TB_FCDRR2017ELE8",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "NuM1I0MnmoP",
+      "displayName": "TB_FCDRR Revision 2017 PB Adult Blister Packs Packs",
+      "code": "TB_FCDRR2017ELE18",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "j6EB9U0HB4P",
+      "displayName": "TB_FCDRR Revision 2017 Pyrazinamide 500mg Tablets",
+      "code": "TB_FCDRR2017ELE7",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "mHP7rUjFTTY",
+      "displayName": "TB_FCDRR Revision 2021 Amoxiclavulin 1gm",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    }
+  ]
+}

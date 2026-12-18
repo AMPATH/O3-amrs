@@ -19,7 +19,7 @@
         <field name="name">ampath.department.issue.form</field>
         <field name="model">ampath.department.issue</field>
         <field name="arch" type="xml">
-            <form string="Department issue">
+            <form string="Internal Issues">
                 <header>
                     <button name="action_validate" type="object" string="Validate"
                             class="btn-primary" invisible="state != 'draft'"/>
@@ -68,11 +68,11 @@
     </record>
 
     <record id="action_ampath_department_issue" model="ir.actions.act_window">
-        <field name="name">Department Issues</field>
+        <field name="name">Internal Issues</field>
         <field name="res_model">ampath.department.issue</field>
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">Issue stock to a department (S11).</p>
+            <p class="o_view_nocontent_smiling_face">Issue stock to an SDP / department (S11).</p>
             <p>Validated issues deduct pharmacy stock and count as MOH 647 Quantity Issued (C).</p>
         </field>
     </record>
@@ -97,7 +97,7 @@
         <field name="name">ampath.facility.exchange.form</field>
         <field name="model">ampath.facility.exchange</field>
         <field name="arch" type="xml">
-            <form string="External transfer">
+            <form string="Facility adjustment">
                 <header>
                     <button name="action_validate" type="object" string="Validate"
                             class="btn-primary" invisible="state != 'draft'"/>
@@ -141,7 +141,7 @@
     </record>
 
     <record id="action_ampath_facility_exchange_receipt" model="ir.actions.act_window">
-        <field name="name">External Receipts</field>
+        <field name="name">Positive adjustments</field>
         <field name="res_model">ampath.facility.exchange</field>
         <field name="view_mode">tree,form</field>
         <field name="domain">[('exchange_type', '=', 'receipt')]</field>
@@ -153,7 +153,7 @@
     </record>
 
     <record id="action_ampath_facility_exchange_issue" model="ir.actions.act_window">
-        <field name="name">External Issues</field>
+        <field name="name">Negative adjustments</field>
         <field name="res_model">ampath.facility.exchange</field>
         <field name="view_mode">tree,form</field>
         <field name="domain">[('exchange_type', '=', 'issue')]</field>
@@ -197,36 +197,41 @@
         <field name="view_mode">tree</field>
     </record>
 
+    <!-- Parent kept inactive; vouchers live under Operations → Adjustments (Group 4 rename). -->
     <menuitem id="menu_ampath_stock_vouchers"
-              name="Stock vouchers"
+              name="Adjustments"
               parent="stock.menu_stock_root"
               sequence="85"
-              groups="stock.group_stock_user"/>
+              groups="stock.group_stock_user"
+              active="False"/>
     <menuitem id="menu_ampath_department_issue"
-              name="Department Issues"
-              parent="menu_ampath_stock_vouchers"
+              name="Internal Issues"
+              parent="stock.menu_stock_adjustments"
               action="action_ampath_department_issue"
-              sequence="10"/>
+              sequence="15"/>
     <menuitem id="menu_ampath_facility_exchange_receipt"
-              name="External Receipts"
-              parent="menu_ampath_stock_vouchers"
+              name="Positive adjustments"
+              parent="stock.menu_stock_adjustments"
               action="action_ampath_facility_exchange_receipt"
               sequence="20"/>
     <menuitem id="menu_ampath_facility_exchange_issue"
-              name="External Issues"
-              parent="menu_ampath_stock_vouchers"
+              name="Negative adjustments"
+              parent="stock.menu_stock_adjustments"
               action="action_ampath_facility_exchange_issue"
               sequence="30"/>
+    <!-- Config lists removed from Inventory menu per Group 4; actions remain for XML/data. -->
     <menuitem id="menu_ampath_issue_department"
               name="Issue Departments"
-              parent="menu_ampath_stock_vouchers"
+              parent="stock.menu_stock_config_settings"
               action="action_ampath_issue_department"
-              sequence="40"
-              groups="stock.group_stock_manager"/>
+              sequence="90"
+              groups="stock.group_stock_manager"
+              active="False"/>
     <menuitem id="menu_ampath_external_facility"
               name="Other Facilities"
-              parent="menu_ampath_stock_vouchers"
+              parent="stock.menu_stock_config_settings"
               action="action_ampath_external_facility"
-              sequence="50"
-              groups="stock.group_stock_manager"/>
+              sequence="91"
+              groups="stock.group_stock_manager"
+              active="False"/>
 </odoo>

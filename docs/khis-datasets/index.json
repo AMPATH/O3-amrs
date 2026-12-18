@@ -1,0 +1,77 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "exportedAt": "2026-11-19T06:33:59Z",
+  "note": "Canonical KHIS Aggregate dataSet snapshots for Group 4 Phase 1. Credentials are not stored in this directory.",
+  "datasets": [
+    {
+      "slug": "moh-710",
+      "dataSetId": "WtgleFiaJqO",
+      "displayName": "MOH 710 Vaccines and Immunisation",
+      "periodType": "Monthly",
+      "sectionCount": 7,
+      "dataElementCount": 84,
+      "json": "moh-710.json",
+      "csv": "moh-710-dataElements.csv"
+    },
+    {
+      "slug": "moh-743-rev-2026",
+      "dataSetId": "pUEyYJjnHTo",
+      "displayName": "MOH 743 Malaria Commodities Form Rev 2026",
+      "periodType": "Monthly",
+      "sectionCount": 0,
+      "dataElementCount": 62,
+      "json": "moh-743-rev-2026.json",
+      "csv": "moh-743-rev-2026-dataElements.csv"
+    },
+    {
+      "slug": "moh-747a",
+      "dataSetId": "g3RQRuh8ikd",
+      "displayName": "MOH 747A_Facility Contraceptives Consumption Report and Request Form Revision 2023",
+      "periodType": "Monthly",
+      "sectionCount": 0,
+      "dataElementCount": 42,
+      "json": "moh-747a.json",
+      "csv": "moh-747a-dataElements.csv"
+    },
+    {
+      "slug": "moh-730b",
+      "dataSetId": "UDZ4RKvvYRt",
+      "displayName": "MoH 730B Facility - CDRR Revision 2023",
+      "periodType": "Monthly",
+      "sectionCount": 0,
+      "dataElementCount": 78,
+      "json": "moh-730b.json",
+      "csv": "moh-730b-dataElements.csv"
+    },
+    {
+      "slug": "moh-734",
+      "dataSetId": "OmiPalU4t06",
+      "displayName": "MOH 734 Integrated Facility Consumption Data Report And Request For Nutrition Commodities Revised 2023",
+      "periodType": "Monthly",
+      "sectionCount": 0,
+      "dataElementCount": 50,
+      "json": "moh-734.json",
+      "csv": "moh-734-dataElements.csv"
+    },
+    {
+      "slug": "moh-643b",
+      "dataSetId": "NQNojl5zVko",
+      "displayName": "MOH 643B FCDRR Revision 2023",
+      "periodType": "Monthly",
+      "sectionCount": 7,
+      "dataElementCount": 46,
+      "json": "moh-643b.json",
+      "csv": "moh-643b-dataElements.csv"
+    },
+    {
+      "slug": "tb-fcdrr",
+      "dataSetId": "iGa7exujrpJ",
+      "displayName": "TB_FCDRR Revision 2017              ",
+      "periodType": "Monthly",
+      "sectionCount": 0,
+      "dataElementCount": 84,
+      "json": "tb-fcdrr.json",
+      "csv": "tb-fcdrr-dataElements.csv"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_ampath_fcdr" model="report.paperformat">
+        <field name="name">AMPATH FCDRR Landscape</field>
+        <field name="default" eval="False"/>
+        <field name="format">A4</field>
+        <field name="orientation">Landscape</field>
+        <field name="margin_top">8</field>
+        <field name="margin_bottom">8</field>
+        <field name="margin_left">6</field>
+        <field name="margin_right">6</field>
+        <field name="header_line" eval="False"/>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_fcdr" model="ir.actions.report">
+        <field name="name">FCDRR Report</field>
+        <field name="model">ampath.fcdr.report.wizard</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">ampath_billing.report_fcdr_document</field>
+        <field name="report_file">ampath_billing.report_fcdr_document</field>
+        <field name="print_report_name">'FCDR-%s-%s-%s' % (object.report_code, object.date_from, object.date_to)</field>
+        <field name="binding_model_id" eval="False"/>
+        <field name="paperformat_id" ref="ampath_billing.paperformat_ampath_fcdr"/>
+    </record>
+
+    <template id="report_fcdr_document">
+        <t t-call="web.html_container">
+            <t t-foreach="docs_data" t-as="data">
+                <div class="page" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8px; color: #000;">
+                    <h3 t-esc="data.get('title')"/>
+                    <p>
+                        <strong t-esc="data['company'].name"/>
+                        —
+                        <t t-esc="data['date_from']"/> → <t t-esc="data['date_to']"/>
+                        <t t-if="data['company'].x_mfl_code">
+                            (MFL <t t-esc="data['company'].x_mfl_code"/>)
+                        </t>
+                    </p>
+                    <table class="table table-sm table-bordered" style="width:100%; border-collapse: collapse;">
+                        <thead>
+                            <tr>
+                                <th>Code</th>
+                                <th>Commodity</th>
+                                <th>A</th><th>B</th><th>C</th><th>D</th>
+                                <th>E</th><th>F</th><th>G</th><th>H</th>
+                                <th>I</th><th>J</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="data.get('lines') or []" t-as="line">
+                                <t t-if="line.get('is_section')">
+                                    <tr style="background:#eef; font-weight:bold;">
+                                        <td colspan="12" t-esc="line.get('name')"/>
+                                    </tr>
+                                </t>
+                                <t t-else="">
+                                    <tr>
+                                        <td t-esc="line.get('code')"/>
+                                        <td t-esc="line.get('name')"/>
+                                        <td t-esc="line.get('A')"/>
+                                        <td t-esc="line.get('B')"/>
+                                        <td t-esc="line.get('C')"/>
+                                        <td t-esc="line.get('D')"/>
+                                        <td t-esc="line.get('E')"/>
+                                        <td t-esc="line.get('F')"/>
+                                        <td t-esc="line.get('G')"/>
+                                        <td t-esc="line.get('H')"/>
+                                        <td t-esc="line.get('I')"/>
+                                        <td t-esc="line.get('J')"/>
+                                    </tr>
+                                </t>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

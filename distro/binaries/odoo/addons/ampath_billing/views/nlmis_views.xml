@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_nlmis" model="ir.ui.view">
+        <field name="name">res.company.form.nlmis</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='vat']" position="after">
+                <field name="x_nlmis_facility_code"/>
+                <field name="x_nlmis_program_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_partner_form_nlmis" model="ir.ui.view">
+        <field name="name">res.partner.form.nlmis</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='vat']" position="after">
+                <field name="x_nlmis_supplier"/>
+                <field name="x_nlmis_supplier_code" invisible="not x_nlmis_supplier"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_template_form_nlmis_pack" model="ir.ui.view">
+        <field name="name">product.template.form.nlmis.pack</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='x_concept_code']" position="after">
+                <field name="x_hie_pack_size"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_category_form_nlmis" model="ir.ui.view">
+        <field name="name">product.category.form.nlmis</field>
+        <field name="model">product.category</field>
+        <field name="inherit_id" ref="product.product_category_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='parent_id']" position="after">
+                <field name="x_nlmis_program_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_purchase_order_form_nlmis" model="ir.ui.view">
+        <field name="name">purchase.order.form.nlmis</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="x_nlmis_requisition"/>
+            </xpath>
+            <xpath expr="//header" position="inside">
+                <button name="action_nlmis_compute_figures" type="object" string="Compute NLMIS figures"
+                        invisible="not x_nlmis_requisition or x_nlmis_approval_state in ('county_approved', 'submitted', 'rejected')"/>
+                <button name="action_nlmis_facility_authorize" type="object" string="Submit to NLMIS"
+                        class="btn-primary"
+                        groups="ampath_billing.group_nlmis_facility_authorizer"
+                        invisible="not x_nlmis_requisition or x_nlmis_approval_state not in ('draft', 'returned')"/>
+                <field name="x_nlmis_approval_state" widget="statusbar"
+                       statusbar_visible="draft,submitted"
+                       invisible="not x_nlmis_requisition"/>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="NLMIS" invisible="not x_nlmis_requisition">
+                    <group>
+                        <group>
+                            <field name="x_nlmis_program_id"/>
+                            <field name="x_nlmis_period_id"/>
+                            <field name="x_nlmis_required_by"/>
+                            <field name="x_nlmis_emergency"/>
+                        </group>
+                        <group>
+                            <field name="x_nlmis_source_order_id" readonly="1"/>
+                            <field name="x_nlmis_status" readonly="1"/>
+                            <field name="x_nlmis_rnr_id" readonly="1"/>
+                            <field name="x_nlmis_return_reason"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_purchase_order_line_nlmis" model="ir.ui.view">
+        <field name="name">purchase.order.line.nlmis</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='order_line']/tree" position="inside">
+                <field name="x_nlmis_beginning_balance" optional="hide"/>
+                <field name="x_nlmis_qty_received" optional="hide"/>
+                <field name="x_nlmis_qty_dispensed" optional="hide"/>
+                <field name="x_nlmis_stock_in_hand" optional="hide"/>
+                <field name="x_nlmis_stock_out_days" optional="hide"/>
+                <field name="x_nlmis_qty_approved" optional="show"/>
+                <field name="x_nlmis_reason" optional="hide"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Legacy county-awaiting action/menu kept inactive (county approval is in NLMIS). -->
+    <record id="action_nlmis_po_awaiting" model="ir.actions.act_window">
+        <field name="name">Requisitions awaiting county approval (legacy)</field>
+        <field name="res_model">purchase.order</field>
+        <field name="view_mode">tree,form</field>
+        <field name="domain">[('id', '=', False)]</field>
+    </record>
+    <record id="action_nlmis_messages" model="ir.actions.act_window">
+        <field name="name">NLMIS messages</field>
+        <field name="res_model">ampath.nlmis.message</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+    <menuitem id="menu_nlmis_root" name="NLMIS" parent="purchase.menu_purchase_root" sequence="80"
+              groups="ampath_billing.group_nlmis_facility_authorizer"/>
+    <record id="menu_nlmis_awaiting" model="ir.ui.menu">
+        <field name="name">Awaiting county approval</field>
+        <field name="parent_id" ref="menu_nlmis_root"/>
+        <field name="action" ref="action_nlmis_po_awaiting"/>
+        <field name="sequence">10</field>
+        <field name="active" eval="False"/>
+    </record>
+    <menuitem id="menu_nlmis_messages" name="Messages" parent="menu_nlmis_root"
+              action="action_nlmis_messages" sequence="20"
+              groups="purchase.group_purchase_manager"/>
+</odoo>

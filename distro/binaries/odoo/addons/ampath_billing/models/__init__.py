@@ -8,7 +8,13 @@ from . import ampath_claim_submit_result_wizard
 from . import product_product
 from . import product_template
 from . import stock_picking
+from . import nlmis_master
+from . import nlmis_purchase
+from . import nlmis_stock
 from . import moh647_tracer
+from . import fcdr_stock_mixin
+from . import fcdr_commodity
+from . import fcdr_report_service
 from . import department_issue
 from . import facility_exchange
 from . import vaccine_picking

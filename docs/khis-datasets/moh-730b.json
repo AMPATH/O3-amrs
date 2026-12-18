@@ -1,0 +1,637 @@
+{
+  "source": "https://hiskenya.dha.go.ke",
+  "dataSetId": "UDZ4RKvvYRt",
+  "displayName": "MoH 730B Facility - CDRR Revision 2023",
+  "name": "MoH 730B Facility - CDRR Revision 2023",
+  "periodType": "Monthly",
+  "version": 108,
+  "sectionCount": 0,
+  "dataElementCount": 78,
+  "sections": [],
+  "dataElements": [
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "KPNtoZA2hVb",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Lopinavir/ritonavir (LPV/r) 40/10mg Caps 120s",
+      "code": "MOH730B2017ELE34",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "lMHWiV1wfzU",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Tenofovir (TDF) 300mg Tablets 30s",
+      "code": "MOH730B2017ELE14",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rj7yWKzevzK",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Etravirine (ETV) 25mg Tablets 60s",
+      "code": "MOH730B2017ELE31",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Ovk1BBcACSN",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Tenofovir/Emtricitabine (TDF/FTC) FDC (300/200mg) Tablets 30s",
+      "code": "MOH730B2017ELE15",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "k820rGmrG7y",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Lamivudine (3TC) liquid 10mg/ml (240ml Bottles) 240ml bottle",
+      "code": "MOH730B2017ELE32",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "vwHhryW7QXS",
+      "displayName": "MoH 730B Revision 2023 Amphotericin B 50mg Liposomal IV Injection 1 vial",
+      "code": "MOH730B2023ELE50",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "KnOB8nSo99l",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Abacavir/Lamivudine (ABC/3TC) 120mg/60mg FDC Tablets 30s",
+      "code": "MOH730B2017ELE23",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "L9VlZFQZGbv",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Zidovudine (AZT) 300mg Tablets 60s",
+      "code": "MOH730B2017ELE20",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ow27FKynLOP",
+      "displayName": "MoH 730B Revision 2017 TB/ HIV DRUGS Isoniazid (H) 100mg Tablets 100s",
+      "code": "MOH730B2017ELE51",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "T0j4amtuSwQ",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Fluconazole 50mg Tablets 100s",
+      "code": "MOH730B2017ELE49",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "hnMei2LGuhw",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Atazanavir/Ritonavir (ATV/r) 300/100mg Tablets 30s",
+      "code": "MOH730B2017ELE3",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "BHlhxD6Wjct",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Fluconazole 200mg Tablets 100s",
+      "code": "MOH730B2017ELE48",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "omO8dOEy5nc",
+      "displayName": "MoH 730B Revision 2023 Darunavir /Ritonavir 400mg/50mg  Tablets 60s",
+      "code": "MOH730B2023ELE48",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "MtiBOPPd7Ke",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Tenofovir/Lamivudine/Efavirenz (TDF/3TC/EFV) FDC (300/300/600mg) FDC Tablets 30s",
+      "code": "MOH730B2017ELE19",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "HTN8wtCULbh",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Abacavir/Lamivudine (ABC/3TC) 60mg/30mg FDC Tablets 60s",
+      "code": "MOH730B2017ELE24",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Fmu24faR6RP",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Darunavir (DRV) 150mg Tablets 240s",
+      "code": "MOH730B2017ELE26",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "WeA3sq0ELOE",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Abacavir/Lamivudine (ABC/3TC) 600mg/300mg FDC Tablets 60s",
+      "code": "MOH730B2017ELE2",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "uYwZjUIeoY2",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Cotrimoxazole 960mg Tablets 100s",
+      "code": "MOH730B2017ELE45",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "r3zeScG21hV",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Atazanavir (ATV) 100mg Caps 60s",
+      "code": "MOH730B2017ELE25",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "aDcUmmeYY0U",
+      "displayName": "MoH 730B Revision 2023 Female Condoms Pieces",
+      "code": "MOH730B2023ELE57",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "dn3I40WtDwi",
+      "displayName": "MoH 730B Revision 2023 Ritonavir 100mg powder for  oral  solution 30s",
+      "code": "MOH730B2023ELE49",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ZYYcDSXFHcq",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Acyclovir 400mg Tablets 30s",
+      "code": "MOH730B2017ELE43",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CUkg2rMIBqV",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Etravirine (ETV) 100mg Tablets 60s",
+      "code": "MOH730B2017ELE30",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "KRY9yB58imr",
+      "displayName": "MoH 730B Revision 2019Zidovudine (AZT) liquid 10mg/ml \n(100ml Bottles) 100ml bottle",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rsqTqHdDXd4",
+      "displayName": "MoH 730B Revision 2023 Dapsone 100mg 100s",
+      "code": "MOH730B2023ELE53",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YvUG4Tj5pBB",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Darunavir (DRV) 75mg Tablets 480s",
+      "code": "MOH730B2017ELE27",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YnoRx8tpl7I",
+      "displayName": "MOH 730B revision 2026  Long acting Injectable Cabotegravir 600mg/3ML Vial",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "VJMNX2JtVAL",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Tenofovir/Lamivudine (TDF/3TC) FDC (300/300mg) Tablets 30s",
+      "code": "MOH730B2017ELE16",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YUbsR6vuIVF",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Zidovudine/Lamivudine (AZT/3TC) FDC (300/150mg) Tablets 30s",
+      "code": "MOH730B2017ELE21",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "EqZyS1EUSQc",
+      "displayName": "MoH 730B Revision 2019Tenofovir/Lamivudine/Dolutegravir (TDF/3TC/DTG) FDC (300/300/50mg) FDC Tablets 90s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "REno6gof9Yw",
+      "displayName": "MoH 730B Revision 2023 Dolutegravir(DTG) 10mg Dispersible.Scored Tablets 90s ",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ynIttHBVTyK",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Raltegravir (RAL) 25mg Tablets 60s",
+      "code": "MOH730B2017ELE38",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "nKgPARC4yVb",
+      "displayName": "MOH 730B revision 2023 Etravirine (ETV) 100mg Tablets 120s",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "YpjdjMD6yeC",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Tenofovir/Lamivudine/Dolutegravir (TDF/3TC/DTG) FDC (300/300/50mg) FDC Tablets 30s",
+      "code": "MOH730B2017ELE17",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "orN14YLwwZM",
+      "displayName": "MoH 730B Revision 2019Abacavir/Lamivudine/Lopinavir/ritonavir (ABC/3TC/LPV/r) 60mg/30mg/5mg FDC Tablets 120s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "cgSXbyWnsji",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Zidovudine/Lamivudine (AZT/3TC) FDC (60/30mg) Tablets 60s",
+      "code": "MOH730B2017ELE41",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ms3ICb7Ic6Z",
+      "displayName": "MoH 730B Revision 2019Dolutegravir(DTG) 10mg Dispersible.Scored 30s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "SeDTXsB8p8g",
+      "displayName": "MoH 730B Revision 2019Nevirapine (NVP) Susp 10mg/ml  (240 ml Bottles) 240ml bottle",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "NRXgJMykiJq",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Etravirine (ETV) 200mg Tablets 60s",
+      "code": "MOH730B2017ELE8",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Bv08ScvBzZy",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Abacavir (ABC) 300mg Tablets 60s",
+      "code": "MOH730B2017ELE1",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Zp4GO6RalC3",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Darunavir (DRV) susp 100mg/ml  (200ml Bottles) 200ml bottle",
+      "code": "MOH730B2017ELE28",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "i63W5Q15kKC",
+      "displayName": "MoH 730B Revision 2023 Abacavir/Lamivudine/Dolutegravir (ABC/3TC/DTG) 60mg/30mg/5mg FDC Tablets 90s",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ZttvGmFH0xe",
+      "displayName": "MoH 730B Revision 2023 Long acting Injectable Cabotegravir Units",
+      "code": "MOH730B2023ELE55",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "mhpi9051Xne",
+      "displayName": "MoH 730B Revision 2023 Darunavir (DRV) 75mg Tablets 60s",
+      "code": "MOH730B2023ELE47",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Sc9m3vXuCtU",
+      "displayName": "MoH 730B Revision 2023 Abacavir/Lamivudine (ABC/3TC) 600mg/300mg FDC Tablets 30s ",
+      "code": null,
+      "valueType": "NUMBER"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "obRMKa84CHd",
+      "displayName": "MOH 730B revision 2026  Long acting Injectable Lenacapavir, 463.5 mg/1.5ML Vial",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "eeQ9f2aQHE2",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Efavirenz (EFV) 400mg Tablets 30s",
+      "code": "MOH730B2017ELE6",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "iWd37zGJ5im",
+      "displayName": "MoH 730B Revision 2023 Darunavir /Ritonavir 800mg/100mg  Tablets 60s",
+      "code": "MOH730B2023ELE42",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "bW4ekQmQCeb",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Dapsone 100mg Tablets 100s",
+      "code": "MOH730B2017ELE47",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "kiDsJp8qVFR",
+      "displayName": "MoH 730B Revision 2023 Darunavir (DRV) 150mg Tablets 60s",
+      "code": "MOH730B2023ELE46",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "bNwb0BQTiXu",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Lopinavir/ritonavir (LPV/r) 100/25mg Tabs 60s",
+      "code": "MOH730B2017ELE33",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Ywi6QrCf4wp",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Amphotericin B 50mg IV Injection  1 vial",
+      "code": "MOH730B2017ELE44",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "GjYg7sEHVAx",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Lopinavir/ritonavir (LPV/r) 200/50mg Tablets 120s",
+      "code": "MOH730B2017ELE10",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "CALM061sapC",
+      "displayName": "MoH 730B Revision 2023 Tenofovir alafenamide Lamivudine Dolutegravir(TAFLD)25mg/300mg/50mg 90s",
+      "code": "MOH730B2023ELE44",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "HLcACdSnv97",
+      "displayName": "MoH 730B Revision 2023 Ritonavir (RTV) 100mg Tablets 30s",
+      "code": "MOH730B2023ELE43",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "jC1clm8DHjU",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Lamivudine (3TC) 150mg Tablets 60s",
+      "code": "MOH730B2017ELE9",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Qr8Hx7Nl02R",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Dolutegravir(DTG) 50mg tabs 30s",
+      "code": "MOH730B2017ELE5",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "EtETaj47rXi",
+      "displayName": "MoH 730B Revision 2026 Rifapentine (P) 150mg dispersible tablets",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rXDbMLgGXkF",
+      "displayName": "MOH 730B revision 2026  Lenacapavir 300mg Tablets  4s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "q7xXQuGgvgB",
+      "displayName": "MoH 730B Revision 2019Raltegravir (RAL) 25mg  Chewable Tablets 60s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rS62iKZ6Idq",
+      "displayName": "MoH 730B Revision 2017 Medicines for OIs Cotrimoxazole suspension 240mg/5ml  100ml bottle",
+      "code": "MOH730B2017ELE46",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "BwCwyvpC1uv",
+      "displayName": "MOH 730B revision 2026  Dapivirine Vaginal ring, 25mg 1s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "ScMZvEURp0k",
+      "displayName": "MoH 730B Revision 2017 TB/ HIV DRUGS Isoniazid (H) 300mg Tabs (for Pack of 672 tabs) 672s",
+      "code": "MOH730B2017ELE54",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "nY9te9TvalP",
+      "displayName": "MoH 730B Revision 2023 Male Condoms Box of 144s",
+      "code": "MOH730B2023ELE56",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "dsZqocFWAqm",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Raltegravir (RAL) 400mg Tablets 60s",
+      "code": "MOH730B2017ELE12",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "Lo1lUEHEXap",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Darunavir (DRV) 600mg Tablets 60s",
+      "code": "MOH730B2017ELE4",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "FE6o5uZ6Ey3",
+      "displayName": "MoH 730B Revision 2017 Adult preparations Ritonavir (RTV) 100mg Tablets 60s",
+      "code": "MOH730B2017ELE13",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "rMpIsXAIBcN",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Raltegravir (RAL) 100mg Tablets 60s",
+      "code": "MOH730B2017ELE37",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "pQMDtGQ7e1j",
+      "displayName": "MoH 730B Revision 2023 Flucytosine 500mg 100s",
+      "code": "MOH730B2023ELE51",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "aGYM59Vptun",
+      "displayName": "MoH 730B Revision 2019Raltegravir (RAL) 100mg  Chewable Tablets 60s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "oPmQhzYTzo2",
+      "displayName": "MoH 730B Revision 2023 Dapivirine ring Pieces",
+      "code": "MOH730B2023ELE54",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "bjqajaEgKDD",
+      "displayName": "MoH 730B Revision 2017 TB/ HIV DRUGS Isoniazid (H) 300mg Tabs (for Pack of 100 tabs) 100s",
+      "code": "MOH730B2017ELE53",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "U3h59Gd6zNP",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Zidovudine (AZT) liquid 10mg/ml (240ml Bottles) 240ml bottle",
+      "code": "MOH730B2017ELE40",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "w96pwQ6povd",
+      "displayName": "MoH 730B Revision 2017 Paediatric preparations Nevirapine (NVP) Susp 10mg/ml  (100 ml Bottles) 100ml bottle",
+      "code": "MOH730B2017ELE36",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "i7MzGhzg6VJ",
+      "displayName": "MoH 730B Revision 2019Rifapentine/Isoniazid  (P) 300mg/300mg tabs 30s",
+      "code": null,
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "nReJj3EEIHt",
+      "displayName": "MoH 730B Revision 2017 TB/ HIV DRUGS Pyridoxine 50mg Tablets 100s",
+      "code": "MOH730B2017ELE57",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "noIMGcbffat",
+      "displayName": "MoH 730B Revision 2017 TB/ HIV DRUGS Pyridoxine 25mg Tabs 100s",
+      "code": "MOH730B2017ELE56",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    },
+    {
+      "section": null,
+      "sectionId": null,
+      "id": "yOuomQwsLTc",
+      "displayName": "MoH 730B Revision 2023 Dolutegravir(DTG) 10mg Dispersible.Scored Tablets 60s",
+      "code": "MOH730B2023ELE45",
+      "valueType": "INTEGER_ZERO_OR_POSITIVE"
+    }
+  ]
+}

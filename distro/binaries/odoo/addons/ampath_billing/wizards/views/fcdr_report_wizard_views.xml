@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_fcdr_report_wizard_form" model="ir.ui.view">
+        <field name="name">ampath.fcdr.report.wizard.form</field>
+        <field name="model">ampath.fcdr.report.wizard</field>
+        <field name="arch" type="xml">
+            <form string="FCDRR Report">
+                <header>
+                    <button name="action_preview" type="object" string="Generate report"
+                            class="btn-primary" invisible="state == 'preview'"/>
+                    <button name="action_print_pdf" type="object" string="Download PDF"
+                            class="btn-primary" invisible="state != 'preview'"/>
+                    <button name="action_back_to_criteria" type="object" string="Back"
+                            class="btn-secondary" invisible="state != 'preview'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="criteria,preview"/>
+                </header>
+                <sheet>
+                    <group string="Facility &amp; period" invisible="state == 'preview'">
+                        <field name="report_code" readonly="1"/>
+                        <field name="company_id"/>
+                        <field name="date_from"/>
+                        <field name="date_to"/>
+                    </group>
+                    <div class="alert alert-info" role="alert" invisible="state == 'preview'">
+                        Thin print wizard. Stock A–J come from the same builders as
+                        /ampath/inventory/reports/*. Map products under Inventory → FCDRR Mapping.
+                    </div>
+                    <div invisible="state != 'preview'">
+                        <div style="overflow-x: auto; max-width: 100%; border: 1px solid #dee2e6; background: #fff;">
+                            <field name="preview_html" nolabel="1" readonly="1" colspan="2"/>
+                        </div>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_fcdr_commodity_tree" model="ir.ui.view">
+        <field name="name">ampath.fcdr.commodity.tree</field>
+        <field name="model">ampath.fcdr.commodity</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle"/>
+                <field name="report_code"/>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="section"/>
+                <field name="is_mapped"/>
+                <field name="active"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_fcdr_commodity_form" model="ir.ui.view">
+        <field name="name">ampath.fcdr.commodity.form</field>
+        <field name="model">ampath.fcdr.commodity</field>
+        <field name="arch" type="xml">
+            <form string="FCDRR Commodity">
+                <sheet>
+                    <group>
+                        <field name="report_code"/>
+                        <field name="sequence"/>
+                        <field name="code"/>
+                        <field name="name"/>
+                        <field name="section"/>
+                        <field name="unit_of_issue"/>
+                        <field name="khis_id"/>
+                        <field name="active"/>
+                        <field name="is_mapped"/>
+                    </group>
+                    <field name="product_line_ids">
+                        <tree editable="bottom">
+                            <field name="product_id"/>
+                            <field name="uom_id"/>
+                        </tree>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_fcdr_commodity_search" model="ir.ui.view">
+        <field name="name">ampath.fcdr.commodity.search</field>
+        <field name="model">ampath.fcdr.commodity</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="code"/>
+                <filter name="mapped" string="Mapped" domain="[('is_mapped', '=', True)]"/>
+                <filter name="unmapped" string="Unmapped" domain="[('is_mapped', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter name="groupby_report" string="Report" context="{'group_by': 'report_code'}"/>
+                    <filter name="groupby_section" string="Section" context="{'group_by': 'section'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_fcdr_commodity" model="ir.actions.act_window">
+        <field name="name">FCDRR Commodity Mapping</field>
+        <field name="res_model">ampath.fcdr.commodity</field>
+        <field name="view_mode">tree,form</field>
+        <field name="search_view_id" ref="view_fcdr_commodity_search"/>
+        <field name="context">{'search_default_groupby_report': 1}</field>
+    </record>
+
+    <!-- Thin wizard actions (context sets report) -->
+    <record id="action_fcdr_wizard_moh710" model="ir.actions.act_window">
+        <field name="name">MOH 710 Logistics</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'moh710_logistics'}</field>
+    </record>
+    <record id="action_fcdr_wizard_moh730b" model="ir.actions.act_window">
+        <field name="name">MOH 730B</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'moh730b'}</field>
+    </record>
+    <record id="action_fcdr_wizard_tb_fcdrr" model="ir.actions.act_window">
+        <field name="name">TB FCDRR</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'tb_fcdrr'}</field>
+    </record>
+    <record id="action_fcdr_wizard_moh743" model="ir.actions.act_window">
+        <field name="name">MOH 743 Rev 2026</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'moh743'}</field>
+    </record>
+    <record id="action_fcdr_wizard_moh643b" model="ir.actions.act_window">
+        <field name="name">MOH 643B</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'moh643b'}</field>
+    </record>
+    <record id="action_fcdr_wizard_moh747a" model="ir.actions.act_window">
+        <field name="name">MOH 747A</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'moh747a'}</field>
+    </record>
+    <record id="action_fcdr_wizard_moh734" model="ir.actions.act_window">
+        <field name="name">MOH 734</field>
+        <field name="res_model">ampath.fcdr.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="view_id" ref="view_fcdr_report_wizard_form"/>
+        <field name="context">{'default_report_code': 'moh734'}</field>
+    </record>
+
+    <menuitem id="menu_ampath_fcdr_root"
+              name="FCDRR Reports"
+              parent="stock.menu_stock_root"
+              sequence="91"
+              groups="stock.group_stock_user"/>
+
+    <menuitem id="menu_ampath_fcdr_moh710"
+              name="MOH 710 Logistics"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_moh710"
+              sequence="10"/>
+    <menuitem id="menu_ampath_fcdr_moh730b"
+              name="MOH 730B"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_moh730b"
+              sequence="20"/>
+    <menuitem id="menu_ampath_fcdr_tb"
+              name="TB FCDRR"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_tb_fcdrr"
+              sequence="30"/>
+    <menuitem id="menu_ampath_fcdr_moh743"
+              name="MOH 743"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_moh743"
+              sequence="40"/>
+    <menuitem id="menu_ampath_fcdr_moh643b"
+              name="MOH 643B"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_moh643b"
+              sequence="50"/>
+    <menuitem id="menu_ampath_fcdr_moh747a"
+              name="MOH 747A"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_moh747a"
+              sequence="60"/>
+    <menuitem id="menu_ampath_fcdr_moh734"
+              name="MOH 734"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_wizard_moh734"
+              sequence="70"/>
+    <menuitem id="menu_ampath_fcdr_mapping"
+              name="Commodity Mapping"
+              parent="menu_ampath_fcdr_root"
+              action="action_fcdr_commodity"
+              sequence="90"/>
+</odoo>

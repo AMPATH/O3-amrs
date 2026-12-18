@@ -54,7 +54,9 @@
     "@ampath/ampath-esm-billing-admin-app": "next",
     "@ampath/ampath-esm-medical-supply-app": "next",
     "@openmrs/esm-patient-procedures-app": "next",
-    "@ampath/esm-admin-app": "next"
+    "@ampath/esm-admin-app": "next",
+    "@ampath/ampath-esm-critical-care-app": "next",
+    "@ampath/openmrs-esm-emar-app": "next"
   },
   "excludedFrontendModules": []
 }

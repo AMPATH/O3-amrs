@@ -2,10 +2,39 @@
   "@openmrs/esm-patient-chart-app": {
     "extensionSlots": {
       "inpatient-dashboard-slot": {
-        "add": ["encounter-list"],
+        "add": ["admission-instructions", "encounter-list"],
+        "order": ["admission-instructions", "encounter-list"],
         "configure": {
           "encounter-list": {
+            "fullWidth": true,
             "tabDefinitions": [
+              {
+                "tabName": "preAuthorization",
+                "hasFilter": false,
+                "headerTitle": "preAuthorization",
+                "displayText": "preAuthorization",
+                "encounterType": "18b10189-a89f-430d-83e9-14663fef258c",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "formName": "POC Pre-authorization Form v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Pre-authorization Form v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "cce578f6-b3e2-3077-91ab-9016cf0f4fa5" }]
+              },
               {
                 "tabName": "clinicalAddendum",
                 "hasFilter": false,
@@ -30,8 +59,8 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "84121b5e-2241-363a-b0cd-dd050d015556"}]
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "84121b5e-2241-363a-b0cd-dd050d015556" }]
               },
               {
                 "tabName": "cadex",
@@ -64,40 +93,23 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "AMPATH POC Cardex Form v1.0", "package": "hiv-care-treatment", "label": "viewDetails", "mode": "view"},
-                      {"formName": "AMPATH POC Cardex Form v1.0", "package": "hiv-care-treatment", "label": "editForm", "mode": "edit"}
-                    ]
-                  }
-                ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "73f5380c-b5d8-3c4a-aea2-ffab091c7d98"}]
-              },
-              {
-                "tabName": "treatmentSheet",
-                "hasFilter": false,
-                "headerTitle": "treatmentSheet",
-                "displayText": "treatmentSheet",
-                "encounterType": "ca1e6906-6365-416f-a030-b70bfe960322",
-                "columns": [
-                  {
-                    "id": "actions",
-                    "title": "actionsTitle",
-                    "actionOptions": [
                       {
-                        "formName": "POC Treatment Sheet Form v1.0",
+                        "formName": "AMPATH POC Cardex Form v1.0",
+                        "package": "hiv-care-treatment",
                         "label": "viewDetails",
                         "mode": "view"
                       },
                       {
-                        "formName": "POC Treatment Sheet Form v1.0",
+                        "formName": "AMPATH POC Cardex Form v1.0",
+                        "package": "hiv-care-treatment",
                         "label": "editForm",
                         "mode": "edit"
                       }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "828022dc-3324-3b19-ae70-f878561bb1b6"}]
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "73f5380c-b5d8-3c4a-aea2-ffab091c7d98" }]
               },
               {
                 "tabName": "doctorsReviewNotes",
@@ -125,13 +137,21 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC Clinical Review Notes v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC Clinical Review Notes v1.0", "label": "editForm", "mode": "edit"}
+                      {
+                        "formName": "POC Clinical Review Notes v1.0",
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "formName": "POC Clinical Review Notes v1.0",
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "c16f33ed-b491-3d26-a39d-d2bd6460a693"}]
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "c16f33ed-b491-3d26-a39d-d2bd6460a693" }]
               },
               {
                 "tabName": "counselling",
@@ -157,35 +177,8 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "8cb15cf0-bc8b-3f2e-8830-3f134301032f"}]
-              },
-              {
-                "tabName": "continuationSheet",
-                "hasFilter": false,
-                "headerTitle": "continuationSheet",
-                "displayText": "continuationSheet",
-                "encounterType": "e46ff3c5-0a10-4304-bb04-e1a6ae31053a",
-                "columns": [
-                  {
-                    "id": "actions",
-                    "title": "actionsTitle",
-                    "actionOptions": [
-                      {
-                        "formName": "POC Continuation Form v1.0",
-                        "label": "viewDetails",
-                        "mode": "view"
-                      },
-                      {
-                        "formName": "POC Continuation Form v1.0",
-                        "label": "editForm",
-                        "mode": "edit"
-                      }
-                    ]
-                  }
-                ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "4147fa0d-bb6c-3680-a6bc-46fe6f0f04a5"}]
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "8cb15cf0-bc8b-3f2e-8830-3f134301032f" }]
               },
               {
                 "tabName": "discharge",
@@ -211,18 +204,17 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "b4218b80-22da-3299-af36-c865fdf07696"}]
+                "launchOptions": { "displayText": "add" },
+                "formList": [{ "uuid": "b4218b80-22da-3299-af36-c865fdf07696" }]
               }
             ],
             "Translation overrides": {
               "en": {
+                "preAuthorization": "Pre-authorization",
                 "clinicalAddendum": "Clinical Addendum",
                 "cadex": "Cardex",
-                "treatmentSheet": "Treatment Sheet",
                 "doctorsReviewNotes": "Clinical Review Notes",
                 "counselling": "Counselling Form",
-                "continuationSheet": "Continuation Sheet",
                 "discharge": "Discharge Form",
                 "admissionDateTitle": "Admission Date",
                 "encounterDateTitle": "Encounter Date",

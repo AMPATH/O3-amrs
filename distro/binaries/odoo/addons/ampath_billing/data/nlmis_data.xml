@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ir_config_nlmis_require_county" model="ir.config_parameter">
+        <field name="key">ampath_nlmis.require_county_approval</field>
+        <field name="value">0</field>
+    </record>
+
+    <record id="nlmis_adj_damaged" model="ampath.nlmis.adjustment.type">
+        <field name="code">DAMAGED</field>
+        <field name="name">Damaged</field>
+        <field name="sign">-1</field>
+    </record>
+    <record id="nlmis_adj_exp" model="ampath.nlmis.adjustment.type">
+        <field name="code">EXP</field>
+        <field name="name">Expired</field>
+        <field name="sign">-1</field>
+    </record>
+    <record id="nlmis_adj_stolen" model="ampath.nlmis.adjustment.type">
+        <field name="code">STOLEN</field>
+        <field name="name">Stolen</field>
+        <field name="sign">-1</field>
+    </record>
+    <record id="nlmis_adj_transfer_in" model="ampath.nlmis.adjustment.type">
+        <field name="code">TRANSFERRED-IN</field>
+        <field name="name">Transferred in</field>
+        <field name="sign">1</field>
+    </record>
+    <record id="nlmis_adj_transfer_out" model="ampath.nlmis.adjustment.type">
+        <field name="code">TRANSFERRED-OUT</field>
+        <field name="name">Transferred out</field>
+        <field name="sign">-1</field>
+    </record>
+    <record id="nlmis_adj_found" model="ampath.nlmis.adjustment.type">
+        <field name="code">FOUND</field>
+        <field name="name">Found stock</field>
+        <field name="sign">1</field>
+    </record>
+
+    <record id="ir_cron_nlmis_master" model="ir.cron">
+        <field name="name">NLMIS: sync programs and periods</field>
+        <field name="model_id" ref="model_ampath_nlmis_message"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_sync_master()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="user_id" ref="base.user_root"/>
+    </record>
+    <record id="ir_cron_nlmis_daily" model="ir.cron">
+        <field name="name">NLMIS: daily stock status</field>
+        <field name="model_id" ref="model_ampath_nlmis_message"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_daily_stock()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="user_id" ref="base.user_root"/>
+    </record>
+    <record id="ir_cron_nlmis_status" model="ir.cron">
+        <field name="name">NLMIS: poll requisition status</field>
+        <field name="model_id" ref="model_ampath_nlmis_message"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_poll_status()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">hours</field>
+        <field name="user_id" ref="base.user_root"/>
+    </record>
+    <record id="ir_cron_nlmis_retry" model="ir.cron">
+        <field name="name">NLMIS: retry failed messages</field>
+        <field name="model_id" ref="model_ampath_nlmis_message"/>
+        <field name="state">code</field>
+        <field name="code">model.cron_retry()</field>
+        <field name="interval_number">15</field>
+        <field name="interval_type">minutes</field>
+        <field name="user_id" ref="base.user_root"/>
+    </record>
+</odoo>

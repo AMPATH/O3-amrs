@@ -36,13 +36,13 @@
                     "id": "actions",
                     "title": "actionsTitle",
                     "actionOptions": [
-                      {"formName": "POC NCD Follow Up Form v1.0", "label": "viewDetails", "mode": "view"},
-                      {"formName": "POC NCD Follow Up Form v1.0", "label": "editForm", "mode": "edit"}
+                      {"formName": "POC NCD Encounter Form v1.1", "label": "viewDetails", "mode": "view"},
+                      {"formName": "POC NCD Encounter Form v1.1", "label": "editForm", "mode": "edit"}
                     ]
                   }
                 ],
                 "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "9c75d77f-1a27-3528-9065-703a8f816c2f"}]
+                "formList": [{"uuid": "6c19d4d2-3231-3ef6-b11f-7d267b8a1b2a"}]
               }
             ],
             "Translation overrides": {

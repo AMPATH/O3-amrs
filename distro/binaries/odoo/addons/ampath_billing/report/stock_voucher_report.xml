@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <record id="action_report_department_issue" model="ir.actions.report">
-        <field name="name">Department issue voucher</field>
+        <field name="name">Internal Issues voucher (S11)</field>
         <field name="model">ampath.department.issue</field>
         <field name="report_type">qweb-pdf</field>
         <field name="report_name">ampath_billing.report_department_issue_document</field>
@@ -62,7 +62,7 @@
     </template>
 
     <record id="action_report_facility_exchange" model="ir.actions.report">
-        <field name="name">External transfer voucher</field>
+        <field name="name">Facility adjustment voucher</field>
         <field name="model">ampath.facility.exchange</field>
         <field name="report_type">qweb-pdf</field>
         <field name="report_name">ampath_billing.report_facility_exchange_document</field>
@@ -163,8 +163,8 @@
                 <t t-call="web.external_layout">
                     <div class="page">
                         <h3>
-                            <t t-if="doc.exchange_type == 'receipt'">External receipt (from other facility)</t>
-                            <t t-else="">External issue (to other facility)</t>
+                            <t t-if="doc.exchange_type == 'receipt'">Positive adjustment (from other facility)</t>
+                            <t t-else="">Negative adjustment (to other facility)</t>
                         </h3>
                         <p>
                             <strong>Number:</strong> <span t-field="doc.name"/><br/>

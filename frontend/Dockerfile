@@ -15,8 +15,12 @@ COPY spa-build-config.json .
 ARG CACHE_BUST
 RUN mkdir -p configuration
 COPY ./configuration/*.json configuration
-RUN npx --legacy-peer-deps openmrs@${APP_SHELL_VERSION:-latest} assemble --manifest --mode config --config spa-assemble-config.json --config-file configuration/*.json --target ./spa
-RUN npx --legacy-peer-deps openmrs@${APP_SHELL_VERSION:-latest} build --build-config spa-build-config.json --target ./spa
+# @carbon/react@1.122.0 shipped without icons/index.js. esm-styleguide imports
+# @carbon/react/icons. Drop this override once a fixed 1.x is published.
+RUN node -e 'require("fs").writeFileSync("package.json", JSON.stringify({private:true, overrides:{"@carbon/react":"1.121.0"}}))' \
+ && npm install --legacy-peer-deps "openmrs@${APP_SHELL_VERSION:-latest}"
+RUN ./node_modules/.bin/openmrs assemble --manifest --mode config --config spa-assemble-config.json --config-file configuration/*.json --target ./spa
+RUN ./node_modules/.bin/openmrs build --build-config spa-build-config.json --target ./spa
 # Workaround for a build-toolchain regression (rspack CSS minifier used by the
 # openmrs CLI): special chars in CSS-module selectors ('=', '+', ...) get
 # over-escaped (\\\= / \\\+ instead of \= / \+), producing dead rules (900+ in

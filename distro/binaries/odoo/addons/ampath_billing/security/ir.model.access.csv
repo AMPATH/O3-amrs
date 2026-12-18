@@ -9,6 +9,10 @@ access_ampath_moh647_tracer_user,ampath.moh647.tracer user,model_ampath_moh647_t
 access_ampath_moh647_tracer_manager,ampath.moh647.tracer manager,model_ampath_moh647_tracer,stock.group_stock_manager,1,1,1,1
 access_ampath_moh647_tracer_product_user,ampath.moh647.tracer.product user,model_ampath_moh647_tracer_product,stock.group_stock_user,1,1,1,1
 access_ampath_moh647_report_wizard_user,ampath.moh647.report.wizard user,model_ampath_moh647_report_wizard,stock.group_stock_user,1,1,1,1
+access_ampath_fcdr_commodity_user,ampath.fcdr.commodity user,model_ampath_fcdr_commodity,stock.group_stock_user,1,1,1,0
+access_ampath_fcdr_commodity_manager,ampath.fcdr.commodity manager,model_ampath_fcdr_commodity,stock.group_stock_manager,1,1,1,1
+access_ampath_fcdr_commodity_product_user,ampath.fcdr.commodity.product user,model_ampath_fcdr_commodity_product,stock.group_stock_user,1,1,1,1
+access_ampath_fcdr_report_wizard_user,ampath.fcdr.report.wizard user,model_ampath_fcdr_report_wizard,stock.group_stock_user,1,1,1,1
 access_ampath_issue_department_user,ampath.issue.department user,model_ampath_issue_department,stock.group_stock_user,1,1,1,0
 access_ampath_issue_department_manager,ampath.issue.department manager,model_ampath_issue_department,stock.group_stock_manager,1,1,1,1
 access_ampath_department_issue_user,ampath.department.issue user,model_ampath_department_issue,stock.group_stock_user,1,1,1,1
@@ -20,3 +24,15 @@ access_ampath_facility_exchange_line_user,ampath.facility.exchange.line user,mod
 access_ampath_vaccine_picking_user,ampath.vaccine.picking user,model_ampath_vaccine_picking,stock.group_stock_user,1,1,1,1
 access_ampath_vaccine_picking_line_user,ampath.vaccine.picking.line user,model_ampath_vaccine_picking_line,stock.group_stock_user,1,1,1,1
 access_ampath_vaccine_ledger_wizard_user,ampath.vaccine.ledger.wizard user,model_ampath_vaccine_ledger_wizard,stock.group_stock_user,1,1,1,1
+access_ampath_nlmis_program_user,ampath.nlmis.program user,model_ampath_nlmis_program,purchase.group_purchase_user,1,0,0,0
+access_ampath_nlmis_program_manager,ampath.nlmis.program manager,model_ampath_nlmis_program,purchase.group_purchase_manager,1,1,1,1
+access_ampath_nlmis_period_user,ampath.nlmis.period user,model_ampath_nlmis_period,purchase.group_purchase_user,1,0,0,0
+access_ampath_nlmis_period_manager,ampath.nlmis.period manager,model_ampath_nlmis_period,purchase.group_purchase_manager,1,1,1,1
+access_ampath_nlmis_adjustment_type_user,ampath.nlmis.adjustment.type user,model_ampath_nlmis_adjustment_type,purchase.group_purchase_user,1,0,0,0
+access_ampath_nlmis_adjustment_type_manager,ampath.nlmis.adjustment.type manager,model_ampath_nlmis_adjustment_type,purchase.group_purchase_manager,1,1,1,1
+access_ampath_nlmis_watermark_manager,ampath.nlmis.watermark manager,model_ampath_nlmis_watermark,purchase.group_purchase_manager,1,1,1,1
+access_ampath_nlmis_message_user,ampath.nlmis.message user,model_ampath_nlmis_message,purchase.group_purchase_user,1,0,0,0
+access_ampath_nlmis_message_manager,ampath.nlmis.message manager,model_ampath_nlmis_message,purchase.group_purchase_manager,1,1,1,1
+access_ampath_nlmis_line_adjustment_user,ampath.nlmis.line.adjustment user,model_ampath_nlmis_line_adjustment,purchase.group_purchase_user,1,1,1,1
+access_ampath_nlmis_batch_user,ampath.nlmis.batch user,model_ampath_nlmis_batch,purchase.group_purchase_user,1,1,0,0
+access_ampath_nlmis_batch_manager,ampath.nlmis.batch manager,model_ampath_nlmis_batch,purchase.group_purchase_manager,1,1,1,1

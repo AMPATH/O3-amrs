@@ -1,0 +1,43 @@
+section,id,code,displayName,valueType
+,ybUc9tWEQlv,,MOH 747A_service_IUD non-hormonal (Copper T),INTEGER_ZERO_OR_POSITIVE
+,m7sRfn7SiaH,,MOH 747A_service_Emergency Contraceptive Pills (EC),INTEGER_ZERO_OR_POSITIVE
+,hPjiCJN9m8V,,MOH 747A_service_1 Rod Implant (Etonogestrel 68mg),INTEGER_ZERO_OR_POSITIVE
+,p54tFGcQlcY,,MOH 747A_service_2 Rod Implant 5 years (Levonorgestrel 75mg),INTEGER_ZERO_OR_POSITIVE
+,IllMT3E7AgP,,MOH 747A_Earliest Expiry Date_Non-Hormonal IUCD,DATE
+,APbXNRovb5w,,MOH 747A_Implants (2-Rod) - LNG 75mg (3 years),INTEGER_ZERO_OR_POSITIVE
+,MsS41X1GEFr,,MOH 747A_Implant (2-Rod) – LNG 75mg (5 years),NUMBER
+,euheuYZ0zin,,MOH 747A_Earliest Expiry Date_Cycle Beads,DATE
+,RFrLLIldPoJ,,MOH 747A_service_Progestin Only Pills (POP),INTEGER_ZERO_OR_POSITIVE
+,VdasmfQtLe7,,MOH 747A_Earliest Expiry Date_Emergency Contraceptive pills,DATE
+,J6qnTev1LXw,,MOH 747A_DMPA-IM,NUMBER
+,AVDzuypqGt9,,MOH 747A_Male Condoms,INTEGER_ZERO_OR_POSITIVE
+,tfPZ6sGgh4q,,MOH 747A_Non-Hormonal IUCD,INTEGER_ZERO_OR_POSITIVE
+,RljuCDh9PV8,,"MOH 747A_service_Condoms, Female",INTEGER_ZERO_OR_POSITIVE
+,gw03hK4uFU0,,MOH 747A_Earliest Expiry Date_Male Condoms,DATE
+,dl4JcBnxu0X,,MOH 747A_Progestin only pills,NUMBER
+,GSeZPNqZKVV,,MOH 747A_Earliest Expiry Date_Others,DATE
+,Jsnvu6wF8a6,,"MOH 747A_service_ Condoms, Male",INTEGER_ZERO_OR_POSITIVE
+,h046RZlurEa,,MOH 747A_Earliest Expiry Date_DMPA-IM,DATE
+,grFlHCaeMFN,,MOH 747A_Earliest Expiry Date_Combined Oral contraceptive Pills,DATE
+,zXbxl6y97mi,,MOH 747A_Hormonal IUCD,INTEGER_ZERO_OR_POSITIVE
+,ubL8orHjWQd,,MOH 747A_Earliest Expiry Date_Implants (1-Rod) - ENG 68mg,DATE
+,XJZTWU3HstS,,MOH 747A_service_2 Rod Implant 3 years (Levonorgestrel 75mg),INTEGER_ZERO_OR_POSITIVE
+,hXa1xyUMfTa,,MOH 747A_DMPA-SC,INTEGER_ZERO_OR_POSITIVE
+,oD8FqAdKkKb,,MOH 747A_service_IUD Hormonal,INTEGER_ZERO_OR_POSITIVE
+,w37ZcAkH6eQ,,MOH 747A_Earliest Expiry Date_Hormonal IUCD,DATE
+,hH9gmEmEhH4,,MOH 747A_Combined Oral contraceptive Pills,NUMBER
+,wPGvkEXvSje,,MOH 747A_Earliest Expiry Date_Female Condoms,DATE
+,iPnRLZG4bJq,,MOH 747A_Earliest Expiry Date_Progestin only pills,DATE
+,s5SL5t8I9xG,,MOH 747A_service_FP Clients With Disability,INTEGER_ZERO_OR_POSITIVE
+,XgJfT71Unkn,,MOH 747A_Implants (1-Rod) – ENG 68mg,INTEGER_ZERO_OR_POSITIVE
+,qpc35ObQrxK,,"MOH 747A_service_DMPA Injection-104mg/0.65ml, SC",INTEGER_ZERO_OR_POSITIVE
+,QKvDccYJ18W,,MOH 747A_Others,INTEGER_ZERO_OR_POSITIVE
+,ydOacGcaPN7,,MOH 747A_service_ Cycle Beads,INTEGER_ZERO_OR_POSITIVE
+,AR7RhdC90IV,,MOH 747A_Female Condoms,INTEGER_ZERO_OR_POSITIVE
+,qaBPR9wbWku,,MOH 747A_Emergency Contraceptive pills,INTEGER_ZERO_OR_POSITIVE
+,B9JDUAHEPCF,,MOH 747A_service_Combined Oral Contraceptive Pills (COC),INTEGER_ZERO_OR_POSITIVE
+,bGGT0F7iRxt,,MOH 747A_Cycle Beads,INTEGER_ZERO_OR_POSITIVE
+,srE3ZoOjG3G,,MOH 747A_Earliest Expiry Date_Implant (2-Rod) - LNG 75mg (5 years),DATE
+,CmlcUAj3iTx,,"MOH 747A_service_DMPA Injection-150mg, IM",INTEGER_ZERO_OR_POSITIVE
+,WtTEYR7aatB,,MOH 747A_Earliest Expiry Date_DMPA-SC,DATE
+,CRnhyf7dhTh,,MOH 747A_Earliest Expiry Date_Implants (2-Rod) - LNG 75mg (3 years),DATE

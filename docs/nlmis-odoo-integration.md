@@ -1,6 +1,6 @@
 ---
 name: NLMIS Odoo integration
-overview: "Implement the NLMIS-HMIS contract inside the existing ampath_billing Odoo addon: HIE packaging support (so NLMIS gets pack quantities), daily stock status push, purchase-order based requisitions with a facility -> county authorization chain before submission, status poll/callback, proof of delivery on receipt validation, and adjustments embedded in requisitions. OpenMRS dispensing keeps flowing into Odoo stock through EIP, so Odoo is the single source of stock figures."
+overview: "Implement the NLMIS-HMIS contract inside the existing ampath_billing Odoo addon: HIE packaging support (so NLMIS gets pack quantities), daily stock status push, purchase-order based requisitions raised by the facility in Odoo (county approval happens in NLMIS), status poll/callback, proof of delivery on receipt validation, and adjustments embedded in requisitions. OpenMRS dispensing keeps flowing into Odoo stock through EIP, so Odoo is the single source of stock figures."
 todos:
   - id: scaffold
     content: "In ampath_billing: nlmis_client service, ir.config_parameter keys, ampath.nlmis.message log + retry cron, security groups, manifest version bump + purchase_stock/product_expiry depends"
@@ -21,10 +21,10 @@ todos:
     content: "UC1 daily stock status cron: SOH/received/dispensed per company+program converted to packs, since last successful run"
     status: pending
   - id: authorization
-    content: "Authorization chain on NLMIS POs: draft -> facility authorized -> county approved -> submitted, with return/reject + reasons, groups, record rules for county users, chatter log"
-    status: pending
+    content: "Facility raises requisition in Odoo (Submit to NLMIS); county approval is in NLMIS — no Odoo county UI"
+    status: completed
   - id: uc2-submit
-    content: "UC2 purchase.order/line NLMIS fields, Compute figures button, submit payload builder (runs only after final approval)"
+    content: "UC2 purchase.order/line NLMIS fields, Compute figures button, submit on facility Submit to NLMIS"
     status: pending
   - id: uc2-status
     content: "UC2 status: poll cron + callback controller sharing _apply_nlmis_status (approved packs -> PO qty, supplier, lots prefill on receipt)"
@@ -52,14 +52,13 @@ sequenceDiagram
     participant OMRS as OpenMRS
     participant EIP
     participant Facility as Odoo_Facility
-    participant County as Odoo_County
     participant NLMIS
     OMRS->>EIP: MedicationDispense
     EIP->>Facility: /ampath/inventory/dispense
     Facility->>NLMIS: "POST /api/daily-stock-status (daily cron)"
-    Facility->>Facility: "PO draft, compute figures, facility authorize"
-    Facility->>County: awaiting county approval
-    County->>NLMIS: "approve: POST /api/hmis-requisition/submit"
+    Facility->>Facility: "PO draft, compute figures"
+    Facility->>NLMIS: "Submit to NLMIS: POST /api/hmis-requisition/submit"
+    Note over NLMIS: County approval happens in NLMIS
     NLMIS-->>Facility: "status via poll or callback"
     Facility->>NLMIS: "POST /api/receivingPods (receipt validated)"
 ```
@@ -137,20 +136,16 @@ Everything goes into the existing addon at [distro/binaries/odoo/addons/ampath_b
 - `ampath.nlmis.program` and `ampath.nlmis.period` models are synced by a daily cron from `GET /api/programs` and `GET /api/processingPeriods`. There's a default program, with an optional per-category override.
 - An `ampath.nlmis.adjustment.type` model (code, name, sign) is seeded with `EXP`, `DAM`, `FOUND`, `THEFT` and similar codes.
 
-## Authorization chain (facility -> county -> NLMIS)
+## Requisition flow (facility in Odoo → county in NLMIS)
 
-This builds on the county-based company hierarchy (county company as parent, facilities as children).
+The facility raises the requisition in Odoo. County (and further) approvals happen in NLMIS, not in Odoo.
 
-- **Approval state:** `x_nlmis_approval_state` on NLMIS POs, with values `draft`, `facility_authorized`, `county_approved`, `submitted`, `returned` and `rejected`. It sits alongside the normal Odoo PO state.
-- **Security groups:** `NLMIS Facility Authorizer` and `NLMIS County Approver`.
-  - The facility step needs the facility authorizer group and the PO's company.
-  - The county step needs the county approver group, and the user must have access to the PO company's `parent_id`.
-- **County users:** county approvers get the county company plus its child facilities in `company_ids`. A "Requisitions awaiting county approval" menu shows their facilities' `facility_authorized` POs.
-- **Changes while waiting:** the county can edit requested quantities and reasons before approving. They can also return the PO (back to draft, with a required reason) or reject it.
-- **Audit trail:** every transition records who did it and when (`x_nlmis_*_by` and `_date`) and posts to chatter.
-- **Submission:** `county_approved` triggers the submit to NLMIS, via the message log so it can retry. The payload `status` is `AUTHORIZED`.
-- **Optional county step:** config parameter `ampath_nlmis.require_county_approval` (default true). It's skipped automatically for facilities that have no county parent.
-- **Extensible:** levels live in one `_nlmis_next_approval_state` method, so a sub-county or other level can be added later without changing the submit, status or POD code.
+- **Odoo steps:** draft PO → **Compute NLMIS figures** → **Submit to NLMIS** (facility authorizer group + PO company).
+- **Submit:** enqueues `POST /api/hmis-requisition/submit` via the message log (retryable). Payload `status` is `AUTHORIZED`.
+- **Approval state:** `x_nlmis_approval_state` keeps `draft`, `submitted`, `returned`, `rejected` (plus legacy `facility_authorized` / `county_approved` for older rows). Statusbar shows `draft` → `submitted`.
+- **Audit:** facility submit records `x_nlmis_facility_by` / `_date` and posts to chatter.
+- **NLMIS status:** poll cron / callback update `x_nlmis_status` when NLMIS completes county approval or rejects.
+- **Escape hatch:** `ampath_nlmis.require_county_approval` defaults to **false**. If set to true, Odoo can wait at `facility_authorized` before submit (no county UI; methods raise “done in NLMIS”).
 
 ## Use case 1: daily stock status
 
@@ -173,8 +168,8 @@ All values are converted to packs. The window is from the last successful run to
   - Losses and adjustments as a one2many.
   - The requested quantity is `product_packaging_qty` (packs).
   - Approved packs, supplier code, supplier order id, NLMIS order id, price.
-- **"Compute NLMIS figures" button:** fills the line stock figures for the period in packs, using the same helpers as use case 1. They stay editable until county approval.
-- **Submit:** posts to `/api/hmis-requisition/submit` with `isRequesting: true`, only from `county_approved` (or `facility_authorized` when the county step is skipped).
+- **"Compute NLMIS figures" button:** fills the line stock figures for the period in packs, using the same helpers as use case 1. They stay editable until submit to NLMIS.
+- **Submit to NLMIS:** posts to `/api/hmis-requisition/submit` with `isRequesting: true` when the facility clicks Submit (enqueued from the skip-county path).
 - **Status updates:**
   - A poll cron calls `GET /api/hmis-requisition/status` for POs not in a final state.
   - A callback controller, `POST /ampath/nlmis/requisition-status`, checks the token and needs gateway exposure.

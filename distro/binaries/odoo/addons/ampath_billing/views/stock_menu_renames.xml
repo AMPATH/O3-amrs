@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Group 4 ops/rename polish: Inventory menu labels -->
+
+    <!-- Operations → Transfers -->
+    <record id="stock.out_picking" model="ir.ui.menu">
+        <field name="name">Issues / Dispensed</field>
+    </record>
+    <!-- Standard warehouse internal transfers conflict with S11 "Internal Issues" -->
+    <record id="stock.int_picking" model="ir.ui.menu">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Operations → Adjustments -->
+    <record id="stock.menu_action_inventory_tree" model="ir.ui.menu">
+        <field name="name">Physical Stock count</field>
+    </record>
+    <record id="stock.menu_stock_scrap" model="ir.ui.menu">
+        <field name="name">Disposal</field>
+    </record>
+
+    <!-- Reporting: keep only Stock Visibility + Transaction Analysis -->
+    <record id="stock.menu_product_stock" model="ir.ui.menu">
+        <field name="name">Stock Visibility</field>
+    </record>
+    <record id="stock.stock_move_menu" model="ir.ui.menu">
+        <field name="name">Transaction Analysis</field>
+    </record>
+    <record id="stock.stock_move_action" model="ir.actions.act_window">
+        <field name="name">Transaction Analysis</field>
+    </record>
+    <record id="stock.stock_move_line_menu" model="ir.ui.menu">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="stock.menu_valuation" model="ir.ui.menu">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="stock_account.menu_valuation" model="ir.ui.menu">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="stock_account.menu_inventory_aging" model="ir.ui.menu">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Products: hide Product Variants -->
+    <record id="stock.product_product_menu" model="ir.ui.menu">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Moves History tree: keep green=in / red=out; clarify dispensed vs scrap later -->
+    <record id="view_move_line_tree_ampath_colors" model="ir.ui.view">
+        <field name="name">stock.move.line.tree.ampath.colors</field>
+        <field name="model">stock.move.line</field>
+        <field name="inherit_id" ref="stock.view_move_line_tree"/>
+        <field name="arch" type="xml">
+            <!-- Green = stock in (receipt / positive); red = stock out (issue / dispensed). -->
+            <xpath expr="//field[@name='quantity']" position="attributes">
+                <attribute name="decoration-success">(location_usage not in ('internal','transit')) and (location_dest_usage in ('internal','transit'))</attribute>
+                <attribute name="decoration-danger">(location_usage in ('internal','transit')) and (location_dest_usage not in ('internal','transit'))</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

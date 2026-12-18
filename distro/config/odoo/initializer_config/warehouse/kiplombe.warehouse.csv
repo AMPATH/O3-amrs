@@ -1,0 +1,3 @@
+"id","name","code","company_id/id","partner_id/id","view_location_id/id","lot_stock_id/id","wh_input_stock_loc_id/id","wh_output_stock_loc_id/id","wh_pack_stock_loc_id/id"
+"init.kiplombe_wh_pharmacy","Kiplombe Pharmacy","KIP","init.35f77fba-378d-49d9-a626-0e59c0f7a602","init.kiplombe_partner","init.kiplombe_ph_view","init.kiplombe_ph_lot","init.kiplombe_ph_in","init.kiplombe_ph_out","init.kiplombe_ph_pack"
+"init.kiplombe_wh_storage","Kiplombe Main Warehouse","KIW","init.35f77fba-378d-49d9-a626-0e59c0f7a602","init.kiplombe_partner","init.kiplombe_st_view","init.kiplombe_st_lot","init.kiplombe_st_in","init.kiplombe_st_out","init.kiplombe_st_pack"

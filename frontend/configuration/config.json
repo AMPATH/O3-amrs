@@ -202,7 +202,9 @@
       "weightUuid": "a8a660ca-1350-11df-a1f1-0026b9348838",
       "respiratoryRateUuid": "a8a6f71a-1350-11df-a1f1-0026b9348838",
       "midUpperArmCircumferenceUuid": "a89c6188-1350-11df-a1f1-0026b9348838",
-      "systolicBloodPressureUuid": "a8a65d5a-1350-11df-a1f1-0026b9348838"
+      "systolicBloodPressureUuid": "a8a65d5a-1350-11df-a1f1-0026b9348838",
+      "bodyMassIndexUuid": "a89c60c0-1350-11df-a1f1-0026b9348838",
+      "generalPatientNoteUuid": "1af9de80-6755-485e-82ec-e1fdc0cd18da"
     },
     "vitals": {
       "encounterTypeUuid": "8a43b09b-2d9f-487c-a1c3-d6bf220671a7"
@@ -320,7 +322,19 @@
     "orderTypes": [
       {
         "orderTypeUuid": "58ea528c-8f62-45f0-86a2-f7d1327b8c56",
-        "orderableConceptSets": ["c6f16618-d618-49dc-9a5a-b5aef140d02c"]
+        "orderableConceptSets": ["c6f16618-d618-49dc-9a5a-b5aef140d02c"],
+        "label": "Medical supply orders",
+        "icon": "omrs-icon-material-order",
+        "accentColor": "orange"
+      },
+      {
+        "orderTypeUuid": "a965e782-4aec-4d2a-bd29-4051dc132725",
+        "restType": "commodityorder",
+        "quantityUnitsConceptUuid": "b86ebf22-4ddd-4330-849e-dd717fc31e2c",
+        "orderableConceptSets": ["e5fe4c8f-1609-4e23-a399-2ec365bb8bfa"],
+        "label": "Nutrition orders",
+        "icon": "Apple",
+        "accentColor": "green"
       }
     ],
     "showReferenceNumberField": false,

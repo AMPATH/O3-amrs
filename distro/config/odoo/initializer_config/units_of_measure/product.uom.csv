@@ -29,3 +29,5 @@ init.bcf5e6df-0229-4562-9d53-9432afc68d23,Delayed Release Granules,1,uom.product
 init.cf2d112e-dfa7-45df-9ff2-25f43bab80df,Emulsion,1,uom.product_uom_categ_unit,0.01,Bigger than the reference Unit of Measure
 init.db0c5937-3874-4eae-9566-9a645ad7ac65,Oral Administration,1,uom.product_uom_categ_unit,0.01,Bigger than the reference Unit of Measure
 init.e5e1fa57-2b8b-4aef-9b8c-8378b5382791,Solution for Injection,1,uom.product_uom_categ_unit,0.01,Bigger than the reference Unit of Measure
+init.6b102323-bd80-57d8-955d-e0a875d6292d,Sachet,1,uom.product_uom_categ_unit,0.01,Bigger than the reference Unit of Measure
+init.a89c6df4-1350-11df-a1f1-0026b9348838,Tin,1,uom.product_uom_categ_unit,0.01,Bigger than the reference Unit of Measure
