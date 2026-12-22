@@ -2,10 +2,38 @@
   "@openmrs/esm-patient-chart-app": {
     "extensionSlots": {
       "theatre-dashboard-slot": {
-        "add": ["encounter-list"],
+        "add": ["theatre-dashboard-tabs"],
         "configure": {
-          "encounter-list": {
+          "theatre-dashboard-tabs": {
             "tabDefinitions": [
+              {
+                "tabName": "surgicalConsent",
+                "hasFilter": false,
+                "headerTitle": "surgicalConsent",
+                "displayText": "surgicalConsent",
+                "encounterType": "38bf5f0b-0e08-5529-8d89-1a2a4a3a90f1",
+                "nativeForm": "surgicalConsent",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
+              },
               {
                 "tabName": "preOperativeChecklist",
                 "hasFilter": false,
@@ -30,8 +58,14 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "68ff571d-e1ab-3689-b973-5fa721df553a"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "68ff571d-e1ab-3689-b973-5fa721df553a"
+                  }
+                ]
               },
               {
                 "tabName": "preAnaestheticAssessment",
@@ -57,8 +91,14 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "b040ee33-00fc-37a5-b2c0-28ae3975dd5b"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "b040ee33-00fc-37a5-b2c0-28ae3975dd5b"
+                  }
+                ]
               },
               {
                 "tabName": "surgicalSignIn",
@@ -84,8 +124,42 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "570e576f-b2ba-3099-84c3-6d805430e78a"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "570e576f-b2ba-3099-84c3-6d805430e78a"
+                  }
+                ]
+              },
+              {
+                "tabName": "surgicalTimeOut",
+                "hasFilter": false,
+                "headerTitle": "surgicalTimeOut",
+                "displayText": "surgicalTimeOut",
+                "encounterType": "1a9b47b3-4017-54ca-93c2-c91dd4222623",
+                "nativeForm": "surgicalTimeOut",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
               },
               {
                 "tabName": "theatreNursingNotes",
@@ -111,8 +185,14 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "90094e65-0b31-31c1-8065-649d0cb6c7fe"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "90094e65-0b31-31c1-8065-649d0cb6c7fe"
+                  }
+                ]
               },
               {
                 "tabName": "theatreNotes",
@@ -138,8 +218,42 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "620cee59-c11a-3bc1-b085-ce34ae60afd9"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "620cee59-c11a-3bc1-b085-ce34ae60afd9"
+                  }
+                ]
+              },
+              {
+                "tabName": "theatreSpecimens",
+                "hasFilter": false,
+                "headerTitle": "theatreSpecimens",
+                "displayText": "theatreSpecimens",
+                "encounterType": "77f50cb7-e2bd-523a-b5c2-25b18cf790e6",
+                "nativeForm": "theatreSpecimens",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
               },
               {
                 "tabName": "surgicalSignOut",
@@ -165,8 +279,70 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "19a68271-50c0-3765-a2c9-c85b3e8c8d5c"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "19a68271-50c0-3765-a2c9-c85b3e8c8d5c"
+                  }
+                ]
+              },
+              {
+                "tabName": "recoveryRoom",
+                "hasFilter": false,
+                "headerTitle": "recoveryRoom",
+                "displayText": "recoveryRoom",
+                "encounterType": "9aefb845-1ce9-5b4c-8f03-a59ec72013ab",
+                "nativeForm": "recoveryRoom",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
+              },
+              {
+                "tabName": "bloodTransfusion",
+                "hasFilter": false,
+                "headerTitle": "bloodTransfusion",
+                "displayText": "bloodTransfusion",
+                "encounterType": "b4d1e6d4-929c-58ba-b4e8-45ab5d98d987",
+                "nativeForm": "bloodTransfusion",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
               },
               {
                 "tabName": "maternityDelivery",
@@ -192,8 +368,70 @@
                     ]
                   }
                 ],
-                "launchOptions": {"displayText": "add"},
-                "formList": [{"uuid": "8a1fc293-7100-30dc-8ce2-093812ab5c1a"}]
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": [
+                  {
+                    "uuid": "8a1fc293-7100-30dc-8ce2-093812ab5c1a"
+                  }
+                ]
+              },
+              {
+                "tabName": "surgicalComplication",
+                "hasFilter": false,
+                "headerTitle": "surgicalComplication",
+                "displayText": "surgicalComplication",
+                "encounterType": "e3ede98f-0541-5688-9174-00760704b2f2",
+                "nativeForm": "surgicalComplication",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
+              },
+              {
+                "tabName": "ssiFollowUp",
+                "hasFilter": false,
+                "headerTitle": "ssiFollowUp",
+                "displayText": "ssiFollowUp",
+                "encounterType": "6aa8bb36-50ba-5b50-bacf-760dc44fc384",
+                "nativeForm": "ssiFollowUp",
+                "columns": [
+                  {
+                    "id": "actions",
+                    "title": "actionsTitle",
+                    "actionOptions": [
+                      {
+                        "label": "viewDetails",
+                        "mode": "view"
+                      },
+                      {
+                        "label": "editForm",
+                        "mode": "edit"
+                      }
+                    ]
+                  }
+                ],
+                "launchOptions": {
+                  "displayText": "add"
+                },
+                "formList": []
               }
             ],
             "Translation overrides": {
@@ -206,7 +444,8 @@
                 "surgicalSignOut": "Surgical Sign Out",
                 "maternityDelivery": "Maternity Delivery"
               }
-            }
+            },
+            "extensionTabsAfter": "surgicalSignIn"
           }
         }
       }
