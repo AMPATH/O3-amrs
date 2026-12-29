@@ -200,6 +200,7 @@
             },
             "title": "theatre",
             "path": "theatre",
+            "layoutMode": "anchored",
             "slot": "theatre-dashboard-slot",
             "Translation overrides": {
               "en": {
